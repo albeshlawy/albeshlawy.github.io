@@ -165,18 +165,44 @@ header{border-top:4px solid #2aa9ad}
 .hero .cta{justify-content:center}
 @media(min-width:801px){.hero.hero{padding-top:32px}}
 .hero .cta{flex-wrap:wrap}
+
+.fold summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px}
+.fold summary::-webkit-details-marker{display:none}
+.fold summary::after{content:"+";font-size:34px;color:var(--accent);transition:transform .3s}
+.fold[open] summary::after{transform:rotate(45deg)}
+.fold-body{padding-top:28px}
+section:has(.fold){padding-block:28px}
+.progress{position:fixed;top:0;left:0;height:4px;width:100%;background:#bff6ff;transform-origin:left;transform:scaleX(0);z-index:20}
+@media(prefers-reduced-motion:no-preference){
+.hero>.dua,.hero>.photo,.hero h1,.hero .role,.hero .place,.hero .motto,.hero .cta{animation:up .8s both}
+.hero>.photo{animation-delay:.15s}.hero h1{animation-delay:.3s}.hero .role{animation-delay:.45s}.hero .place{animation-delay:.55s}.hero .motto{animation-delay:.65s}.hero .cta{animation-delay:.8s}
+@keyframes up{from{opacity:0;transform:translateY(24px)}}
+.hero::after{background-size:200% 100%;animation:beam 4s linear infinite;background-image:linear-gradient(90deg,transparent,#6fd3e3 20%,#fff 25%,#6fd3e3 30%,transparent 50%,#6fd3e3 70%,#fff 75%,#6fd3e3 80%,transparent)}
+@keyframes beam{to{background-position:-200% 0}}
+.rv{opacity:0;transform:translateY(32px);transition:opacity .6s,transform .6s}
+.rv.in{opacity:1;transform:none}
+.fold[open] .fold-body{animation:up .5s both}
+.pub{transition:box-shadow .3s,translate .3s,opacity .6s,transform .6s}.pub:hover{translate:0 -4px;box-shadow:0 14px 28px rgba(10,18,32,.12)}
+}
+
+.hero .photo{width:232px;height:232px;border-radius:50%;background:none;overflow:visible;isolation:isolate}
+.hero .photo::before{content:"";position:absolute;inset:0;border-radius:50%;background:conic-gradient(#6fd3e3,#13283e 30%,#bff6ff 50%,#13283e 75%,#6fd3e3);box-shadow:0 0 34px rgba(111,211,227,.4)}
+.hero .photo img{inset:6px;width:calc(100% - 12px);height:calc(100% - 12px);border-radius:50%;border:5px solid var(--deep);object-position:50% 18%}
+@media(prefers-reduced-motion:no-preference){.hero .photo::before{animation:spin 6s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}}
 </style>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&display=swap" rel="stylesheet">
 </head>
 <body>
+<div class="progress" id="progress"></div>
 
 <header>
   <div class="nav">
     <div class="brand"><span class="t-en">Dr. Ahmed A. Albeshlawy</span><span class="t-ar">د. أحمد البشلاوي</span></div>
     <nav class="links">
       <a href="#about"><span class="t-en">About</span><span class="t-ar">نبذة</span></a>
-      <a href="#experience"><span class="t-en">Experience</span><span class="t-ar">الخبرة</span></a>
       <a href="#publications"><span class="t-en">Publications</span><span class="t-ar">المنشورات</span></a>
       <a href="#channel"><span class="t-en">Channel</span><span class="t-ar">القناة</span></a>
+      <a href="#experience"><span class="t-en">Experience</span><span class="t-ar">الخبرة</span></a>
       <a href="#memberships"><span class="t-en">Memberships</span><span class="t-ar">العضويات</span></a>
       <a href="#profiles"><span class="t-en">Profiles</span><span class="t-ar">الحسابات</span></a>
       <a href="#contact"><span class="t-en">Contact</span><span class="t-ar">التواصل</span></a>
@@ -206,9 +232,9 @@ header{border-top:4px solid #2aa9ad}
 
   <div class="stats">
     <div class="stat"><b>25+</b><span><span class="t-en">Years of clinical experience</span><span class="t-ar">عاماً من الخبرة السريرية</span></span></div>
-    <div class="stat"><b>2013</b><span><span class="t-en">Focused on hand surgery since</span><span class="t-ar">التركيز على جراحة اليد منذ</span></span></div>
-    <div class="stat"><b>3</b><span><span class="t-en">Peer-reviewed publications</span><span class="t-ar">أبحاث منشورة ومحكّمة</span></span></div>
-    <div class="stat"><b>4</b><span><span class="t-en">Professional memberships</span><span class="t-ar">عضويات في جمعيات مهنية</span></span></div>
+    <div class="stat"><b data-n="reviews">8+</b><span><span class="t-en">Scientific peer reviews</span><span class="t-ar">مراجعات تحكيم علمي</span></span></div>
+    <div class="stat"><b data-n="publications">3</b><span><span class="t-en">Peer-reviewed publications</span><span class="t-ar">أبحاث منشورة ومحكّمة</span></span></div>
+    <div class="stat"><b data-n="memberships">4</b><span><span class="t-en">Professional memberships</span><span class="t-ar">عضويات في جمعيات مهنية</span></span></div>
   </div>
 
   <!-- ABOUT -->
@@ -235,10 +261,106 @@ header{border-top:4px solid #2aa9ad}
       <span class="tag"><span class="t-en">Paediatric orthopaedics</span><span class="t-ar">جراحة عظام الأطفال</span></span>
     </div>
   </section>
+  <!-- PUBLICATIONS -->
+  <section id="publications" class="alt">
+    <div class="sec-head"><h2><span aria-hidden="true">📚 </span><span class="t-en">Publications</span><span class="t-ar">المنشورات العلمية</span></h2></div>
 
-  <!-- EXPERIENCE -->
-  <section id="experience" class="alt">
-    <div class="sec-head"><h2><span aria-hidden="true">🏥 </span><span class="t-en">Experience</span><span class="t-ar">الخبرة المهنية</span></h2></div>
+    <div class="pub-group"><span class="t-en">Published</span><span class="t-ar">منشور</span></div>
+    <div class="pub">
+      <div class="pub-n">1</div>
+      <div>
+        <div class="pub-t">Opportunistic Biological Augmentation during Acute Achilles Tendon Repair: A Novel Surgical Concept With Three-Year Follow-Up — A Case Report</div>
+        <div class="pub-m"><b>Albeshlawy AA.</b> <i>Journal of Orthopaedic Case Reports</i>. 2026;16(9):367–373.</div>
+        <div class="pearl">💡 <b><span class="t-en">Pearl:</span><span class="t-ar">الدرس المستفاد:</span></b> <span class="t-en">Viable local tissue that would usually be discarded may augment a frayed tendon repair.</span><span class="t-ar">النسيج الموضعي الحيّ الذي يُستأصل عادةً قد يدعّم إصلاح الوتر المهترئ.</span></div>
+        <div class="badges"><span class="badge"><span class="t-en">Sole author</span><span class="t-ar">مؤلف منفرد</span></span><span class="badge"><a href="https://doi.org/10.13107/jocr.2026.v16.i09.8096" target="_blank" rel="noopener">DOI ↗</a></span><span class="badge"><a href="https://youtu.be/-SmhlF0J8eg" target="_blank" rel="noopener"><span class="t-en">▶ Case video</span><span class="t-ar">▶ فيديو الحالة</span></a></span></div>
+      </div>
+    </div>
+    <div class="pub">
+      <div class="pub-n">2</div>
+      <div>
+        <div class="pub-t">Delayed Closed Reduction and Percutaneous Fixation of a Neglected Volar Proximal Interphalangeal (PIP) Fracture-Dislocation Presenting 17 Days After Injury: A Two-Year Follow-Up</div>
+        <div class="pub-m"><b>Albeshlawy AA.</b> <i>Cureus</i>. 2026;18(7):e113055.</div>
+        <div class="pearl">💡 <b><span class="t-en">Pearl:</span><span class="t-ar">الدرس المستفاد:</span></b> <span class="t-en">Delayed closed reduction may remain feasible beyond two weeks in carefully selected patients.</span><span class="t-ar">قد يظل الرد المغلق المتأخر ممكناً بعد أسبوعين لدى مرضى مختارين بعناية.</span></div>
+        <div class="badges"><span class="badge"><span class="t-en">Sole author</span><span class="t-ar">مؤلف منفرد</span></span><span class="badge"><span class="t-en">Hand surgery</span><span class="t-ar">جراحة اليد</span></span><span class="badge"><a href="https://doi.org/10.7759/cureus.113055" target="_blank" rel="noopener">DOI ↗</a></span><span class="badge"><a href="https://youtu.be/0h0mJEL8PTc" target="_blank" rel="noopener"><span class="t-en">▶ Case video</span><span class="t-ar">▶ فيديو الحالة</span></a></span></div>
+      </div>
+    </div>
+    <div class="pub">
+      <div class="pub-n">3</div>
+      <div>
+        <div class="pub-t">Delayed Diagnosis of a Subungual Glomus Tumor of the Right Ring Finger Successfully Treated With Nail Apparatus Preservation</div>
+        <div class="pub-m"><b>Albeshlawy AA</b>, Osman HA. <i>Cureus</i>. 2026;18(5):e109718.</div>
+        <div class="pearl">💡 <b><span class="t-en">Pearl:</span><span class="t-ar">الدرس المستفاد:</span></b> <span class="t-en">Chronic unexplained fingertip pain: think of glomus tumour — Love and Hildreth tests, then MRI.</span><span class="t-ar">ألم طرف الإصبع المزمن غير المفسَّر: فكّر في الورم الكبي — اختبارا Love وHildreth ثم الرنين المغناطيسي.</span></div>
+        <div class="badges"><span class="badge"><span class="t-en">First &amp; corresponding author</span><span class="t-ar">المؤلف الأول والمراسل</span></span><span class="badge"><span class="t-en">Hand surgery</span><span class="t-ar">جراحة اليد</span></span><span class="badge"><a href="https://doi.org/10.7759/cureus.109718" target="_blank" rel="noopener">DOI ↗</a></span><span class="badge"><a href="https://youtu.be/g2j4CpA3DyM" target="_blank" rel="noopener"><span class="t-en">▶ Case video</span><span class="t-ar">▶ فيديو الحالة</span></a></span></div>
+      </div>
+    </div>
+
+    <div class="pub-group"><span class="t-en">Under peer review</span><span class="t-ar">قيد التحكيم</span></div>
+    <div class="pub">
+      <div class="pub-n">4</div>
+      <div>
+        <div class="pub-t">Occult Traumatic Transection of a Superficial Fibular Nerve Branch Mimicking a Retained Foreign Body: A Case Report</div>
+        <div class="pub-m"><b>Albeshlawy AA.</b> <i>Journal of Orthopaedic Case Reports</i>.</div>
+        <div class="badges"><span class="badge status"><span class="t-en">Under peer review</span><span class="t-ar">قيد التحكيم</span></span></div>
+      </div>
+    </div>
+
+    <div class="pub-group"><span class="t-en">Master's thesis</span><span class="t-ar">رسالة الماجستير</span></div>
+    <div class="pub">
+      <div class="pub-n">🎓</div>
+      <div>
+        <div class="pub-t">Pelvic Obliquity</div>
+        <div class="pub-m"><b><span class="t-en">M.Sc. in Orthopaedic Surgery</span><span class="t-ar">ماجستير جراحة العظام</span></b> · <span class="t-en">Zagazig University, Benha Branch, 2003</span><span class="t-ar">جامعة الزقازيق فرع بنها، 2003</span></div>
+        <div class="pearl">💡 <b><span class="t-en">Pearl:</span><span class="t-ar">الدرس المستفاد:</span></b> <span class="t-en">Find the level of the cause first, then ask whether the deformity corrects.</span><span class="t-ar">حدّد مستوى السبب أولاً، ثم اسأل: هل يُصحَّح التشوه؟</span></div>
+        <div class="badges"><span class="badge"><a href="https://youtu.be/yPOldjtY8_c" target="_blank" rel="noopener"><span class="t-en">▶ Video: revisited in 2026</span><span class="t-ar">▶ الفيديو: مع تحديث 2026</span></a></span></div>
+      </div>
+    </div>
+
+    <div class="cols" style="margin-top:34px">
+      <div class="card">
+        <h3><span class="t-en">Peer Review</span><span class="t-ar">التحكيم العلمي</span></h3>
+        <ul class="list">
+          <li><b><span class="t-en">Peer reviewer — <i>Cureus Journal of Medical Science</i></span><span class="t-ar">محكّم علمي — مجلة <i>Cureus</i></span></b><span><span class="t-en">2026 – present · <span data-n="reviews">8+</span> peer reviews and 1 advisory review · Web of Science ResearcherID RKI-0020-2026</span><span class="t-ar">2026 – حتى الآن · <span data-n="reviews">8+</span> مراجعات تحكيم ومراجعة استشارية واحدة · معرّف Web of Science: RKI-0020-2026</span></span></li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3><span class="t-en">Teaching</span><span class="t-ar">التعليم والتدريب</span></h3>
+        <ul class="list">
+          <li><span><span class="t-en">Regular lectures and case presentations at departmental and hospital level</span><span class="t-ar">محاضرات وعروض حالات دورية على مستوى القسم والمستشفى</span></span></li>
+          <li><span><span class="t-en">Regular departmental clinical meetings, hand clinic and supervised emergency hand-injury consultations</span><span class="t-ar">اجتماعات سريرية دورية للقسم، وعيادة اليد، واستشارات إصابات اليد الطارئة تحت الإشراف</span></span></li>
+          <li><span><span class="t-en">Operative training of junior doctors in hand surgery: tendon and nerve repair, fracture fixation and soft-tissue procedures</span><span class="t-ar">تدريب الأطباء الجدد داخل غرفة العمليات في جراحة اليد: إصلاح الأوتار والأعصاب، وتثبيت الكسور، وجراحات الأنسجة الرخوة</span></span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+  <section id="oba">
+    <div class="sec-head"><h2>OBA</h2><p class="oba-name" dir="ltr">Opportunistic Biological Augmentation</p></div>
+    <p class="lead"><span class="t-en">A change in intraoperative decision-making, not a new repair technique: preserving and using viable local soft tissue, displaced by the injury, that would conventionally be discarded — with no donor site and no extra harvest.</span><span class="t-ar">تغيير في القرار أثناء الجراحة وليس تقنية إصلاح جديدة: الحفاظ على النسيج الرخو الموضعي الحيّ الذي أزاحته الإصابة واستخدامه بدلاً من استئصاله، دون موضع مانح أو حصاد إضافي.</span></p>
+    <div class="steps"><div class="card step"><div class="ico">🔎</div><h3><span class="t-en">Find</span><span class="t-ar">اكتشف</span></h3><p><span class="t-en">Inspect the rupture site for viable displaced tissue before debridement</span><span class="t-ar">افحص موضع القطع بحثاً عن نسيج حيّ مزاح قبل التنضير</span></p></div><div class="card step"><div class="ico">🤲</div><h3><span class="t-en">Preserve</span><span class="t-ar">احفظ</span></h3><p><span class="t-en">Keep it instead of discarding it</span><span class="t-ar">أبقِه بدلاً من استئصاله</span></p></div><div class="card step"><div class="ico">🧵</div><h3><span class="t-en">Augment</span><span class="t-ar">دعّم</span></h3><p><span class="t-en">Suture it over the repair as a biological onlay</span><span class="t-ar">خِطه فوق الإصلاح طبقةً بيولوجية</span></p></div></div>
+    <p class="oba-note"><span class="t-en">Proposed in an acute Achilles tendon repair with three-year follow-up. A single case report: prospective validation is needed before routine use.</span><span class="t-ar">اقتُرح المفهوم في إصلاح حاد لوتر أكيلس بمتابعة ثلاث سنوات. وهو تقرير حالة واحدة، ويحتاج إلى تحقق مستقبلي قبل اعتماده روتينياً.</span></p>
+    <div class="oba-cta"><a class="btn solid" href="https://doi.org/10.13107/jocr.2026.v16.i09.8096" target="_blank" rel="noopener"><span class="t-en">Read the article</span><span class="t-ar">اقرأ المقال</span></a><a class="btn solid" href="https://youtu.be/-SmhlF0J8eg" target="_blank" rel="noopener"><span class="t-en">Watch the case</span><span class="t-ar">شاهد الحالة</span></a></div>
+  </section>
+<section id="case" hidden>
+    <div class="sec-head"><h2>❓ <span class="t-en">Case &amp; Question</span><span class="t-ar">حالة وسؤال</span></h2></div>
+    <div class="card case-box">
+      <img id="caseImg" alt="Clinical case image">
+      <p class="case-q"><span class="t-en" data-c="qEn"></span><span class="t-ar" data-c="qAr"></span></p>
+      <details><summary><span class="t-en">Show answer</span><span class="t-ar">أظهر الإجابة</span></summary>
+        <p><span class="t-en" data-c="aEn"></span><span class="t-ar" data-c="aAr"></span></p></details>
+    </div>
+  </section>
+  <section id="channel">
+    <div class="sec-head"><h2><span aria-hidden="true">🎬 </span><span class="t-en">Educational YouTube channel</span><span class="t-ar">القناة التعليمية على يوتيوب</span></h2></div>
+    <div class="series">
+      <a href="https://www.youtube.com/playlist?list=PLMoZbw187lkM" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/g2j4CpA3DyM/hqdefault.jpg" alt="Clinical Footprints" loading="lazy"><b>📚 Clinical Footprints</b><span class="t-en">Videos of published cases</span><span class="t-ar">عروض مرئية للحالات المنشورة</span></a>
+      <a href="https://www.youtube.com/playlist?list=PLQPS3tRkOSC4" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/J1NoVPgG8c0/hqdefault.jpg" alt="Hand Surgery Core" loading="lazy"><b>✋ Hand Surgery Core</b><span class="t-en">A structured hand-surgery curriculum</span><span class="t-ar">منهج متدرج في جراحة اليد</span></a>
+      <a href="https://www.youtube.com/@ahmedalbeshlawy/playlists" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/UAadfFkkZtI/hqdefault.jpg" alt="Orthopaedic Sweets" loading="lazy"><b>🍬 Orthopaedic Sweets</b><span class="t-en">Short orthopaedic pearls</span><span class="t-ar">فوائد قصيرة في جراحة العظام</span></a>
+      <a href="https://www.youtube.com/playlist?list=PLWNUp6x7MA1Y" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/aAQlgkmY2eU/hqdefault.jpg" alt="Hand Surgery Guidelines" loading="lazy"><b>📘 Hand Surgery Guidelines</b><span class="t-en">Official guidelines, summarised</span><span class="t-ar">خلاصة الأدلة الإرشادية الرسمية</span></a>
+      <a href="https://www.youtube.com/playlist?list=PLKVoHGpoI7SU" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/HVz9U0VT72w/hqdefault.jpg" alt="Remember It" loading="lazy"><b>🧠 Remember It</b><span class="t-en">Anatomy mnemonics</span><span class="t-ar">حيل لحفظ التشريح</span></a>
+      <a href="https://www.youtube.com/playlist?list=PLB8F6Zg4cOmk" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/DVzDJUv7CbE/hqdefault.jpg" alt="Hand Examination Tests" loading="lazy"><b>🔍 Hand Examination Tests</b><span class="t-en">Clinical tests, one per episode</span><span class="t-ar">اختبارات الفحص السريري، اختبار في كل حلقة</span></a>
+    </div>
+    <a class="btn solid" href="https://www.youtube.com/@ahmedalbeshlawy" target="_blank" rel="noopener"><span class="t-en">Watch on YouTube</span><span class="t-ar">المشاهدة على يوتيوب</span></a>
+  </section>
+<section id="experience"><details class="fold"><summary><h2><span aria-hidden="true">🏥 </span><span class="t-en">Experience</span><span class="t-ar">الخبرة المهنية</span></h2></summary><div class="fold-body">
     <div class="tl">
       <div class="tl-item">
         <div class="tl-date"><span class="t-en">2013 – Present</span><span class="t-ar">2013 – حتى الآن</span></div>
@@ -266,16 +388,13 @@ header{border-top:4px solid #2aa9ad}
           <div class="tl-sub"><span class="t-en">Orthopaedic Resident, then Orthopaedic Surgeon (residency affiliated with Benha University)<br>On leave for service in Saudi Arabia (Tabuk), 2005 – 2008</span><span class="t-ar">طبيب مقيم ثم جرّاح عظام (برنامج إقامة تابع لجامعة بنها)<br>في إجازة للعمل في المملكة العربية السعودية (تبوك) 2005 – 2008</span></div></div>
       </div>
     </div>
-  </section>
-
-  <!-- EDUCATION -->
-  <section id="education">
-    <div class="sec-head"><h2><span aria-hidden="true">🎓 </span><span class="t-en">Education &amp; Qualifications</span><span class="t-ar">التعليم والمؤهلات</span></h2></div>
+  </div></details></section>
+<section id="education" class="alt"><details class="fold"><summary><h2><span aria-hidden="true">🎓 </span><span class="t-en">Education &amp; Qualifications</span><span class="t-ar">التعليم والمؤهلات</span></h2></summary><div class="fold-body">
     <div class="cols">
       <div class="card">
         <h3><span class="t-en">Degrees</span><span class="t-ar">الدرجات العلمية</span></h3>
         <ul class="list">
-          <li><b><span class="t-en">MSc in Orthopaedic Surgery</span><span class="t-ar">ماجستير جراحة العظام</span></b><span><span class="t-en">Zagazig University, Benha Branch (now Benha University) · 2004<br>Thesis: Pelvic Obliquity — Causes, Classification and Treatment</span><span class="t-ar">جامعة الزقازيق فرع بنها (جامعة بنها حالياً) · 2004<br>الرسالة: ميل الحوض — الأسباب والتصنيف والعلاج</span></span></li>
+          <li><b><span class="t-en">MSc in Orthopaedic Surgery</span><span class="t-ar">ماجستير جراحة العظام</span></b><span><span class="t-en">Zagazig University, Benha Branch (now Benha University) · 2004<br>Thesis: Pelvic Obliquity (2003)<br><a href="https://youtu.be/yPOldjtY8_c" target="_blank" rel="noopener" style="font-weight:700;text-decoration:underline">▶ Watch: revisited in 2026</a></span><span class="t-ar">جامعة الزقازيق فرع بنها (جامعة بنها حالياً) · 2004<br>الرسالة: ميل الحوض (2003)<br><a href="https://youtu.be/yPOldjtY8_c" target="_blank" rel="noopener" style="font-weight:700;text-decoration:underline">▶ شاهد الفيديو: الرسالة مع تحديث 2026</a></span></span></li>
           <li><b><span class="t-en">MBBCh</span><span class="t-ar">بكالوريوس الطب والجراحة</span></b><span><span class="t-en">Faculty of Medicine, Tanta University · 1997</span><span class="t-ar">كلية الطب، جامعة طنطا · 1997</span></span></li>
           <li><b><span class="t-en">Masterclass in Hand Surgery</span><span class="t-ar">Masterclass في جراحة اليد</span></b><span><span class="t-en">Certificate of completion · Clinevomedvidya, India</span><span class="t-ar">شهادة إتمام · Clinevomedvidya، الهند</span></span></li>
         </ul>
@@ -290,82 +409,8 @@ header{border-top:4px solid #2aa9ad}
         </ul>
       </div>
     </div>
-  </section>
-
-  <!-- PUBLICATIONS -->
-  <section id="publications" class="alt">
-    <div class="sec-head"><h2><span aria-hidden="true">📚 </span><span class="t-en">Publications</span><span class="t-ar">المنشورات العلمية</span></h2></div>
-
-    <div class="pub-group"><span class="t-en">Published</span><span class="t-ar">منشور</span></div>
-    <div class="pub">
-      <div class="pub-n">1</div>
-      <div>
-        <div class="pub-t">Opportunistic Biological Augmentation during Acute Achilles Tendon Repair: A Novel Surgical Concept With Three-Year Follow-Up — A Case Report</div>
-        <div class="pub-m"><b>Albeshlawy AA.</b> <i>Journal of Orthopaedic Case Reports</i>. 2026;16(9):367–373.</div>
-        <div class="badges"><span class="badge"><span class="t-en">Sole author</span><span class="t-ar">مؤلف منفرد</span></span><span class="badge"><a href="https://doi.org/10.13107/jocr.2026.v16.i09.8096" target="_blank" rel="noopener">DOI ↗</a></span></div>
-      </div>
-    </div>
-    <div class="pub">
-      <div class="pub-n">2</div>
-      <div>
-        <div class="pub-t">Delayed Closed Reduction and Percutaneous Fixation of a Neglected Volar Proximal Interphalangeal (PIP) Fracture-Dislocation Presenting 17 Days After Injury: A Two-Year Follow-Up</div>
-        <div class="pub-m"><b>Albeshlawy AA.</b> <i>Cureus</i>. 2026;18(7):e113055.</div>
-        <div class="badges"><span class="badge"><span class="t-en">Sole author</span><span class="t-ar">مؤلف منفرد</span></span><span class="badge"><span class="t-en">Hand surgery</span><span class="t-ar">جراحة اليد</span></span><span class="badge"><a href="https://doi.org/10.7759/cureus.113055" target="_blank" rel="noopener">DOI ↗</a></span></div>
-      </div>
-    </div>
-    <div class="pub">
-      <div class="pub-n">3</div>
-      <div>
-        <div class="pub-t">Delayed Diagnosis of a Subungual Glomus Tumor of the Right Ring Finger Successfully Treated With Nail Apparatus Preservation</div>
-        <div class="pub-m"><b>Albeshlawy AA</b>, Osman HA. <i>Cureus</i>. 2026;18(5):e109718.</div>
-        <div class="badges"><span class="badge"><span class="t-en">First &amp; corresponding author</span><span class="t-ar">المؤلف الأول والمراسل</span></span><span class="badge"><span class="t-en">Hand surgery</span><span class="t-ar">جراحة اليد</span></span><span class="badge"><a href="https://doi.org/10.7759/cureus.109718" target="_blank" rel="noopener">DOI ↗</a></span></div>
-      </div>
-    </div>
-
-    <div class="pub-group"><span class="t-en">Under peer review</span><span class="t-ar">قيد التحكيم</span></div>
-    <div class="pub">
-      <div class="pub-n">4</div>
-      <div>
-        <div class="pub-t">Occult Traumatic Transection of a Superficial Fibular Nerve Branch Mimicking a Retained Foreign Body: A Case Report</div>
-        <div class="pub-m"><b>Albeshlawy AA.</b> <i>Journal of Orthopaedic Case Reports</i>.</div>
-        <div class="badges"><span class="badge status"><span class="t-en">Under peer review</span><span class="t-ar">قيد التحكيم</span></span></div>
-      </div>
-    </div>
-
-    <div class="cols" style="margin-top:34px">
-      <div class="card">
-        <h3><span class="t-en">Peer Review</span><span class="t-ar">التحكيم العلمي</span></h3>
-        <ul class="list">
-          <li><b><span class="t-en">Peer reviewer — <i>Cureus Journal of Medical Science</i></span><span class="t-ar">محكّم علمي — مجلة <i>Cureus</i></span></b><span><span class="t-en">2026 – present · 9 peer reviews and 1 advisory review · Web of Science ResearcherID RKI-0020-2026</span><span class="t-ar">2026 – حتى الآن · 9 مراجعات تحكيم ومراجعة استشارية واحدة · معرّف Web of Science: RKI-0020-2026</span></span></li>
-        </ul>
-      </div>
-      <div class="card">
-        <h3><span class="t-en">Teaching</span><span class="t-ar">التعليم والتدريب</span></h3>
-        <ul class="list">
-          <li><span><span class="t-en">Regular lectures and case presentations at departmental and hospital level</span><span class="t-ar">محاضرات وعروض حالات دورية على مستوى القسم والمستشفى</span></span></li>
-          <li><span><span class="t-en">Regular departmental clinical meetings, hand clinic and supervised emergency hand-injury consultations</span><span class="t-ar">اجتماعات سريرية دورية للقسم، وعيادة اليد، واستشارات إصابات اليد الطارئة تحت الإشراف</span></span></li>
-          <li><span><span class="t-en">Operative training of junior doctors in hand surgery: tendon and nerve repair, fracture fixation and soft-tissue procedures</span><span class="t-ar">تدريب الأطباء الجدد داخل غرفة العمليات في جراحة اليد: إصلاح الأوتار والأعصاب، وتثبيت الكسور، وجراحات الأنسجة الرخوة</span></span></li>
-        </ul>
-      </div>
-    </div>
-  </section>
-
-  <section id="channel">
-    <div class="sec-head"><h2><span aria-hidden="true">🎬 </span><span class="t-en">Educational YouTube channel</span><span class="t-ar">القناة التعليمية على يوتيوب</span></h2></div>
-    <div class="series">
-      <a href="https://www.youtube.com/playlist?list=PLMoZbw187lkM" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/T8o7RHUpSB4/hqdefault.jpg" alt="Clinical Footprints" loading="lazy"><b>👣 Clinical Footprints</b><span class="t-en">Videos of published cases</span><span class="t-ar">عروض مرئية للحالات المنشورة</span></a>
-      <a href="https://www.youtube.com/playlist?list=PLQPS3tRkOSC4" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/J1NoVPgG8c0/hqdefault.jpg" alt="Hand Surgery Core" loading="lazy"><b>✋ Hand Surgery Core</b><span class="t-en">A structured hand-surgery curriculum</span><span class="t-ar">منهج متدرج في جراحة اليد</span></a>
-      <a href="https://www.youtube.com/@ahmedalbeshlawy/playlists" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/UAadfFkkZtI/hqdefault.jpg" alt="Orthopaedic Sweets" loading="lazy"><b>🍬 Orthopaedic Sweets</b><span class="t-en">Short orthopaedic pearls</span><span class="t-ar">فوائد قصيرة في جراحة العظام</span></a>
-      <a href="https://www.youtube.com/playlist?list=PLWNUp6x7MA1Y" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/aAQlgkmY2eU/hqdefault.jpg" alt="Hand Surgery Guidelines" loading="lazy"><b>📘 Hand Surgery Guidelines</b><span class="t-en">Official guidelines, summarised</span><span class="t-ar">خلاصة الأدلة الإرشادية الرسمية</span></a>
-      <a href="https://www.youtube.com/playlist?list=PLKVoHGpoI7SU" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/HVz9U0VT72w/hqdefault.jpg" alt="Remember It" loading="lazy"><b>🧠 Remember It</b><span class="t-en">Anatomy mnemonics</span><span class="t-ar">حيل لحفظ التشريح</span></a>
-      <a href="https://www.youtube.com/playlist?list=PLB8F6Zg4cOmk" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/DVzDJUv7CbE/hqdefault.jpg" alt="Hand Examination Tests" loading="lazy"><b>🔍 Hand Examination Tests</b><span class="t-en">Clinical tests, one per episode</span><span class="t-ar">اختبارات الفحص السريري، اختبار في كل حلقة</span></a>
-    </div>
-    <a class="btn solid" href="https://www.youtube.com/@ahmedalbeshlawy" target="_blank" rel="noopener"><span class="t-en">Watch on YouTube</span><span class="t-ar">المشاهدة على يوتيوب</span></a>
-  </section>
-
-  <!-- TRAINING -->
-  <section id="training" class="alt">
-    <div class="sec-head"><h2><span aria-hidden="true">✋ </span><span class="t-en">Hand Surgery Training</span><span class="t-ar">التدريب في جراحة اليد</span></h2></div>
+  </div></details></section>
+<section id="training"><details class="fold"><summary><h2><span aria-hidden="true">✋ </span><span class="t-en">Hand Surgery Training</span><span class="t-ar">التدريب في جراحة اليد</span></h2></summary><div class="fold-body">
     <p class="lead" style="margin-bottom:22px"><span class="t-en">Selected highlights from more than 70 hand-surgery and orthopaedic courses and CME activities.</span><span class="t-ar">مختارات من أكثر من 70 دورة ونشاطاً للتعليم الطبي المستمر في جراحة اليد وجراحة العظام.</span></p>
     <div class="tl">
       <div class="tl-item"><div class="tl-date">2020 – 2022</div><div><div class="tl-title"><span class="t-en">Masterclass in Hand Surgery</span><span class="t-ar">Masterclass في جراحة اليد</span></div><div class="tl-sub"><span class="t-en">Clinevomedvidya, India · Certificate of completion</span><span class="t-ar">Clinevomedvidya، الهند · شهادة إتمام</span></div></div></div>
@@ -376,36 +421,28 @@ header{border-top:4px solid #2aa9ad}
       <div class="tl-item"><div class="tl-date">2020 – 2021</div><div><div class="tl-title"><span class="t-en">Journal of Hand and Microsurgery sessions — Scapholunate injuries, DRUJ/TFCC, growth disorders of the hand</span><span class="t-ar">جلسات مجلة Journal of Hand and Microsurgery: إصابات الرباط الزورقي الهلالي، وDRUJ/TFCC، واضطرابات نمو اليد</span></div><div class="tl-sub">Thieme</div></div></div>
       <div class="tl-item"><div class="tl-date">2020</div><div><div class="tl-title"><span class="t-en">Ganga Hand &amp; Microsurgery Operative Course (virtual live)</span><span class="t-ar">دورة Ganga العملية لجراحة اليد والجراحة المجهرية (بث مباشر)</span></div><div class="tl-sub"><span class="t-en">Ganga Medical Centre &amp; Hospitals, India</span><span class="t-ar">مركز ومستشفيات Ganga الطبية، الهند</span></div></div></div>
     </div>
-  </section>
-
-  <!-- RECOGNITION -->
-  <section id="recognition">
-    <div class="sec-head"><h2><span aria-hidden="true">🏆 </span><span class="t-en">Recognition</span><span class="t-ar">التقدير</span></h2></div>
+  </div></details></section>
+<section id="recognition" class="alt"><details class="fold"><summary><h2><span aria-hidden="true">🏆 </span><span class="t-en">Recognition</span><span class="t-ar">التقدير</span></h2></summary><div class="fold-body">
     <div class="tl">
       <div class="tl-item"><div class="tl-date"><span class="t-en">Oct 2026</span><span class="t-ar">أكتوبر 2026</span></div><div><div class="tl-title"><span class="t-en">Article of the Day — featured video highlight</span><span class="t-ar">اختيار المقال «مقال اليوم» مع فيديو تعريفي به</span></div><div class="tl-sub"><span class="t-en">Journal of Orthopaedic Case Reports (JOCR), for the Achilles tendon OBA case report</span><span class="t-ar">مجلة Journal of Orthopaedic Case Reports، عن تقرير حالة وتر أكيلس (OBA)</span></div></div></div>
       <div class="tl-item"><div class="tl-date"><span class="t-en">Oct 2026</span><span class="t-ar">أكتوبر 2026</span></div><div><div class="tl-title"><span class="t-en">Letter of congratulations on the JOCR publication</span><span class="t-ar">خطاب تهنئة على النشر في مجلة JOCR</span></div><div class="tl-sub"><span class="t-en">Executive Director, Khafji Division (KGH &amp; PHCCs), Ministry of Health</span><span class="t-ar">المدير التنفيذي لقطاع الخفجي (المستشفى ومراكز الرعاية الأولية)، وزارة الصحة</span></div></div></div>
       <div class="tl-item"><div class="tl-date"><span class="t-en">May 2026</span><span class="t-ar">مايو 2026</span></div><div><div class="tl-title"><span class="t-en">Letter of thanks for international publications</span><span class="t-ar">خطاب شكر على النشر في المجلات الطبية العالمية</span></div><div class="tl-sub"><span class="t-en">Executive Director, Khafji Division (KGH &amp; PHCCs), Ministry of Health</span><span class="t-ar">المدير التنفيذي لقطاع الخفجي (المستشفى ومراكز الرعاية الأولية)، وزارة الصحة</span></div></div></div>
       <div class="tl-item"><div class="tl-date"><span class="t-en">Feb 2026</span><span class="t-ar">فبراير 2026</span></div><div><div class="tl-title"><span class="t-en">Patient tribute article — “Love of Work and Kindness in Care”</span><span class="t-ar">مقال شكر من مريض — «حب العمل ولطف الرعاية»</span></div><div class="tl-sub"><a href="https://alwatannews.sa/?p=92653" target="_blank" rel="noopener"><span class="t-en">Al-Watan News ↗</span><span class="t-ar">صحيفة الوطن ↗</span></a></div></div></div>
     </div>
-  </section>
-
-  <!-- MEMBERSHIPS -->
-  <section id="memberships" class="alt">
-    <div class="sec-head"><h2><span aria-hidden="true">🤝 </span><span class="t-en">Professional Memberships</span><span class="t-ar">العضويات المهنية</span></h2></div>
+  </div></details></section>
+<section id="memberships"><details class="fold"><summary><h2><span aria-hidden="true">🤝 </span><span class="t-en">Professional Memberships</span><span class="t-ar">العضويات المهنية</span></h2></summary><div class="fold-body">
     <div class="tl">
       <div class="tl-item"><div class="tl-date"><span class="t-en">Nov 2026</span><span class="t-ar">نوفمبر 2026</span></div><div><div class="tl-title"><span class="t-en">British Society for Surgery of the Hand (BSSH)</span><span class="t-ar">الجمعية البريطانية لجراحة اليد (BSSH)</span></div><div class="tl-sub"><span class="t-en">International Member</span><span class="t-ar">عضو دولي</span></div></div></div>
       <div class="tl-item"><div class="tl-date">2026</div><div><div class="tl-title">AO Trauma</div><div class="tl-sub"><span class="t-en">Member</span><span class="t-ar">عضو</span></div></div></div>
       <div class="tl-item"><div class="tl-date">2024</div><div><div class="tl-title"><span class="t-en">Egyptian Orthopaedic Association (EOA)</span><span class="t-ar">الجمعية المصرية لجراحة العظام (EOA)</span></div><div class="tl-sub"><span class="t-en">Member</span><span class="t-ar">عضو</span></div></div></div>
       <div class="tl-item"><div class="tl-date">2019</div><div><div class="tl-title"><span class="t-en">World Association against Infection in Orthopaedics and Trauma (WAIOT)</span><span class="t-ar">الجمعية العالمية لمكافحة العدوى في جراحة العظام والإصابات (WAIOT)</span></div><div class="tl-sub"><span class="t-en">Active Member</span><span class="t-ar">عضو عامل</span></div></div></div>
     </div>
-  </section>
-
+  </div></details></section>
   <!-- PROFILES -->
   <section id="profiles">
     <div class="sec-head"><h2><span aria-hidden="true">🔗 </span><span class="t-en">Academic Profiles</span><span class="t-ar">الحسابات الأكاديمية</span></h2></div>
     <div class="profiles" id="profiles-grid"></div>
   </section>
-
   <!-- CONTACT -->
   <section id="contact">
     <div class="contact">
@@ -466,5 +503,121 @@ header{border-top:4px solid #2aa9ad}
   setLang(fromUrl || saved || 'en');
   document.getElementById('langBtn').onclick=()=>setLang(document.body.classList.contains('ar')?'en':'ar');
 </script>
+<script>
+/* ===== الأرقام المتغيرة: عدّلها هنا فقط ===== */
+const NUMBERS = { reviews: '8+', publications: '3', memberships: '4' };
+document.querySelectorAll('[data-n]').forEach(e=>e.textContent=NUMBERS[e.dataset.n]);
+</script>
+<script>
+addEventListener('scroll',()=>{const m=document.documentElement.scrollHeight-innerHeight;progress.style.transform=`scaleX(${m?scrollY/m:0})`},{passive:true});
+function openTarget(){const d=document.querySelector((location.hash||'#none')+' details');if(d){d.open=true;d.closest('section').scrollIntoView()}}
+addEventListener('hashchange',openTarget);openTarget();
+if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion:reduce)').matches){
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const t=e.target;io.unobserve(t);
+    if(t.matches('.stat b')){const s=t.textContent,n=parseInt(s);if(n<100){let t0;const f=ts=>{t0??=ts;const p=Math.min((ts-t0)/1200,1);t.textContent=Math.round(n*p)+s.replace(/\d+/,'');if(p<1)requestAnimationFrame(f)};requestAnimationFrame(f)}}
+    else t.classList.add('in')}),{threshold:.12});
+  document.querySelectorAll('.stat b').forEach(e=>io.observe(e));
+  document.querySelectorAll('.sec-head,.lead,.quote,.tags,.pub,.series a,.card,#profiles-grid,.contact').forEach(e=>{if(e.closest('.fold'))return;
+    if(!e.matches('.series a')){e.classList.add('rv')}else{e.parentElement.classList.add('rv')}
+    io.observe(e.matches('.series a')?e.parentElement:e)});
+}
+</script>
+<style>
+/* glow layer */
+@property --a{syntax:'<angle>';inherits:false;initial-value:0deg}
+.pub,.card,.prof,.stat{position:relative;border:2px solid transparent;border-radius:12px;background:linear-gradient(var(--paper),var(--paper)) padding-box,conic-gradient(from var(--a),#cfe3e6 0 55%,#17c3d6 70%,#bff6ff 75%,#17c3d6 80%,#cfe3e6 95%) border-box;box-shadow:0 0 16px rgba(23,195,214,.18)}
+.stat{padding:14px;text-align:center}
+.series a{border:2px solid transparent;background:linear-gradient(var(--deep),var(--deep)) padding-box,conic-gradient(from var(--a),#1f3a52 0 55%,#6fd3e3 70%,#fff 75%,#6fd3e3 80%,#1f3a52 95%) border-box}
+section{position:relative}
+section::before,footer::before,header::after{content:"";position:absolute;inset-inline:0;top:0;height:2px;background:linear-gradient(90deg,transparent 20%,#17c3d6 42%,#bff6ff 50%,#17c3d6 58%,transparent 80%) 0 0/200% 100%;box-shadow:0 0 10px rgba(111,211,227,.35)}
+header::after{top:auto;bottom:-2px}
+footer{position:relative}
+.sec-head h2::after,#contact h2::after{content:"";display:block;width:90px;height:3px;margin-top:10px;border-radius:3px;background:linear-gradient(90deg,#17c3d6,#bff6ff,#17c3d6) 0 0/200% 100%;box-shadow:0 0 12px rgba(23,195,214,.8)}
+.tl{position:relative}
+.tl-item{position:relative;padding-inline-start:22px}
+.tl-item::before{content:"";position:absolute;inset-inline-start:0;top:0;bottom:0;width:2px;background:linear-gradient(transparent,#17c3d6,transparent);box-shadow:0 0 8px #6fd3e3}
+.tl-item::after{content:"";position:absolute;inset-inline-start:-4px;top:30px;width:10px;height:10px;border-radius:50%;background:#bff6ff;box-shadow:0 0 0 2px #17c3d6,0 0 12px 3px rgba(23,195,214,.7)}
+.tag{border-color:#17c3d6;box-shadow:0 0 8px rgba(23,195,214,.3)}
+.btn{position:relative;overflow:hidden;box-shadow:0 0 14px rgba(111,211,227,.35)}
+.hero{overflow:hidden;isolation:isolate}
+.hero .photo::after{content:"";position:absolute;inset:-14px;border-radius:50%;border:2px dashed rgba(111,211,227,.55)}
+@media(prefers-reduced-motion:no-preference){
+@keyframes orbit{to{--a:360deg}}
+@keyframes flow{to{background-position:-200% 0}}
+@keyframes pulse{50%{box-shadow:0 0 0 2px #17c3d6,0 0 18px 7px rgba(23,195,214,.55)}}
+@keyframes shine{60%,100%{left:130%}}
+@keyframes glowtext{50%{text-shadow:0 0 18px rgba(111,211,227,.9)}}
+.pub,.card,.prof,.stat,.series a{animation:orbit 5s linear infinite}
+section::before,footer::before,header::after,.sec-head h2::after,#contact h2::after{animation:flow 3.5s linear infinite}
+.tl-item::after{animation:pulse 2s ease-in-out infinite}
+.hero .photo::after{animation:spin 18s linear infinite reverse}
+.hero .motto,.hero h1{animation:up .8s .6s both,glowtext 3.5s 1.5s ease-in-out infinite}
+.btn::after{content:"";position:absolute;top:0;bottom:0;left:-60%;width:40%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.55),transparent);animation:shine 3.5s infinite}
+}
+</style>
+<style>
+/* living glass header */
+header{border-top:0;border-bottom:1px solid rgba(191,246,255,.35);background:linear-gradient(120deg,rgba(10,18,32,.93),rgba(15,100,120,.84),rgba(10,18,32,.93),rgba(28,130,140,.84),rgba(10,18,32,.93)) 0 0/300% 100%;-webkit-backdrop-filter:blur(14px) saturate(180%);backdrop-filter:blur(14px) saturate(180%);box-shadow:inset 0 1px 0 rgba(255,255,255,.3),0 6px 24px rgba(10,18,32,.35)}
+header::before{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(105deg,transparent 40%,rgba(255,255,255,.22) 50%,transparent 60%) 0 0/250% 100%}
+.nav{position:relative}
+.brand{color:#fff;text-shadow:0 0 12px rgba(111,211,227,.9)}
+.lang,.menu{color:#fff;background:rgba(255,255,255,.12);border-color:rgba(191,246,255,.45);border-radius:999px;box-shadow:inset 0 1px 0 rgba(255,255,255,.35),0 0 12px rgba(111,211,227,.35)}
+.links a{color:#e6f6f9}
+@media(max-width:900px){.links{background:rgba(10,18,32,.95)}}
+@media(prefers-reduced-motion:no-preference){
+header{animation:liquid 9s linear infinite}
+header::before{animation:flow 4.5s linear infinite}
+@keyframes liquid{to{background-position:-300% 0}}
+}
+</style>
+<style>body.ar .hero h1,body.ar .brand{font-family:"Amiri",var(--ar);font-weight:700}body.ar .brand{font-size:23px}</style>
+<style>
+/* orbit ring */
+.hero .photo::after{border:0;inset:-20px;background:
+ radial-gradient(circle,#fff 0 3px,#6fd3e3 4px,rgba(111,211,227,.35) 6px,transparent 9px) 50% 0/18px 18px no-repeat,
+ radial-gradient(circle,#fff 0 2px,#6fd3e3 3px,rgba(111,211,227,.3) 5px,transparent 8px) 50% 100%/18px 18px no-repeat,
+ radial-gradient(closest-side,transparent calc(100% - 10px),rgba(111,211,227,.5) calc(100% - 9px),transparent calc(100% - 8px))}
+/* floating capsule header */
+header,header:hover{background:none;border:0;box-shadow:none;-webkit-backdrop-filter:none;backdrop-filter:none;animation:none;padding:12px 12px 0;height:76px;top:0}
+header::before,header::after{display:none}
+header .nav{margin:0 auto;max-width:1120px;height:62px;padding:0 10px 0 18px;gap:8px;border-radius:999px;border:1.5px solid transparent;
+ background:linear-gradient(rgba(16,32,52,.82),rgba(16,32,52,.82)) padding-box,conic-gradient(from var(--a),rgba(111,211,227,.25) 0 55%,#6fd3e3 70%,#fff 75%,#6fd3e3 80%,rgba(111,211,227,.25) 95%) border-box;
+ -webkit-backdrop-filter:blur(16px) saturate(180%);backdrop-filter:blur(16px) saturate(180%);box-shadow:0 8px 26px rgba(10,18,32,.35),0 0 18px rgba(111,211,227,.25)}
+body.ar header .nav{padding:0 18px 0 10px}
+header .brand{white-space:nowrap;font-size:17px}
+body.ar header .brand{font-size:22px}
+header .lang,header .menu{padding:5px 12px;font-size:14px}
+.hero.hero{margin-top:-76px;padding-top:108px}
+html{scroll-padding-top:84px}
+@media(max-width:900px){header .links{background:#0f1c2e;top:82px;inset-inline:16px;border-radius:18px;padding:8px 22px;border:1px solid rgba(111,211,227,.4)}}
+@media(prefers-reduced-motion:no-preference){header .nav{animation:orbit 6s linear infinite}}
+</style>
+<style>
+.pearl{margin-top:12px;padding:10px 14px;border-inline-start:3px solid #17c3d6;background:#e9f8fa;border-radius:8px;font-size:15.5px}
+.oba-name{font-family:var(--serif);color:var(--accent);font-size:19px;margin-top:8px}
+body.ar .oba-name{text-align:right}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:28px}
+.step{text-align:center}.step .ico{font-size:34px}.step h3{margin:6px 0}
+.oba-note{margin-top:20px;font-size:15px;color:var(--muted)}
+.oba-cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:18px}
+.oba-cta .btn{color:var(--deep)}
+@media(max-width:700px){.steps{grid-template-columns:1fr}}
+</style>
+<script>
+/* ===== حالة وسؤال: ارفع الصورة إلى المستودع ثم املأ الحقول. يظهر القسم عند كتابة اسم الصورة ===== */
+const CASE = { image: '', qEn: '', qAr: '', aEn: '', aAr: '' };
+if(CASE.image){
+  document.getElementById('caseImg').src=CASE.image;
+  document.querySelectorAll('[data-c]').forEach(e=>e.textContent=CASE[e.dataset.c]);
+  document.getElementById('case').hidden=false;
+}
+</script>
+<style>
+.case-box{max-width:640px;margin-inline:auto;text-align:center}
+.case-box img{width:100%;border-radius:8px}
+.case-q{font-size:20px;font-weight:600;margin:16px 0}
+.case-box summary{cursor:pointer;font-weight:600;color:var(--accent)}
+.case-box details p{margin-top:10px}
+</style>
 </body>
 </html>
