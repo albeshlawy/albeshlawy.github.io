@@ -526,7 +526,7 @@ if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion:redu
 /* glow layer */
 @property --a{syntax:'<angle>';inherits:false;initial-value:0deg}
 .pub,.card,.prof,.stat{position:relative;border:2px solid transparent;border-radius:12px;background:var(--paper);box-shadow:0 0 16px rgba(23,195,214,.18)}
-.pub::before,.card::before,.prof::before,.stat::before{content:"";position:absolute;inset:-2px;border-radius:inherit;padding:2px;pointer-events:none;background:conic-gradient(from var(--a),#cfe3e6 0 55%,#17c3d6 70%,#bff6ff 75%,#17c3d6 80%,#cfe3e6 95%);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude}
+.pub::before,.card::before,.prof::before,.stat::before{content:"";position:absolute;inset:-2px;border-radius:inherit;padding:2px;pointer-events:none;background:conic-gradient(from var(--a),rgba(23,195,214,.22) 0 50%,#17c3d6 68%,#bff6ff 75%,#17c3d6 82%,rgba(23,195,214,.22) 97%);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude}
 .stat{padding:14px;text-align:center}
 .series a{border:2px solid transparent;background:linear-gradient(var(--deep),var(--deep)) padding-box,conic-gradient(from var(--a),#1f3a52 0 55%,#6fd3e3 70%,#fff 75%,#6fd3e3 80%,#1f3a52 95%) border-box}
 section{position:relative}
