@@ -173,6 +173,14 @@ header{border-top:4px solid #2aa9ad}
 .series.mini{grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
 .series.mini b{font-size:15px}
 body.ar .gtitle,body.ar .sub-head{text-align:right}
+
+/* stacked sections: every group with its series visible */
+.gpanel{margin:22px auto 0;animation:none}
+.gtitle{display:flex;align-items:center;gap:10px;padding-bottom:12px;margin-bottom:16px;border-bottom:1px solid rgba(111,211,227,.25)}
+.gtitle:before{content:"";width:6px;height:22px;border-radius:3px;background:var(--brass)}
+.series.sub:not(.mini){grid-template-columns:repeat(3,minmax(0,1fr))}
+.gpanel#grp-cases .series.sub{grid-template-columns:repeat(3,minmax(0,1fr))}
+
 @media(max-width:760px){.series.groups{grid-template-columns:1fr}.series.mini{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.gpanel{padding:14px}}
 .hero .dua{grid-column:1/-1;justify-self:center;margin:0 auto}
 @media(min-width:801px){.hero{padding-top:44px}}
@@ -381,12 +389,13 @@ section:has(.fold){padding-block:28px}
   </section>
   <section id="channel">
     <div class="sec-head"><h2><span aria-hidden="true">🎬 </span><span class="t-en">Educational YouTube channel</span><span class="t-ar">القناة التعليمية على يوتيوب</span></h2></div>
-    <div class="series groups">
-      <a href="#grp-academy" class="grp" data-g="academy" role="button" aria-expanded="false"><img src="https://i.ytimg.com/vi/J1NoVPgG8c0/hqdefault.jpg" alt="Hand Surgery Academy" loading="lazy"><b>✋ Hand Surgery Academy</b><span class="t-en">Core curriculum, guidelines and clinical tests</span><span class="t-ar">المنهج الأساسي والأدلة الإرشادية والاختبارات السريرية</span><em>3 series</em></a>
-      <a href="#grp-sweets" class="grp" data-g="sweets" role="button" aria-expanded="false"><img src="https://i.ytimg.com/vi/UAadfFkkZtI/hqdefault.jpg" alt="Orthopaedic Sweets" loading="lazy"><b>🍬 Orthopaedic Sweets</b><span class="t-en">Short orthopaedic pearls, by region</span><span class="t-ar">فوائد قصيرة في جراحة العظام حسب المنطقة</span><em>8 playlists</em></a>
-      <a href="#grp-quick" class="grp" data-g="quick" role="button" aria-expanded="false"><img src="https://i.ytimg.com/vi/HVz9U0VT72w/hqdefault.jpg" alt="Quick Review" loading="lazy"><b>⚡ Quick Review</b><span class="t-en">Mnemonics and surgical maxims</span><span class="t-ar">حيل الحفظ والحِكَم الجراحية</span><em>2 series</em></a>
-      <a href="https://www.youtube.com/playlist?list=PLMoZbw187lkM" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/g2j4CpA3DyM/hqdefault.jpg" alt="Clinical Footprints" loading="lazy"><b>📚 Clinical Footprints</b><span class="t-en">Videos of published cases</span><span class="t-ar">عروض مرئية للحالات المنشورة</span></a>    </div>
-    <div class="gpanel" id="grp-academy" hidden>
+    <div class="gpanel" id="grp-cases">
+      <div class="gtitle"><span class="t-en">Clinical Footprints</span><span class="t-ar">Clinical Footprints</span></div>
+    <div class="series sub">
+      <a href="https://www.youtube.com/playlist?list=PLMoZbw187lkM" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/g2j4CpA3DyM/hqdefault.jpg" alt="Clinical Footprints" loading="lazy"><b>📚 Clinical Footprints</b><span class="t-en">Videos of published cases</span><span class="t-ar">عروض مرئية للحالات المنشورة</span></a>
+    </div>
+    </div>
+    <div class="gpanel" id="grp-academy">
       <div class="gtitle"><span class="t-en">Hand Surgery Academy</span><span class="t-ar">أكاديمية جراحة اليد</span></div>
     <div class="series sub">
       <a href="https://www.youtube.com/playlist?list=PLQPS3tRkOSC4" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/J1NoVPgG8c0/hqdefault.jpg" alt="Hand Surgery Core" loading="lazy"><b>✋ Hand Surgery Core</b><span class="t-en">A structured hand-surgery curriculum</span><span class="t-ar">منهج متدرج في جراحة اليد</span></a>
@@ -394,7 +403,7 @@ section:has(.fold){padding-block:28px}
       <a href="https://www.youtube.com/playlist?list=PLB8F6Zg4cOmk" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/H1TYjAARtos/hqdefault.jpg" alt="Hand Examination Tests" loading="lazy"><b>🔍 Hand Examination Tests</b><span class="t-en">Clinical tests, one per episode</span><span class="t-ar">اختبارات الفحص السريري، اختبار في كل حلقة</span></a>
     </div>
     </div>
-    <div class="gpanel" id="grp-sweets" hidden>
+    <div class="gpanel" id="grp-sweets">
       <div class="gtitle"><span class="t-en">Orthopaedic Sweets</span><span class="t-ar">فوائد جراحة العظام</span></div>
     <div class="series sub mini">
       <a href="https://www.youtube.com/playlist?list=PLf1ROi-OLbqc" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/EcXjMCUsMoU/hqdefault.jpg" alt="Fracture Essentials" loading="lazy"><b>🍬 Fracture Essentials</b></a>
@@ -407,7 +416,7 @@ section:has(.fold){padding-block:28px}
       <a href="https://www.youtube.com/playlist?list=PLUVtpgDDw1hQ" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/-7Y9F9s9yNY/hqdefault.jpg" alt="Ankle Essentials" loading="lazy"><b>🍬 Ankle Essentials</b></a>
     </div>
     </div>
-    <div class="gpanel" id="grp-quick" hidden>
+    <div class="gpanel" id="grp-quick">
       <div class="gtitle"><span class="t-en">Quick Review</span><span class="t-ar">مراجعة سريعة</span></div>
     <div class="series sub">
       <a href="https://www.youtube.com/playlist?list=PLKVoHGpoI7SU" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/HVz9U0VT72w/hqdefault.jpg" alt="Remember It" loading="lazy"><b>🧠 Remember It</b><span class="t-en">Anatomy mnemonics</span><span class="t-ar">حيل لحفظ التشريح</span></a>
@@ -792,12 +801,6 @@ body.ar .mn-by{font-family:var(--ar)}
   new MutationObserver(paint).observe(document.body,{attributes:true,attributeFilter:['class']});
   paint();
 })();
-</script>
-<script>
-document.querySelectorAll('.series.groups .grp').forEach(function(g){g.addEventListener('click',function(e){e.preventDefault();var id=g.dataset.g,open=g.getAttribute('aria-expanded')==='true';
-document.querySelectorAll('.series.groups .grp').forEach(function(x){x.setAttribute('aria-expanded','false')});
-document.querySelectorAll('.gpanel').forEach(function(x){x.hidden=true});
-if(!open){g.setAttribute('aria-expanded','true');var p=document.getElementById('grp-'+id);p.hidden=false;setTimeout(function(){p.scrollIntoView({behavior:'smooth',block:'nearest'})},60)}})});
 </script>
 </body>
 </html>
