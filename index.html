@@ -154,16 +154,26 @@ header{border-top:4px solid #2aa9ad}
 @media(max-width:760px){.series{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.series a:nth-child(n){transform:none}.series b{font-size:15px}.series a>b,.series a>span{padding-inline:10px}}
 @media(prefers-reduced-motion:reduce){.series a{transition:none}}
 
-/* more series: centred last card, Sweets Essentials sub-grid */
-.series:not(.mini) a:last-child:nth-child(3n+1){grid-column:2;transform:none}
-.sub-head{max-width:940px;margin:44px auto 18px;font-family:var(--serif);font-size:20px;color:#fff;direction:ltr;text-align:left}
-body.ar .sub-head{direction:rtl;text-align:right}
-.series.mini{grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
-.series.mini a:nth-child(n){transform:none}
-.series.mini a:hover{transform:translateY(-6px) scale(1.04)}
+/* grouped series: groups first, details open on click */
+.series.groups{grid-template-columns:repeat(2,minmax(0,1fr));max-width:760px}
+.series.groups a{cursor:pointer;position:relative}
+.series.groups a:not(.grp) b::after{content:" ↗";color:var(--brass)}
+.series.groups a em{font-style:normal;font-size:12px;color:var(--brass);letter-spacing:.06em;text-transform:uppercase;padding:0 14px 12px;display:block;margin-top:-4px}
+.series.groups a[aria-expanded="true"]{outline:2px solid var(--brass);outline-offset:3px}
+.gpanel{max-width:940px;margin:26px auto 0;padding:22px;border:1px solid rgba(111,211,227,.28);border-radius:18px;background:rgba(19,40,62,.55);animation:gopen .35s ease}
+@keyframes gopen{from{opacity:0;transform:translateY(-10px)}to{opacity:1;transform:none}}
+.gpanel[hidden]{display:none}
+.gtitle{font-family:var(--serif,'Roboto Slab',serif);font-size:20px;color:#fff;margin:0 0 16px}
+.series.sub{max-width:none;margin:0 auto}
+.series.sub:not(.mini){grid-template-columns:repeat(3,minmax(0,1fr))}
+@media(max-width:760px){.series.sub:not(.mini){grid-template-columns:repeat(2,minmax(0,1fr))}}
+.series.sub a:nth-child(n){transform:none}
+.series.sub a:hover{transform:translateY(-6px) scale(1.03)}
+.sub-head{margin:26px 0 14px;font-family:'Roboto Slab',serif;font-size:17px;color:var(--brass)}
+.series.mini{grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
 .series.mini b{font-size:15px}
-.series.mini a{padding-bottom:12px}
-@media(max-width:760px){.series.mini{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.series:not(.mini) a:last-child:nth-child(3n+1){grid-column:auto}.sub-head{font-size:17px}}
+body.ar .gtitle,body.ar .sub-head{text-align:right}
+@media(max-width:760px){.series.groups{grid-template-columns:1fr}.series.mini{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.gpanel{padding:14px}}
 .hero .dua{grid-column:1/-1;justify-self:center;margin:0 auto}
 @media(min-width:801px){.hero{padding-top:44px}}
 /* stacked, centred hero at every width */
@@ -371,25 +381,38 @@ section:has(.fold){padding-block:28px}
   </section>
   <section id="channel">
     <div class="sec-head"><h2><span aria-hidden="true">🎬 </span><span class="t-en">Educational YouTube channel</span><span class="t-ar">القناة التعليمية على يوتيوب</span></h2></div>
-    <div class="series">
-      <a href="https://www.youtube.com/playlist?list=PLMoZbw187lkM" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/g2j4CpA3DyM/hqdefault.jpg" alt="Clinical Footprints" loading="lazy"><b>📚 Clinical Footprints</b><span class="t-en">Videos of published cases</span><span class="t-ar">عروض مرئية للحالات المنشورة</span></a>
+    <div class="series groups">
+      <a href="#grp-academy" class="grp" data-g="academy" role="button" aria-expanded="false"><img src="https://i.ytimg.com/vi/J1NoVPgG8c0/hqdefault.jpg" alt="Hand Surgery Academy" loading="lazy"><b>✋ Hand Surgery Academy</b><span class="t-en">Core curriculum, guidelines and clinical tests</span><span class="t-ar">المنهج الأساسي والأدلة الإرشادية والاختبارات السريرية</span><em>3 series</em></a>
+      <a href="#grp-sweets" class="grp" data-g="sweets" role="button" aria-expanded="false"><img src="https://i.ytimg.com/vi/UAadfFkkZtI/hqdefault.jpg" alt="Orthopaedic Sweets" loading="lazy"><b>🍬 Orthopaedic Sweets</b><span class="t-en">Short orthopaedic pearls, by region</span><span class="t-ar">فوائد قصيرة في جراحة العظام حسب المنطقة</span><em>8 playlists</em></a>
+      <a href="#grp-quick" class="grp" data-g="quick" role="button" aria-expanded="false"><img src="https://i.ytimg.com/vi/HVz9U0VT72w/hqdefault.jpg" alt="Quick Review" loading="lazy"><b>⚡ Quick Review</b><span class="t-en">Mnemonics and surgical maxims</span><span class="t-ar">حيل الحفظ والحِكَم الجراحية</span><em>2 series</em></a>
+      <a href="https://www.youtube.com/playlist?list=PLMoZbw187lkM" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/g2j4CpA3DyM/hqdefault.jpg" alt="Clinical Footprints" loading="lazy"><b>📚 Clinical Footprints</b><span class="t-en">Videos of published cases</span><span class="t-ar">عروض مرئية للحالات المنشورة</span></a>    </div>
+    <div class="gpanel" id="grp-academy" hidden>
+      <div class="gtitle"><span class="t-en">Hand Surgery Academy</span><span class="t-ar">أكاديمية جراحة اليد</span></div>
+    <div class="series sub">
       <a href="https://www.youtube.com/playlist?list=PLQPS3tRkOSC4" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/J1NoVPgG8c0/hqdefault.jpg" alt="Hand Surgery Core" loading="lazy"><b>✋ Hand Surgery Core</b><span class="t-en">A structured hand-surgery curriculum</span><span class="t-ar">منهج متدرج في جراحة اليد</span></a>
-      <a href="https://www.youtube.com/@ahmedalbeshlawy/playlists" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/UAadfFkkZtI/hqdefault.jpg" alt="Orthopaedic Sweets" loading="lazy"><b>🍬 Orthopaedic Sweets</b><span class="t-en">Short orthopaedic pearls</span><span class="t-ar">فوائد قصيرة في جراحة العظام</span></a>
       <a href="https://www.youtube.com/playlist?list=PLWNUp6x7MA1Y" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/aAQlgkmY2eU/hqdefault.jpg" alt="Hand Surgery Guidelines" loading="lazy"><b>📘 Hand Surgery Guidelines</b><span class="t-en">Official guidelines, summarised</span><span class="t-ar">خلاصة الأدلة الإرشادية الرسمية</span></a>
-      <a href="https://www.youtube.com/playlist?list=PLKVoHGpoI7SU" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/HVz9U0VT72w/hqdefault.jpg" alt="Remember It" loading="lazy"><b>🧠 Remember It</b><span class="t-en">Anatomy mnemonics</span><span class="t-ar">حيل لحفظ التشريح</span></a>
       <a href="https://www.youtube.com/playlist?list=PLB8F6Zg4cOmk" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/H1TYjAARtos/hqdefault.jpg" alt="Hand Examination Tests" loading="lazy"><b>🔍 Hand Examination Tests</b><span class="t-en">Clinical tests, one per episode</span><span class="t-ar">اختبارات الفحص السريري، اختبار في كل حلقة</span></a>
+    </div>
+    </div>
+    <div class="gpanel" id="grp-sweets" hidden>
+      <div class="gtitle"><span class="t-en">Orthopaedic Sweets</span><span class="t-ar">فوائد جراحة العظام</span></div>
+    <div class="series sub mini">
+      <a href="https://www.youtube.com/playlist?list=PLf1ROi-OLbqc" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/EcXjMCUsMoU/hqdefault.jpg" alt="Fracture Essentials" loading="lazy"><b>🍬 Fracture Essentials</b></a>
+      <a href="https://www.youtube.com/playlist?list=PLVZeMmRYYx8I" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/bHZiK0diISg/hqdefault.jpg" alt="Wrist Essentials" loading="lazy"><b>🍬 Wrist Essentials</b></a>
+      <a href="https://www.youtube.com/playlist?list=PLTlcXl5dqvq8" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/1Gx55Lh2KkU/hqdefault.jpg" alt="Paediatric Essentials" loading="lazy"><b>🍬 Paediatric Essentials</b></a>
+      <a href="https://www.youtube.com/playlist?list=PLAFsn8ncYnAA" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/sA9gbuBTS90/hqdefault.jpg" alt="Knee Essentials" loading="lazy"><b>🍬 Knee Essentials</b></a>
+      <a href="https://www.youtube.com/playlist?list=PLON9gQf4I04U" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/UP3TUx3_Ibs/hqdefault.jpg" alt="Finger Essentials" loading="lazy"><b>🍬 Finger Essentials</b></a>
+      <a href="https://www.youtube.com/playlist?list=PLKul9rDRCQzQ" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/5rMtA4HrZ_E/hqdefault.jpg" alt="Nerve Essentials" loading="lazy"><b>🍬 Nerve Essentials</b></a>
+      <a href="https://www.youtube.com/playlist?list=PLXcT2X5RBIfU" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/Th393SlrtbE/hqdefault.jpg" alt="Elbow Essentials" loading="lazy"><b>🍬 Elbow Essentials</b></a>
+      <a href="https://www.youtube.com/playlist?list=PLUVtpgDDw1hQ" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/-7Y9F9s9yNY/hqdefault.jpg" alt="Ankle Essentials" loading="lazy"><b>🍬 Ankle Essentials</b></a>
+    </div>
+    </div>
+    <div class="gpanel" id="grp-quick" hidden>
+      <div class="gtitle"><span class="t-en">Quick Review</span><span class="t-ar">مراجعة سريعة</span></div>
+    <div class="series sub">
+      <a href="https://www.youtube.com/playlist?list=PLKVoHGpoI7SU" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/HVz9U0VT72w/hqdefault.jpg" alt="Remember It" loading="lazy"><b>🧠 Remember It</b><span class="t-en">Anatomy mnemonics</span><span class="t-ar">حيل لحفظ التشريح</span></a>
       <a href="https://www.youtube.com/playlist?list=PLbiAR9FJVsfM" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/2BQIOj47C9s/hqdefault.jpg" alt="Margin Notes" loading="lazy"><b>📝 Margin Notes</b><span class="t-en">Short notes on surgical judgement</span><span class="t-ar">ملاحظات قصيرة في الممارسة الجراحية</span></a>
     </div>
-    <div class="sub-head" id="sweets-essentials"><span aria-hidden="true">🍬 </span><span class="t-en">Orthopaedic Sweets · Essentials</span><span class="t-ar">فوائد جراحة العظام · الأساسيات</span></div>
-    <div class="series mini">
-      <a href="https://www.youtube.com/playlist?list=PLf1ROi-OLbqc" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/EcXjMCUsMoU/hqdefault.jpg" alt="Fracture Essentials" loading="lazy"><b>Fracture Essentials</b></a>
-      <a href="https://www.youtube.com/playlist?list=PLVZeMmRYYx8I" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/bHZiK0diISg/hqdefault.jpg" alt="Wrist Essentials" loading="lazy"><b>Wrist Essentials</b></a>
-      <a href="https://www.youtube.com/playlist?list=PLTlcXl5dqvq8" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/1Gx55Lh2KkU/hqdefault.jpg" alt="Paediatric Essentials" loading="lazy"><b>Paediatric Essentials</b></a>
-      <a href="https://www.youtube.com/playlist?list=PLAFsn8ncYnAA" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/sA9gbuBTS90/hqdefault.jpg" alt="Knee Essentials" loading="lazy"><b>Knee Essentials</b></a>
-      <a href="https://www.youtube.com/playlist?list=PLON9gQf4I04U" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/UP3TUx3_Ibs/hqdefault.jpg" alt="Finger Essentials" loading="lazy"><b>Finger Essentials</b></a>
-      <a href="https://www.youtube.com/playlist?list=PLKul9rDRCQzQ" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/5rMtA4HrZ_E/hqdefault.jpg" alt="Nerve Essentials" loading="lazy"><b>Nerve Essentials</b></a>
-      <a href="https://www.youtube.com/playlist?list=PLXcT2X5RBIfU" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/Th393SlrtbE/hqdefault.jpg" alt="Elbow Essentials" loading="lazy"><b>Elbow Essentials</b></a>
-      <a href="https://www.youtube.com/playlist?list=PLUVtpgDDw1hQ" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/-7Y9F9s9yNY/hqdefault.jpg" alt="Ankle Essentials" loading="lazy"><b>Ankle Essentials</b></a>
     </div>
     <a class="btn solid" href="https://www.youtube.com/@ahmedalbeshlawy" target="_blank" rel="noopener"><span class="t-en">Watch on YouTube</span><span class="t-ar">المشاهدة على يوتيوب</span></a>
   </section>
@@ -769,6 +792,12 @@ body.ar .mn-by{font-family:var(--ar)}
   new MutationObserver(paint).observe(document.body,{attributes:true,attributeFilter:['class']});
   paint();
 })();
+</script>
+<script>
+document.querySelectorAll('.series.groups .grp').forEach(function(g){g.addEventListener('click',function(e){e.preventDefault();var id=g.dataset.g,open=g.getAttribute('aria-expanded')==='true';
+document.querySelectorAll('.series.groups .grp').forEach(function(x){x.setAttribute('aria-expanded','false')});
+document.querySelectorAll('.gpanel').forEach(function(x){x.hidden=true});
+if(!open){g.setAttribute('aria-expanded','true');var p=document.getElementById('grp-'+id);p.hidden=false;setTimeout(function(){p.scrollIntoView({behavior:'smooth',block:'nearest'})},60)}})});
 </script>
 </body>
 </html>
