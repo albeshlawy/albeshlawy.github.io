@@ -229,6 +229,14 @@ section:has(.fold){padding-block:28px}
         <a class="btn" href="#contact"><span class="t-en">Get in touch</span><span class="t-ar">تواصل معي</span></a>
         <a class="btn" href="Albeshlawy_CV.pdf" download><span class="t-en">Download CV</span><span class="t-ar">تحميل السيرة الذاتية</span></a>
       </div>
+        <div class="mn" id="mn" role="group" aria-roledescription="carousel" aria-label="Margin Notes">
+          <div class="mn-e mn-sw" id="mnE" aria-hidden="true"></div>
+          <div class="mn-b mn-sw" id="mnB">
+            <div class="mn-k"><span class="t-en">Margin Notes</span><span class="t-ar">هوامش جراحية</span></div>
+            <div class="mn-t" id="mnT"></div><span class="mn-by" id="mnBy"></span>
+          </div>
+          <button class="mn-p" id="mnP" type="button" aria-label="Pause">❚❚</button>
+        </div>
     </div>
   </div>
 
@@ -665,6 +673,79 @@ section.alt,#contact,footer{background:rgba(255,255,255,.035)}
 .badge.status{background:rgba(240,185,80,.2);color:#ffd891}
 .oba-cta .btn:not(.solid){color:#fff}
 @media(prefers-reduced-motion:no-preference){.series a::before{animation:orbit 5s linear infinite}}
+
+/* ---- Margin Notes card (hero, below the buttons) ---- */
+.mn{position:relative;width:100%;max-width:620px;min-height:92px;margin:30px auto 0;border:1px solid #3f6b80;border-radius:12px;padding:16px 48px 16px 22px;display:flex;align-items:center;gap:18px;text-align:start;color:#fff;
+ background:linear-gradient(145deg,rgba(255,255,255,.12),rgba(255,255,255,.03));-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);box-shadow:0 8px 22px rgba(0,0,0,.25)}
+.mn::before{content:"";position:absolute;inset:-1px;border-radius:inherit;padding:1px;pointer-events:none;background:conic-gradient(from var(--a),rgba(111,211,227,0) 0 55%,#6fd3e3 72%,#fff 76%,#6fd3e3 80%,rgba(111,211,227,0) 95%);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;animation:orbit 6s linear infinite}
+.mn-e{font-size:40px;line-height:1;flex:none;width:52px;text-align:center}
+.mn-b{min-width:0;flex:1}
+.mn-k{font:600 11.5px/1.2 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--brass);margin-bottom:6px}
+body.ar .mn-k{font-family:var(--ar);letter-spacing:0;text-transform:none;font-size:13px}
+.mn-t{font-family:var(--serif);font-weight:600;font-size:22px;line-height:1.35}
+body.ar .mn-t{font-family:var(--ar);font-size:21px;line-height:1.6}
+.mn-by{display:block;margin-top:4px;font:400 13px/1.3 var(--sans);color:#9fdbe6}
+body.ar .mn-by{font-family:var(--ar)}
+.mn-by:empty{display:none}
+.mn-sw{transition:opacity .5s ease,transform .5s ease}
+.mn-sw.out{opacity:0;transform:translateY(6px)}
+.mn-p{position:absolute;top:8px;inset-inline-end:10px;width:24px;height:24px;border:0;border-radius:50%;background:transparent;color:#fff;opacity:.4;font-size:9px;cursor:pointer;display:grid;place-items:center}
+.mn:hover .mn-p,.mn-p:focus-visible{opacity:1;background:#ffffff1f}
+@media(max-width:800px){.mn{padding:14px 40px 14px 16px;gap:12px;min-height:84px}.mn-e{font-size:32px;width:40px}.mn-t{font-size:18px}body.ar .mn-t{font-size:17.5px}}
+@media(prefers-reduced-motion:reduce){.mn::before{animation:none}.mn-sw{transition:none}}
 </style>
+
+<script>
+/* Margin Notes: one note at a time. Change the two numbers to change the timing. */
+(function(){
+  var MIN_MS=6000, MS_PER_WORD=450;
+  var N=[
+   {e:"⏳",en:"A good surgeon knows how to operate; a better one knows when.",ar:"الجرّاح الجيد يعرف كيف يُجري العملية، والأفضل منه يعرف متى."},
+   {e:"🦴",en:"Don't fix a fragment you could swallow.",ar:"لا تُثبّت شظية كان بإمكانك تجاهلها."},
+   {e:"🧵",en:"Respect the soft tissue.",ar:"احترم الأنسجة الرخوة."},
+   {e:"👁️",en:"Exposure before incision.",ar:"خطّط للتعرّض قبل أن تشقّ."},
+   {e:"🔩",en:"Stable fixation, early motion.",ar:"تثبيت ثابت وحركة مبكرة."},
+   {e:"🩻",en:"Treat the patient, not the X-ray.",ar:"عالج المريض لا الأشعة."},
+   {e:"🧬",en:"Biology beats hardware every time.",ar:"البيولوجيا تتفوّق على المعدن دائماً."},
+   {e:"✋",en:"Position is everything.",ar:"الوضعية هي كل شيء."},
+   {e:"🪡",en:"Close with care.",ar:"أغلق الجرح بعناية."},
+   {e:"📏",en:"Plan for extension.",ar:"خطّط لإمكانية توسيع الشق."},
+   {e:"🧽",en:"A dry field is a safe field.",ar:"الحقل الجاف حقل آمن."},
+   {e:"🫀",en:"Protect the blood supply.",ar:"احمِ التروية الدموية."},
+   {e:"🧩",en:"Leave no dead space.",ar:"لا تترك فراغاً ميتاً."},
+   {e:"🪢",en:"Close without tension.",ar:"أغلق دون شدّ."},
+   {e:"🧼",en:"Asepsis is never optional.",ar:"التعقيم ليس خياراً أبداً."},
+   {e:"💧",en:"An abscess needs drainage.",ar:"الخُرّاج يحتاج إلى تصريف."},
+   {e:"🔍",en:"Examine before you image.",ar:"افحص قبل أن تصوّر."},
+   {e:"🩹",en:"Check nerves and circulation before and after every splint.",ar:"افحص الأعصاب والدورة الدموية قبل كل جبيرة وبعدها."},
+   {e:"🤝",en:"Ask for help early, not late.",ar:"اطلب المساعدة مبكراً لا متأخراً."},
+   {e:"🧭",en:"A good plan beats a fast hand.",ar:"الخطة الجيدة تتفوّق على اليد السريعة."},
+   {e:"🚧",en:"Zone II is no man's land.",ar:"المنطقة الثانية «أرض حرام».",by:{en:"Bunnell's term for flexor tendon zone II",ar:"مصطلح بانيل لمنطقة الأوتار القابضة الثانية"}},
+   {e:"🌱",en:"The most important result of any surgical operation is a live patient.",ar:"أهم نتيجة لأي عملية جراحية هي مريض حيّ.",by:{en:"Attributed to Charles H. Mayo",ar:"تُنسب إلى تشارلز هـ. مايو"}}
+  ];
+  var box=document.getElementById('mn'); if(!box) return;
+  var E=document.getElementById('mnE'),B=document.getElementById('mnB'),T=document.getElementById('mnT'),BY=document.getElementById('mnBy'),P=document.getElementById('mnP');
+  var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var i=Math.floor(Math.random()*N.length),el=0,dur=MIN_MS,paused=reduce,hold=false,busy=false;
+  function ar(){return document.body.classList.contains('ar')}
+  function paint(){
+    var n=N[i],a=ar();
+    E.textContent=n.e; T.textContent=a?n.ar:n.en; BY.textContent=n.by?(a?n.by.ar:n.by.en):''; 
+    dur=Math.max(MIN_MS,2500+n.en.split(/\s+/).length*MS_PER_WORD);
+    P.textContent=paused?'\u25B6':'\u275A\u275A'; P.setAttribute('aria-label',paused?(a?'تشغيل':'Play'):(a?'إيقاف مؤقت':'Pause'));
+    box.setAttribute('aria-label',a?'هوامش جراحية':'Margin Notes');
+  }
+  function next(){
+    if(busy)return; busy=true; el=0; E.classList.add('out'); B.classList.add('out');
+    setTimeout(function(){i=(i+1)%N.length;paint();E.classList.remove('out');B.classList.remove('out');busy=false},reduce?0:500);
+  }
+  setInterval(function(){ if(paused||hold||busy||document.hidden)return; el+=100; if(el>=dur)next(); },100);
+  P.addEventListener('click',function(){paused=!paused;paint()});
+  box.addEventListener('mouseenter',function(){hold=true}); box.addEventListener('mouseleave',function(){hold=false});
+  box.addEventListener('focusin',function(){hold=true}); box.addEventListener('focusout',function(){hold=false});
+  new MutationObserver(paint).observe(document.body,{attributes:true,attributeFilter:['class']});
+  paint();
+})();
+</script>
 </body>
 </html>
