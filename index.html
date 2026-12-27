@@ -247,38 +247,36 @@ section h2{text-shadow:0 0 24px rgba(138,180,255,.25)}
 .pub-group{color:#D6E4FF}
 .tl-item{border-top-color:rgba(138,180,255,.22)}
 
-/* ===== v5: aurora + neon (inspired by his Obsidian theme) ===== */
-html{background:#050914}
-body::before{background:
- radial-gradient(46vmax 40vmax at 4% 82%,rgba(255,120,50,.30),transparent 70%),
- radial-gradient(40vmax 34vmax at 22% 58%,rgba(230,60,190,.24),transparent 70%),
- radial-gradient(52vmax 42vmax at 92% 6%,rgba(120,80,255,.34),transparent 70%),
- radial-gradient(46vmax 40vmax at 98% 88%,rgba(20,200,220,.26),transparent 70%),
- radial-gradient(40vmax 30vmax at 50% 112%,rgba(255,170,60,.16),transparent 70%)!important}
-.hero.hero{background:linear-gradient(180deg,rgba(5,9,25,.55),rgba(8,14,40,.35))!important}
-section.alt{background:linear-gradient(180deg,rgba(8,14,44,.55),rgba(6,10,32,.35))!important}
+/* ===== v6: calm dark slate + glass (palette of his newtab page) ===== */
+:root{--accent:#8fd8e8;--brass:#8fd8e8}
+html{background:#070b12}
+body::before{background:radial-gradient(60vmax 45vmax at 10% 8%,rgba(70,130,170,.12),transparent 70%),radial-gradient(50vmax 40vmax at 94% 92%,rgba(60,110,160,.10),transparent 70%)!important}
+.hero.hero{background:linear-gradient(180deg,#070b12,#0a111c)!important}
+.hero::before{opacity:.6}
+section.alt{background:rgba(120,170,210,.04)!important}
 section:not(.alt):not(.hero){background:none!important}
-.stats{background:rgba(6,10,32,.35)}
-h2,.sec-head h2{color:#8DF6FF!important;text-shadow:0 0 14px rgba(40,225,255,.75),0 0 34px rgba(40,225,255,.35)}
-.sec-head h2::after,#contact h2::after{background:linear-gradient(90deg,#28E1FF,#B06CFF,#FF8A3D)!important;box-shadow:0 0 14px rgba(40,225,255,.7)!important;width:120px!important}
-.hero h1{text-shadow:0 0 22px rgba(40,225,255,.35)}
-.card,.pub,.prof,.stat,.fold{background:linear-gradient(160deg,rgba(40,140,255,.16),rgba(10,20,70,.35))!important;border:1px solid rgba(60,220,255,.5)!important;box-shadow:0 12px 34px rgba(0,0,20,.45),0 0 18px rgba(40,225,255,.14),inset 0 1px 0 rgba(255,255,255,.12)!important}
-.card:hover,.pub:hover,.prof:hover{border-color:#59EBFF!important;box-shadow:0 14px 40px rgba(0,0,20,.5),0 0 28px rgba(40,225,255,.4)!important}
-.stat b,.pub-n{color:#FFB35C!important;text-shadow:0 0 14px rgba(255,150,50,.5)}
-.btn.solid,.oba-cta .btn,.cta .btn.solid{background:linear-gradient(135deg,#3FE3FF,#5B8CFF)!important;border:1px solid #8DF6FF!important;color:#06102e!important;font-weight:700;box-shadow:0 0 18px rgba(40,225,255,.45)!important}.oba-cta .btn:not(.solid){background:rgba(10,20,70,.45)!important;color:#fff!important;border:1px solid rgba(60,220,255,.6)!important;box-shadow:0 0 12px rgba(40,225,255,.2)!important}
-.btn{border-color:rgba(60,220,255,.6)}
-.tag{background:rgba(40,225,255,.10)!important;border-color:rgba(60,220,255,.55)!important;color:#D9FBFF}
-.tags .tag:nth-child(5n+2){border-color:#B06CFF!important;background:rgba(176,108,255,.14)!important}
-.tags .tag:nth-child(5n+3){border-color:#FF8A3D!important;background:rgba(255,138,61,.13)!important}
-.tags .tag:nth-child(5n+4){border-color:#FF5FA2!important;background:rgba(255,95,162,.13)!important}
-.tags .tag:nth-child(5n+5){border-color:#8BE05A!important;background:rgba(139,224,90,.12)!important}
-.mn{background:linear-gradient(160deg,rgba(40,140,255,.18),rgba(10,20,70,.4))!important;border-color:rgba(60,220,255,.55)!important}
-.mn-k{color:#FFB35C!important}
-.pearl{background:rgba(255,138,61,.14)!important;border-inline-start-color:#FF8A3D!important}
-a{color:#8DF6FF}
-.tl-item::before{background:linear-gradient(transparent,#28E1FF,#B06CFF,transparent)!important}
-header{background:linear-gradient(120deg,rgba(6,10,34,.88),rgba(40,50,160,.7),rgba(6,10,34,.88))!important}
-.hero .photo::before{background:conic-gradient(#28E1FF,#B06CFF 25%,#FF8A3D 50%,#FF5FA2 75%,#28E1FF)!important}
+.stats{background:rgba(120,170,210,.03)}
+h2,.sec-head h2{color:#fff!important;text-shadow:none!important}
+.sec-head h2::after,#contact h2::after{background:linear-gradient(90deg,#8fd8e8,rgba(143,216,232,.15))!important;box-shadow:none!important;width:90px!important}
+.hero h1{text-shadow:none}
+.card,.pub,.prof,.stat,.fold,.mn{background:linear-gradient(160deg,rgba(70,110,170,.26),rgba(20,35,70,.38))!important;border:1px solid rgba(160,220,235,.42)!important;box-shadow:0 10px 28px rgba(0,0,0,.4),inset 0 1px 0 rgba(255,255,255,.10)!important;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+.card:hover,.pub:hover,.prof:hover{border-color:rgba(190,235,245,.75)!important;box-shadow:0 14px 34px rgba(0,0,0,.5),0 0 18px rgba(143,216,232,.22)!important}
+.card::before,.pub::before,.prof::before,.stat::before{opacity:.45}
+.stat b,.pub-n{color:#cfeff6!important;text-shadow:none!important}
+.mn-k{color:#8fd8e8!important}
+.btn{border:1px solid rgba(160,220,235,.5);box-shadow:none!important;background:rgba(70,110,170,.18)}
+.btn.solid,.oba-cta .btn,.cta .btn.solid{background:linear-gradient(135deg,#a6e3ef,#6fb8d6)!important;border:1px solid #bfeaf4!important;color:#06121c!important;font-weight:700;box-shadow:none!important}
+.oba-cta .btn:not(.solid){background:rgba(70,110,170,.2)!important;color:#fff!important;border:1px solid rgba(160,220,235,.5)!important}
+.tag{background:rgba(143,216,232,.09)!important;border-color:rgba(160,220,235,.4)!important;color:#e4f6fa;box-shadow:none!important}
+.pearl{background:rgba(143,216,232,.10)!important;border-inline-start:3px solid #8fd8e8!important}
+a{color:#8fd8e8}
+.tl-item::before{background:linear-gradient(transparent,#8fd8e8,transparent)!important;box-shadow:none!important}
+.tl-item::after{box-shadow:0 0 0 2px #8fd8e8!important;background:#e6f7fb!important}
+header{background:linear-gradient(120deg,rgba(8,14,24,.9),rgba(30,52,86,.8),rgba(8,14,24,.9))!important;border-bottom-color:rgba(160,220,235,.3)!important}
+section::before,footer::before,header::after{background:linear-gradient(90deg,transparent 20%,#8fd8e8 42%,#e6f7fb 50%,#8fd8e8 58%,transparent 80%) 0 0/200% 100%!important;box-shadow:none!important}
+.hero::after{box-shadow:none!important}
+.hero .photo::before{background:conic-gradient(#8fd8e8,#3f6f95 30%,#e6f7fb 50%,#1b2f55 75%,#8fd8e8)!important;box-shadow:0 0 22px rgba(143,216,232,.25)!important}
+#profiles{background:#0a111c!important}
 </style>
 <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&display=swap" rel="stylesheet">
 <meta name="color-scheme" content="dark">
