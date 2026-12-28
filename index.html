@@ -992,7 +992,7 @@ body.ar .gl-h{font-family:var(--ar)}
       var e=document.createElement('span'); e.className='gl-ep'; e.textContent=pad(g.ep);
       var t=document.createElement('b'); t.textContent=a?g.ar:g.en;
       var s=document.createElement('span'); s.className='gl-src'; s.textContent=g.src;
-      bd.appendChild(t); bd.appendChild(s); c.appendChild(e); c.appendChild(bd); grid.appendChild(c);
+      bd.appendChild(t); bd.appendChild(s); c.appendChild(bd); grid.appendChild(c);
     });
     if(!shown.length){var m=document.createElement('p'); m.className='gl-empty'; m.textContent=a?'لا توجد نتائج مطابقة.':'No matching videos.'; grid.appendChild(m)}
     ['gl-count','gl-count-ar'].forEach(function(id){var x=document.getElementById(id); if(x)x.textContent=pub.length});
@@ -1149,6 +1149,17 @@ body.ar .gl-h{font-family:var(--ar)}
 .gl-card .gl-body{padding:0;display:flex;flex-direction:column;align-items:center;gap:4px;width:100%}
 .gl-card .gl-ep{order:0!important;position:absolute!important;top:16px!important;inset-inline-start:16px!important;transform:none!important;width:26px!important;height:26px!important;margin:0!important;border-radius:8px!important;font-size:12px!important;z-index:2}
 .gl-grid{grid-template-columns:repeat(auto-fill,minmax(150px,1fr))!important}
+</style>
+<style>
+/* v10e: no number badge; profile-style fixed tilt on row edges */
+.gl-grid{grid-template-columns:repeat(6,1fr)!important;perspective:1100px;max-width:1000px}
+.gl-card{transition:transform .35s,box-shadow .35s}
+.gl-card:nth-child(6n+1){transform:rotateY(9deg)}
+.gl-card:nth-child(6n+2){transform:rotateY(4deg)}
+.gl-card:nth-child(6n+5){transform:rotateY(-4deg)}
+.gl-card:nth-child(6n){transform:rotateY(-9deg)}
+@media(max-width:900px){.gl-grid{grid-template-columns:repeat(3,1fr)!important}.gl-card:nth-child(n){transform:none}.gl-card:nth-child(3n+1){transform:rotateY(7deg)}.gl-card:nth-child(3n){transform:rotateY(-7deg)}}
+@media(max-width:520px){.gl-grid{grid-template-columns:repeat(2,1fr)!important}.gl-card:nth-child(n){transform:none}}
 </style>
 </body>
 </html>
