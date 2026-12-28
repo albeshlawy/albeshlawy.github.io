@@ -263,11 +263,15 @@ section h2{text-shadow:0 0 24px rgba(138,180,255,.25)}
       <a href="#publications"><span class="t-en">Publications</span><span class="t-ar">المنشورات</span></a>
       <a href="#channel"><span class="t-en">Channel</span><span class="t-ar">القناة</span></a>
       <a href="#guidelines"><span class="t-en">Guidelines</span><span class="t-ar">الأدلة</span></a>
-      <a href="#quiz"><span class="t-en">Quiz</span><span class="t-ar">اختبار</span></a>
-      <a href="#case"><span class="t-en">Case</span><span class="t-ar">حالة</span></a>
-      <a href="#experience"><span class="t-en">Experience</span><span class="t-ar">الخبرة</span></a>
-      <a href="#memberships"><span class="t-en">Memberships</span><span class="t-ar">العضويات</span></a>
-      <a href="#profiles"><span class="t-en">Profiles</span><span class="t-ar">الحسابات</span></a>
+      <a href="#quiz"><span class="t-en">Quiz &amp; Case</span><span class="t-ar">اختبار وحالة</span></a>
+      <div class="more" id="moreBox">
+        <button type="button" class="more-btn" id="moreBtn" aria-haspopup="true" aria-expanded="false"><span class="t-en">More</span><span class="t-ar">المزيد</span> <i aria-hidden="true">▾</i></button>
+        <div class="more-menu" id="moreMenu">
+          <a href="#experience"><span class="t-en">Experience</span><span class="t-ar">الخبرة</span></a>
+          <a href="#memberships"><span class="t-en">Memberships</span><span class="t-ar">العضويات</span></a>
+          <a href="#profiles"><span class="t-en">Profiles</span><span class="t-ar">الحسابات</span></a>
+        </div>
+      </div>
       <a href="#contact"><span class="t-en">Contact</span><span class="t-ar">التواصل</span></a>
     </nav>
     <button class="menu" id="menuBtn" aria-expanded="false"><span class="t-en">Menu</span><span class="t-ar">القائمة</span></button>
@@ -1218,5 +1222,29 @@ nav,.nav,header nav{border-color:rgba(111,211,227,.3)!important}
 .duo .case-fig img{height:200px;width:100%;object-fit:contain;background:#000}
 .duo .qz-links{display:flex;gap:10px;flex-wrap:wrap}
 </style>
+<style>
+/* v11b: calmer top bar, name stands out */
+header .nav{gap:14px!important;max-width:1180px!important}
+header .brand{font-size:22px!important;font-weight:700!important;letter-spacing:.2px;padding-inline-end:20px;margin-inline-end:4px;border-inline-end:1px solid rgba(111,211,227,.35);background:linear-gradient(90deg,#fff,#8fe3f0);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:transparent;text-shadow:none!important}
+body.ar header .brand{font-size:25px!important}
+header .links{gap:20px!important;font-size:15px!important;font-weight:500!important}
+header .links a,header .more-btn{color:#b9ccd8!important}
+header .links a:hover,header .more-btn:hover,header .more.open .more-btn{color:#6fd3e3!important}
+.more{position:relative}
+.more-btn{font:inherit;font-weight:inherit;background:none;border:0;padding:0;cursor:pointer}
+.more-btn i{font-style:normal;font-size:11px;opacity:.8}
+.more-menu{display:none;position:absolute;top:calc(100% + 16px);inset-inline-start:-14px;min-width:170px;padding:8px;border-radius:16px;background:linear-gradient(135deg,rgba(19,40,62,.97),rgba(10,18,32,.97));border:1px solid rgba(111,211,227,.35);box-shadow:0 18px 40px -12px rgba(0,0,0,.7);flex-direction:column;gap:2px}
+.more.open .more-menu{display:flex}
+.more-menu a{display:block;padding:9px 12px;border-radius:10px;white-space:nowrap}
+.more-menu a:hover{background:rgba(111,211,227,.12)}
+@media(max-width:900px){header .brand{border:0;padding:0;margin:0;font-size:18px!important}.more-btn{display:none}.more-menu{display:flex;position:static;background:none;border:0;box-shadow:none;padding:0;min-width:0}.more-menu a{padding:10px 0}}
+</style>
+<script>
+(function(){var b=document.getElementById('moreBtn'),m=document.getElementById('moreBox');if(!b||!m)return;
+b.addEventListener('click',function(e){e.stopPropagation();var o=m.classList.toggle('open');b.setAttribute('aria-expanded',o)});
+document.addEventListener('click',function(e){if(!m.contains(e.target)){m.classList.remove('open');b.setAttribute('aria-expanded','false')}});
+m.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){m.classList.remove('open')})});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')m.classList.remove('open')});})();
+</script>
 </body>
 </html>
