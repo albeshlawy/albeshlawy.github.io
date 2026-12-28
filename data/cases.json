@@ -1,0 +1,18 @@
+[
+ {
+  "id": "pip",
+  "image": "img/case-pip.jpg",
+  "altEn": "Radiographs and sagittal CT of the left ring finger",
+  "altAr": "أشعة سينية ومقطعية سهمية للبنصر الأيسر",
+  "histEn": "An 18-year-old man presents 16 days after a hand injury with a swollen left ring finger held in partial flexion, with painful restricted motion and intact distal circulation and sensation. A closed reduction attempt under digital block in the clinic has failed. Radiographs (A, B) and a sagittal CT (C) are shown.",
+  "histAr": "شاب عمره 18 سنة يراجع بعد 16 يوماً من إصابة في اليد: البنصر الأيسر متورم وثابت في انثناء جزئي، مع ألم وتحدد الحركة وسلامة الدورة الدموية والإحساس. فشلت محاولة رد مغلق بتخدير الإصبع في العيادة. الأشعة (A, B) والمقطعية السهمية (C) أمامك.",
+  "qEn": "What is the injury, and is closed reduction still worth trying at this stage?",
+  "qAr": "ما الإصابة؟ وهل ما زال الرد المغلق خياراً في هذه المرحلة؟",
+  "aEn": "A volar dislocation of the PIP joint with a small dorsal rim fracture of the middle phalanx (under 30% of the joint surface). In this case, closed reduction under sedation and fluoroscopy succeeded on day 17, followed by three K-wires (extension block, fragment fixation and transarticular). At two years: full extension, a flexion arc of about 80° and a QuickDASH of 0. A single case suggests delayed closed reduction may stay feasible beyond two weeks in selected patients; keep open reduction ready as a backup.",
+  "aAr": "خلع راحي لمفصل PIP مع كسر صغير في الحافة الظهرية للسلامية الوسطى (أقل من 30% من السطح المفصلي). في هذه الحالة نجح الرد المغلق تحت التسكين والتنظير الفلوري في اليوم 17، ثم ثُبّت بثلاثة أسلاك كيرشنر (حاجز بسط، وتثبيت الشظية، وعبر المفصل). بعد سنتين: بسط كامل، وقوس انثناء نحو 80°، وQuickDASH صفر. تقترح حالة واحدة أن الرد المغلق المتأخر قد يبقى ممكناً بعد أسبوعين في مرضى مختارين؛ مع إبقاء الرد المفتوح جاهزاً كخطة بديلة.",
+  "cite": "Albeshlawy AA. Cureus 2026;18(7):e113055",
+  "doi": "https://doi.org/10.7759/cureus.113055",
+  "imgNoteEn": "Figure 1 of the article",
+  "imgNoteAr": "الشكل 1 من المقال"
+ }
+]

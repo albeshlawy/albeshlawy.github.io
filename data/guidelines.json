@@ -1,0 +1,290 @@
+[
+ {
+  "ep": 1,
+  "en": "Carpal Tunnel Syndrome",
+  "ar": "متلازمة النفق الرسغي",
+  "src": "AAOS 2024",
+  "orgs": [
+   "AAOS"
+  ],
+  "url": "https://youtu.be/m0VTT3JGz_k"
+ },
+ {
+  "ep": 2,
+  "en": "Distal Radius Fractures",
+  "ar": "كسور الكعبرة البعيدة",
+  "src": "AAOS/ASSH 2020",
+  "orgs": [
+   "AAOS",
+   "ASSH"
+  ],
+  "url": "https://youtu.be/GRrvh3qGVlY"
+ },
+ {
+  "ep": 3,
+  "en": "Wrist Fractures in the ED",
+  "ar": "كسور الرسغ في الطوارئ",
+  "src": "NICE NG38",
+  "orgs": [
+   "NICE"
+  ],
+  "url": "https://youtu.be/BysVulxLkz4"
+ },
+ {
+  "ep": 4,
+  "en": "Scaphoid Fractures",
+  "ar": "كسور الزورقي",
+  "src": "BSSH · NICE · ACR",
+  "orgs": [
+   "BSSH",
+   "NICE",
+   "ACR"
+  ],
+  "url": "https://youtu.be/CdP3X6TZRhk"
+ },
+ {
+  "ep": 5,
+  "en": "Mallet Injuries",
+  "ar": "إصابات الإصبع المطرقي",
+  "src": "BSSH · Cochrane",
+  "orgs": [
+   "BSSH",
+   "Cochrane"
+  ],
+  "url": "https://youtu.be/qp6Px_qfNxg"
+ },
+ {
+  "ep": 6,
+  "en": "Closed Hand Fractures",
+  "ar": "كسور اليد المغلقة",
+  "src": "BSSH · ACR",
+  "orgs": [
+   "BSSH",
+   "ACR"
+  ],
+  "url": "https://youtu.be/ddB0xWiH710"
+ },
+ {
+  "ep": 7,
+  "en": "Fifth Metacarpal Neck Fractures",
+  "ar": "كسور عنق مشط اليد الخامس",
+  "src": "BSSH · Cochrane",
+  "orgs": [
+   "BSSH",
+   "Cochrane"
+  ],
+  "url": "https://youtu.be/pWamRl5LWMM"
+ },
+ {
+  "ep": 8,
+  "en": "Open Hand Fractures",
+  "ar": "كسور اليد المفتوحة",
+  "src": "BSSH · BOAST",
+  "orgs": [
+   "BSSH",
+   "BOAST"
+  ],
+  "url": "https://youtu.be/07-m8ml5g0U"
+ },
+ {
+  "ep": 9,
+  "en": "Scapholunate Instability",
+  "ar": "عدم استقرار الزورقي الهلالي",
+  "src": "Imaging Consensus · ACR",
+  "orgs": [
+   "ACR"
+  ],
+  "url": "https://youtu.be/Mj1gnCqkDf8"
+ },
+ {
+  "ep": 10,
+  "en": "Flexor Tendon Injuries",
+  "ar": "إصابات الأوتار القابضة",
+  "src": "BSSH Standards of Care",
+  "orgs": [
+   "BSSH"
+  ],
+  "url": "https://youtu.be/wr78sOzTV7o"
+ },
+ {
+  "ep": 11,
+  "en": "Extensor Tendon Injuries",
+  "ar": "إصابات الأوتار الباسطة",
+  "src": "BSSH Standards of Care",
+  "orgs": [
+   "BSSH"
+  ],
+  "url": "https://youtu.be/s1HcqJe0trY"
+ },
+ {
+  "ep": 12,
+  "en": "Nerve Injuries in the Hand",
+  "ar": "إصابات أعصاب اليد",
+  "src": "BSSH Standards of Care",
+  "orgs": [
+   "BSSH"
+  ],
+  "url": "https://youtu.be/nvJiCRf4Oak"
+ },
+ {
+  "ep": 13,
+  "en": "Replantation and Revascularisation",
+  "ar": "إعادة الزرع وإعادة التروية",
+  "src": "BSSH · NHS Scotland",
+  "orgs": [
+   "BSSH",
+   "NHS Scotland"
+  ],
+  "url": "https://youtu.be/Y4aDqXAdIcQ"
+ },
+ {
+  "ep": 14,
+  "en": "Flexor Sheath Infection",
+  "ar": "التهاب غمد الوتر القابض",
+  "src": "BSSH Standards of Care",
+  "orgs": [
+   "BSSH"
+  ],
+  "url": "https://youtu.be/hEH2_syXpMo"
+ },
+ {
+  "ep": 15,
+  "en": "Bites to the Hand",
+  "ar": "عضّات اليد",
+  "src": "BSSH · NICE · IDSA",
+  "orgs": [
+   "BSSH",
+   "NICE",
+   "IDSA"
+  ],
+  "url": "https://youtu.be/elmY6Y_ZYzU"
+ },
+ {
+  "ep": 16,
+  "en": "Hand Osteoarthritis",
+  "ar": "خشونة مفاصل اليد",
+  "src": "ACR 2026 · EULAR 2018 · NICE NG226",
+  "orgs": [
+   "ACR",
+   "EULAR",
+   "NICE"
+  ],
+  "url": "https://youtu.be/5KyTY7mEzuU"
+ },
+ {
+  "ep": 17,
+  "en": "Dupuytren Disease",
+  "ar": "مرض دوبويترين",
+  "src": "NICE · HANDGUIDE",
+  "orgs": [
+   "NICE",
+   "HANDGUIDE"
+  ],
+  "planned": true
+ },
+ {
+  "ep": 18,
+  "en": "Trigger Digits",
+  "ar": "الإصبع الزنادي",
+  "src": "BSSH BEST · HANDGUIDE",
+  "orgs": [
+   "BSSH",
+   "HANDGUIDE"
+  ],
+  "planned": true
+ },
+ {
+  "ep": 19,
+  "en": "Thumb Base Osteoarthritis",
+  "ar": "خشونة قاعدة الإبهام",
+  "src": "BSSH BEST",
+  "orgs": [
+   "BSSH"
+  ],
+  "planned": true
+ },
+ {
+  "ep": 20,
+  "en": "Thumb UCL Injuries",
+  "ar": "إصابات الرباط الزندي الجانبي للإبهام",
+  "src": "BSSH BEST",
+  "orgs": [
+   "BSSH"
+  ],
+  "planned": true
+ },
+ {
+  "ep": 21,
+  "en": "De Quervain Disease",
+  "ar": "مرض دي كيرفان",
+  "src": "HANDGUIDE",
+  "orgs": [
+   "HANDGUIDE"
+  ],
+  "planned": true
+ },
+ {
+  "ep": 22,
+  "en": "Acute Compartment Syndrome",
+  "ar": "متلازمة الحيز الحادة",
+  "src": "AAOS · BOAST",
+  "orgs": [
+   "AAOS",
+   "BOAST"
+  ],
+  "planned": true
+ },
+ {
+  "ep": 23,
+  "en": "CRPS After Hand Injury or Surgery",
+  "ar": "متلازمة الألم الموضعي المعقد بعد إصابة اليد أو جراحتها",
+  "src": "RCP · BSSH",
+  "orgs": [
+   "RCP",
+   "BSSH"
+  ],
+  "planned": true
+ },
+ {
+  "ep": 24,
+  "en": "Imaging in Hand and Wrist Problems",
+  "ar": "التصوير في مشكلات اليد والرسغ",
+  "src": "ACR",
+  "orgs": [
+   "ACR"
+  ],
+  "planned": true
+ },
+ {
+  "ep": 25,
+  "en": "Operating Outside Main Theatres and WALANT",
+  "ar": "الجراحة خارج غرف العمليات الرئيسية وWALANT",
+  "src": "BSSH/GIRFT",
+  "orgs": [
+   "BSSH",
+   "GIRFT"
+  ],
+  "planned": true
+ },
+ {
+  "ep": 26,
+  "en": "Carpal Tunnel Syndrome Pathway",
+  "ar": "مسار علاج متلازمة النفق الرسغي",
+  "src": "BSSH/GIRFT",
+  "orgs": [
+   "BSSH",
+   "GIRFT"
+  ],
+  "planned": true
+ },
+ {
+  "ep": 27,
+  "en": "Ulnar Nerve at the Wrist",
+  "ar": "العصب الزندي عند الرسغ",
+  "src": "HANDGUIDE",
+  "orgs": [
+   "HANDGUIDE"
+  ],
+  "planned": true
+ }
+]

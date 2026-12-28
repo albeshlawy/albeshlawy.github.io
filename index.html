@@ -262,7 +262,9 @@ section h2{text-shadow:0 0 24px rgba(138,180,255,.25)}
       <a href="#about"><span class="t-en">About</span><span class="t-ar">نبذة</span></a>
       <a href="#publications"><span class="t-en">Publications</span><span class="t-ar">المنشورات</span></a>
       <a href="#channel"><span class="t-en">Channel</span><span class="t-ar">القناة</span></a>
-      <a href="#notes"><span class="t-en">Notes</span><span class="t-ar">هوامش</span></a>
+      <a href="#guidelines"><span class="t-en">Guidelines</span><span class="t-ar">الأدلة</span></a>
+      <a href="#quiz"><span class="t-en">Quiz</span><span class="t-ar">اختبار</span></a>
+      <a href="#case"><span class="t-en">Case</span><span class="t-ar">حالة</span></a>
       <a href="#experience"><span class="t-en">Experience</span><span class="t-ar">الخبرة</span></a>
       <a href="#memberships"><span class="t-en">Memberships</span><span class="t-ar">العضويات</span></a>
       <a href="#profiles"><span class="t-en">Profiles</span><span class="t-ar">الحسابات</span></a>
@@ -411,11 +413,14 @@ section h2{text-shadow:0 0 24px rgba(138,180,255,.25)}
   </section>
 <section id="case" hidden>
     <div class="sec-head"><h2>❓ <span class="t-en">Case &amp; Question</span><span class="t-ar">حالة وسؤال</span></h2></div>
+    <div class="case-tabs" id="caseTabs" role="tablist"></div>
     <div class="card case-box">
-      <img id="caseImg" alt="Clinical case image">
-      <p class="case-q"><span class="t-en" data-c="qEn"></span><span class="t-ar" data-c="qAr"></span></p>
-      <details><summary><span class="t-en">Show answer</span><span class="t-ar">أظهر الإجابة</span></summary>
-        <p><span class="t-en" data-c="aEn"></span><span class="t-ar" data-c="aAr"></span></p></details>
+      <figure class="case-fig"><img id="caseImg" alt="" loading="lazy"><figcaption id="caseFig"></figcaption></figure>
+      <p class="case-h" id="caseH"></p>
+      <p class="case-q" id="caseQ"></p>
+      <details id="caseD"><summary><span class="t-en">Show answer</span><span class="t-ar">أظهر الإجابة</span></summary>
+        <p id="caseA"></p></details>
+      <p class="case-src"><span class="t-en">From the published article: </span><span class="t-ar">من المقال المنشور: </span><a id="caseL" target="_blank" rel="noopener"></a> · CC BY 4.0</p>
     </div>
   </section>
   <section id="channel">
@@ -457,11 +462,28 @@ section h2{text-shadow:0 0 24px rgba(138,180,255,.25)}
     </div>
     <a class="btn solid" href="https://www.youtube.com/@ahmedalbeshlawy" target="_blank" rel="noopener"><span class="t-en">Watch on YouTube</span><span class="t-ar">المشاهدة على يوتيوب</span></a>
   </section>
-  <section id="notes" class="alt">
-    <div class="sec-head"><h2><span aria-hidden="true">📝 </span><span class="t-en">Margin Notes</span><span class="t-ar">هوامش جراحية</span></h2>
-      <p class="lead"><span class="t-en">Short maxims for surgeons — one idea per note, drawn from experience and checked against the literature where a claim is made. <b id="notes-count"></b> notes so far; more are added over time.</span><span class="t-ar">حِكَم قصيرة للجرّاحين — فكرة واحدة في كل هامش، من الخبرة وتُراجَع على المراجع حين تتضمن ادّعاءً. حتى الآن <b id="notes-count-ar"></b> هامشاً، وتُضاف المزيد مع الوقت.</span></p></div>
-    <div class="notes-grid" id="notes-grid"></div>
-    <p><a class="btn solid" href="https://www.youtube.com/playlist?list=PLbiAR9FJVsfM" target="_blank" rel="noopener"><span class="t-en">Margin Notes playlist</span><span class="t-ar">قائمة التشغيل على يوتيوب</span></a></p>
+  <section id="guidelines" class="alt">
+    <div class="sec-head"><h2><span aria-hidden="true">📘 </span><span class="t-en">Hand Surgery Guidelines library</span><span class="t-ar">مكتبة أدلة جراحة اليد الإرشادية</span></h2>
+      <p class="lead"><span class="t-en">Short video summaries of official hand-surgery guidelines, one topic per video, each naming its sources. <b id="gl-count"></b> published so far. Educational summaries — they do not replace the original guideline.</span><span class="t-ar">ملخصات مرئية قصيرة لأدلة جراحة اليد الرسمية، موضوع واحد في كل فيديو، مع ذكر مصادره. نُشر حتى الآن <b id="gl-count-ar"></b> فيديو. ملخصات تعليمية لا تغني عن الدليل الأصلي.</span></p></div>
+    <div class="gl-tools">
+      <input id="gl-q" type="search" autocomplete="off" aria-label="Search">
+      <div class="gl-chips" id="gl-chips" role="group"></div>
+    </div>
+    <div class="gl-grid" id="gl-grid"></div>
+    <div id="gl-next-wrap" hidden>
+      <h3 class="gl-h"><span class="t-en">Coming next</span><span class="t-ar">قادم لاحقاً</span></h3>
+      <div class="gl-planned" id="gl-planned"></div>
+    </div>
+    <p class="gl-cta"><a class="btn solid" href="https://www.youtube.com/playlist?list=PLWNUp6x7MA1Y" target="_blank" rel="noopener"><span class="t-en">Open the playlist on YouTube</span><span class="t-ar">فتح القائمة على يوتيوب</span></a></p>
+  </section>
+  <section id="quiz" hidden>
+    <div class="sec-head"><h2>🧠 <span class="t-en">Quick quiz &amp; one-page summary</span><span class="t-ar">اختبار قصير وملخص من صفحة</span></h2></div>
+    <div class="case-tabs" id="qzTabs" role="tablist"></div>
+    <div class="card qz-box">
+      <p class="qz-ep" id="qzEp"></p>
+      <div id="qzBody"></div>
+      <div class="qz-links"><a class="btn solid" id="qzPdf" target="_blank" rel="noopener"><span class="t-en">One-page summary (PDF)</span><span class="t-ar">الملخص في صفحة (PDF)</span></a><a class="btn" id="qzVid" target="_blank" rel="noopener"><span class="t-en">Watch the episode</span><span class="t-ar">شاهد الحلقة</span></a></div>
+    </div>
   </section>
 <section id="experience"><details class="fold"><summary><h2><span aria-hidden="true">🏥 </span><span class="t-en">Experience</span><span class="t-ar">الخبرة المهنية</span></h2></summary><div class="fold-body">
     <div class="tl">
@@ -731,16 +753,44 @@ body.ar .oba-name{text-align:right}
 </style>
 <script>
 /* ===== حالة وسؤال: ارفع الصورة إلى المستودع ثم املأ الحقول. يظهر القسم عند كتابة اسم الصورة ===== */
-const CASE = { image: '', qEn: '', qAr: '', aEn: '', aAr: '' };
-if(CASE.image){
-  document.getElementById('caseImg').src=CASE.image;
-  document.querySelectorAll('[data-c]').forEach(e=>e.textContent=CASE[e.dataset.c]);
-  document.getElementById('case').hidden=false;
-}
+const CASE_FALLBACK=[];
+(function(){
+  const sec=document.getElementById('case'); if(!sec) return;
+  let C=[],cur=0;
+  const ar=()=>document.body.classList.contains('ar');
+  function show(i){
+    cur=i; const c=C[i], A=ar();
+    const img=document.getElementById('caseImg'); img.src=c.image; img.alt=A?c.altAr:c.altEn;
+    document.getElementById('caseFig').textContent=A?c.imgNoteAr:c.imgNoteEn;
+    document.getElementById('caseH').textContent=A?c.histAr:c.histEn;
+    document.getElementById('caseQ').textContent=A?c.qAr:c.qEn;
+    document.getElementById('caseA').textContent=A?c.aAr:c.aEn;
+    const l=document.getElementById('caseL'); l.textContent=c.cite; l.href=c.doi;
+    document.getElementById('caseD').open=false;
+    document.querySelectorAll('#caseTabs button').forEach((b,k)=>b.setAttribute('aria-selected',k===i));
+  }
+  function build(){
+    if(!C.length) return;
+    const t=document.getElementById('caseTabs'); t.innerHTML='';
+    C.forEach((c,i)=>{const b=document.createElement('button');b.type='button';b.setAttribute('role','tab');
+      b.textContent=(ar()?'حالة ':'Case ')+(i+1); b.onclick=()=>show(i); t.appendChild(b);});
+    t.style.display=C.length>1?'flex':'none';
+    show(0); sec.hidden=false;
+  }
+  fetch('data/cases.json').then(r=>r.ok?r.json():Promise.reject()).catch(()=>CASE_FALLBACK).then(d=>{C=d||[];build();});
+  new MutationObserver(()=>{if(C.length){const o=document.getElementById('caseD').open;show(cur);document.getElementById('caseD').open=o;
+    document.querySelectorAll('#caseTabs button').forEach((b,k)=>b.textContent=(ar()?'حالة ':'Case ')+(k+1));}}).observe(document.body,{attributes:true,attributeFilter:['class']});
+})();
 </script>
 <style>
-.case-box{max-width:640px;margin-inline:auto;text-align:center}
-.case-box img{width:100%;border-radius:8px}
+.case-box{max-width:680px;margin-inline:auto;text-align:start}
+.case-tabs{display:flex;gap:8px;justify-content:center;margin:0 0 14px}
+.case-tabs button{font:inherit;font-weight:600;padding:6px 16px;border-radius:999px;border:1px solid rgba(143,216,232,.35);background:rgba(255,255,255,.06);color:inherit;cursor:pointer}
+.case-tabs button[aria-selected="true"]{background:linear-gradient(135deg,#a6e3ef,#6fb8d6);color:#0b1220;border-color:transparent}
+.case-fig{margin:0 0 12px;text-align:center}.case-fig img{max-height:420px;width:auto;max-width:100%;object-fit:contain;background:#000}
+.case-fig figcaption{font-size:12px;opacity:.65;margin-top:4px}
+.case-h{opacity:.9;line-height:1.7}.case-src{font-size:12px;opacity:.7;margin-top:14px}.case-src a{color:var(--accent)}
+.case-box img{border-radius:8px}
 .case-q{font-size:20px;font-weight:600;margin:16px 0}
 .case-box summary{cursor:pointer;font-weight:600;color:var(--accent)}
 .case-box details p{margin-top:10px}
@@ -856,6 +906,31 @@ body.ar .note-no{letter-spacing:0;font-family:var(--ar);font-size:12.5px}
 body.ar .note-card b{font-family:var(--ar);line-height:1.7;font-size:17px}
 .note-card i{font-style:normal;font-size:13px;color:#a9c9d4}
 .note-card u{text-decoration:none;margin-top:auto;font-size:13px;color:#8fd8e8}
+/* Guidelines library */
+.gl-tools{display:flex;flex-wrap:wrap;gap:12px 16px;align-items:center;margin:22px 0 20px}
+#gl-q{flex:1 1 240px;max-width:340px;padding:10px 14px;border-radius:999px;border:1px solid rgba(160,220,235,.4);background:rgba(70,110,170,.16);color:#fff;font:inherit;font-size:15px}
+#gl-q::placeholder{color:#a9c9d4}
+#gl-q:focus{outline:2px solid #8fd8e8;outline-offset:2px}
+.gl-chips{display:flex;flex-wrap:wrap;gap:8px}
+.gl-chip{border:1px solid rgba(160,220,235,.4);background:rgba(143,216,232,.08);color:#e4f6fa;border-radius:999px;padding:6px 13px;font:600 13px/1 var(--sans);cursor:pointer}
+.gl-chip[aria-pressed="true"]{background:#8fd8e8;color:#06121c;border-color:#bfeaf4}
+.gl-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px}
+.gl-card{display:flex;flex-direction:column;border-radius:12px;overflow:hidden;color:#fff;text-decoration:none;background:linear-gradient(160deg,rgba(70,110,170,.26),rgba(20,35,70,.38));border:1px solid rgba(160,220,235,.35);box-shadow:0 8px 22px rgba(0,0,0,.3)}
+a.gl-card:hover{border-color:rgba(190,235,245,.75);box-shadow:0 12px 28px rgba(0,0,0,.45),0 0 16px rgba(143,216,232,.2)}
+.gl-card img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block;background:rgba(10,17,28,.6)}
+.gl-body{display:flex;flex-direction:column;gap:5px;padding:12px 14px 14px}
+.gl-ep{font:600 11px/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:#8fd8e8}
+body.ar .gl-ep{letter-spacing:0;font-family:var(--ar);font-size:12.5px}
+.gl-card b{font-family:var(--serif);font-weight:600;font-size:17px;line-height:1.35}
+body.ar .gl-card b{font-family:var(--ar);line-height:1.7}
+.gl-src{font-size:13px;color:#a9c9d4}
+.gl-empty{padding:20px;color:#a9c9d4}
+.gl-h{margin:34px 0 14px;font-family:var(--serif);font-size:20px;color:#fff}
+body.ar .gl-h{font-family:var(--ar)}
+.gl-planned{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:10px}
+.gl-plan{padding:10px 14px;border-radius:10px;border:1px dashed rgba(160,220,235,.35);background:rgba(143,216,232,.04);color:#cfdde6;font-size:15px}
+.gl-plan i{display:block;font-style:normal;font-size:12.5px;color:#8fa6b3;margin-top:3px}
+.gl-cta{margin-top:26px}
 /* profiles band */
 #profiles{background:#0a111c!important}
 </style>
@@ -877,8 +952,61 @@ body.ar .note-card b{font-family:var(--ar);line-height:1.7;font-size:17px}
 })();
 </script>
 <script>
+/* ===== Guidelines library =====
+   Data lives in data/guidelines.json. Add a line: {"ep":17,"en":"...","ar":"...","src":"...","orgs":["BSSH"],"url":"https://youtu.be/ID"}
+   An entry with "planned":true and no url shows under "Coming next". FALLBACK is used only if the file cannot be loaded. */
+(function(){
+  var G=[{"ep":1,"en":"Carpal Tunnel Syndrome","ar":"متلازمة النفق الرسغي","src":"AAOS 2024","orgs":["AAOS"],"url":"https://youtu.be/m0VTT3JGz_k"},{"ep":2,"en":"Distal Radius Fractures","ar":"كسور الكعبرة البعيدة","src":"AAOS/ASSH 2020","orgs":["AAOS","ASSH"],"url":"https://youtu.be/GRrvh3qGVlY"},{"ep":3,"en":"Wrist Fractures in the ED","ar":"كسور الرسغ في الطوارئ","src":"NICE NG38","orgs":["NICE"],"url":"https://youtu.be/BysVulxLkz4"},{"ep":4,"en":"Scaphoid Fractures","ar":"كسور الزورقي","src":"BSSH · NICE · ACR","orgs":["BSSH","NICE","ACR"],"url":"https://youtu.be/CdP3X6TZRhk"},{"ep":5,"en":"Mallet Injuries","ar":"إصابات الإصبع المطرقي","src":"BSSH · Cochrane","orgs":["BSSH","Cochrane"],"url":"https://youtu.be/qp6Px_qfNxg"},{"ep":6,"en":"Closed Hand Fractures","ar":"كسور اليد المغلقة","src":"BSSH · ACR","orgs":["BSSH","ACR"],"url":"https://youtu.be/ddB0xWiH710"},{"ep":7,"en":"Fifth Metacarpal Neck Fractures","ar":"كسور عنق مشط اليد الخامس","src":"BSSH · Cochrane","orgs":["BSSH","Cochrane"],"url":"https://youtu.be/pWamRl5LWMM"},{"ep":8,"en":"Open Hand Fractures","ar":"كسور اليد المفتوحة","src":"BSSH · BOAST","orgs":["BSSH","BOAST"],"url":"https://youtu.be/07-m8ml5g0U"},{"ep":9,"en":"Scapholunate Instability","ar":"عدم استقرار الزورقي الهلالي","src":"Imaging Consensus · ACR","orgs":["ACR"],"url":"https://youtu.be/Mj1gnCqkDf8"},{"ep":10,"en":"Flexor Tendon Injuries","ar":"إصابات الأوتار القابضة","src":"BSSH Standards of Care","orgs":["BSSH"],"url":"https://youtu.be/wr78sOzTV7o"},{"ep":11,"en":"Extensor Tendon Injuries","ar":"إصابات الأوتار الباسطة","src":"BSSH Standards of Care","orgs":["BSSH"],"url":"https://youtu.be/s1HcqJe0trY"},{"ep":12,"en":"Nerve Injuries in the Hand","ar":"إصابات أعصاب اليد","src":"BSSH Standards of Care","orgs":["BSSH"],"url":"https://youtu.be/nvJiCRf4Oak"},{"ep":13,"en":"Replantation and Revascularisation","ar":"إعادة الزرع وإعادة التروية","src":"BSSH · NHS Scotland","orgs":["BSSH","NHS Scotland"],"url":"https://youtu.be/Y4aDqXAdIcQ"},{"ep":14,"en":"Flexor Sheath Infection","ar":"التهاب غمد الوتر القابض","src":"BSSH Standards of Care","orgs":["BSSH"],"url":"https://youtu.be/hEH2_syXpMo"},{"ep":15,"en":"Bites to the Hand","ar":"عضّات اليد","src":"BSSH · NICE · IDSA","orgs":["BSSH","NICE","IDSA"],"url":"https://youtu.be/elmY6Y_ZYzU"},{"ep":16,"en":"Hand Osteoarthritis","ar":"خشونة مفاصل اليد","src":"ACR 2026 · EULAR 2018 · NICE NG226","orgs":["ACR","EULAR","NICE"],"url":"https://youtu.be/5KyTY7mEzuU"},{"ep":17,"en":"Dupuytren Disease","ar":"مرض دوبويترين","src":"NICE · HANDGUIDE","orgs":["NICE","HANDGUIDE"],"planned":true},{"ep":18,"en":"Trigger Digits","ar":"الإصبع الزنادي","src":"BSSH BEST · HANDGUIDE","orgs":["BSSH","HANDGUIDE"],"planned":true},{"ep":19,"en":"Thumb Base Osteoarthritis","ar":"خشونة قاعدة الإبهام","src":"BSSH BEST","orgs":["BSSH"],"planned":true},{"ep":20,"en":"Thumb UCL Injuries","ar":"إصابات الرباط الزندي الجانبي للإبهام","src":"BSSH BEST","orgs":["BSSH"],"planned":true},{"ep":21,"en":"De Quervain Disease","ar":"مرض دي كيرفان","src":"HANDGUIDE","orgs":["HANDGUIDE"],"planned":true},{"ep":22,"en":"Acute Compartment Syndrome","ar":"متلازمة الحيز الحادة","src":"AAOS · BOAST","orgs":["AAOS","BOAST"],"planned":true},{"ep":23,"en":"CRPS After Hand Injury or Surgery","ar":"متلازمة الألم الموضعي المعقد بعد إصابة اليد أو جراحتها","src":"RCP · BSSH","orgs":["RCP","BSSH"],"planned":true},{"ep":24,"en":"Imaging in Hand and Wrist Problems","ar":"التصوير في مشكلات اليد والرسغ","src":"ACR","orgs":["ACR"],"planned":true},{"ep":25,"en":"Operating Outside Main Theatres and WALANT","ar":"الجراحة خارج غرف العمليات الرئيسية وWALANT","src":"BSSH/GIRFT","orgs":["BSSH","GIRFT"],"planned":true},{"ep":26,"en":"Carpal Tunnel Syndrome Pathway","ar":"مسار علاج متلازمة النفق الرسغي","src":"BSSH/GIRFT","orgs":["BSSH","GIRFT"],"planned":true},{"ep":27,"en":"Ulnar Nerve at the Wrist","ar":"العصب الزندي عند الرسغ","src":"HANDGUIDE","orgs":["HANDGUIDE"],"planned":true}];
+  var grid=document.getElementById('gl-grid'); if(!grid) return;
+  var q=document.getElementById('gl-q'),chipsBox=document.getElementById('gl-chips'),nextWrap=document.getElementById('gl-next-wrap'),plan=document.getElementById('gl-planned');
+  var org='',text='';
+  function ar(){return document.body.classList.contains('ar')}
+  function pad(n){return n<10?'0'+n:''+n}
+  function vid(u){var m=/youtu\.be\/([\w-]+)/.exec(u||'');return m?m[1]:''}
+  function chips(){
+    var all={}; G.forEach(function(g){(g.orgs||[]).forEach(function(o){if(!g.planned)all[o]=(all[o]||0)+1})});
+    var names=Object.keys(all).sort(function(a,b){return all[b]-all[a]||a.localeCompare(b)});
+    chipsBox.textContent='';
+    [''].concat(names).forEach(function(o){
+      var b=document.createElement('button'); b.type='button'; b.className='gl-chip'; b.setAttribute('aria-pressed',o===org?'true':'false');
+      b.textContent=o?o:(ar()?'الكل':'All'); b.onclick=function(){org=o;chips();render()}; chipsBox.appendChild(b);
+    });
+  }
+  function match(g){
+    if(org&&(g.orgs||[]).indexOf(org)<0)return false;
+    if(!text)return true;
+    return (g.en+' '+g.ar+' '+g.src+' '+(g.orgs||[]).join(' ')).toLowerCase().indexOf(text)>=0;
+  }
+  function render(){
+    var a=ar(); grid.textContent='';
+    var pub=G.filter(function(g){return !g.planned}), shown=pub.filter(match);
+    shown.forEach(function(g){
+      var c=document.createElement('a'); c.className='gl-card'; c.href=g.url; c.target='_blank'; c.rel='noopener';
+      var id=vid(g.url); if(id){var im=document.createElement('img'); im.loading='lazy'; im.alt=''; im.src='https://i.ytimg.com/vi/'+id+'/mqdefault.jpg'; c.appendChild(im)}
+      var bd=document.createElement('div'); bd.className='gl-body';
+      var e=document.createElement('span'); e.className='gl-ep'; e.textContent=(a?'الحلقة ':'Ep. ')+pad(g.ep);
+      var t=document.createElement('b'); t.textContent=a?g.ar:g.en;
+      var s=document.createElement('span'); s.className='gl-src'; s.textContent=g.src;
+      bd.appendChild(e); bd.appendChild(t); bd.appendChild(s); c.appendChild(bd); grid.appendChild(c);
+    });
+    if(!shown.length){var m=document.createElement('p'); m.className='gl-empty'; m.textContent=a?'لا توجد نتائج مطابقة.':'No matching videos.'; grid.appendChild(m)}
+    ['gl-count','gl-count-ar'].forEach(function(id){var x=document.getElementById(id); if(x)x.textContent=pub.length});
+    var pl=G.filter(function(g){return g.planned}); plan.textContent='';
+    pl.forEach(function(g){var d=document.createElement('div'); d.className='gl-plan'; d.textContent=a?g.ar:g.en; var i=document.createElement('i'); i.textContent=g.src; d.appendChild(i); plan.appendChild(d)});
+    nextWrap.hidden=!pl.length;
+    q.placeholder=a?'ابحث في الموضوعات والمصادر…':'Search topics or sources…';
+  }
+  q.addEventListener('input',function(){text=q.value.trim().toLowerCase();render()});
+  new MutationObserver(function(){chips();render()}).observe(document.body,{attributes:true,attributeFilter:['class']});
+  try{ fetch('data/guidelines.json',{cache:'no-cache'}).then(function(r){return r.ok?r.json():null}).then(function(j){
+    if(j&&j.length&&j[0].en&&j[0].ar){G=j; chips(); render();}
+  }).catch(function(){}); }catch(e){}
+  chips(); render();
+})();
+</script>
+<script>
 /* ===== Margin Notes =====
-   Notes live in data/margin-notes.json (add a line there and they appear in the rotating card AND the full list).
+   Notes live in data/margin-notes.json (add a line there and it joins the rotating card).
    FALLBACK below is only used if that file cannot be loaded (e.g. the page is opened from disk). */
 (function(){
   var MIN_MS=6000, MS_PER_WORD=450;
@@ -908,32 +1036,55 @@ body.ar .note-card b{font-family:var(--ar);line-height:1.7;font-size:17px}
   PV.addEventListener('click',function(){go(-1)}); NX.addEventListener('click',function(){go(1)});
   box.addEventListener('mouseenter',function(){hold=true}); box.addEventListener('mouseleave',function(){hold=false});
   box.addEventListener('focusin',function(){hold=true}); box.addEventListener('focusout',function(){hold=false});
-  new MutationObserver(function(){paint();list()}).observe(document.body,{attributes:true,attributeFilter:['class']});
-
-  /* full list (section #notes) */
-  function list(){
-    var g=document.getElementById('notes-grid'); if(!g)return; var a=ar(); g.textContent='';
-    N.forEach(function(n,k){
-      var d=document.createElement(n.url?'a':'div'); d.className='note-card'; if(n.url){d.href=n.url;d.target='_blank';d.rel='noopener'}
-      var h=document.createElement('span'); h.className='note-no'; h.textContent=(a?'رقم ':'No. ')+pad(n.no); 
-      var em=document.createElement('span'); em.className='note-e'; em.textContent=n.e;
-      var t=document.createElement('b'); t.textContent=a?n.ar:n.en;
-      d.appendChild(em); d.appendChild(h); d.appendChild(t);
-      if(n.by){var y=document.createElement('i'); y.textContent=a?n.by.ar:n.by.en; d.appendChild(y)}
-      if(n.url){var v=document.createElement('u'); v.textContent=a?'▶ شاهد الفيديو':'▶ Watch the video'; d.appendChild(v)}
-      g.appendChild(d);
-    });
-    ['notes-count','notes-count-ar'].forEach(function(id){var c=document.getElementById(id);if(c)c.textContent=N.length});
-  }
+  new MutationObserver(function(){paint()}).observe(document.body,{attributes:true,attributeFilter:['class']});
 
   /* load the live data file; keep the fallback if it fails */
   try{
     fetch('data/margin-notes.json',{cache:'no-cache'}).then(function(r){return r.ok?r.json():null}).then(function(j){
-      if(j&&j.length&&j[0].en&&j[0].ar){N=j; if(i>=N.length)i=0; paint(); list();}
+      if(j&&j.length&&j[0].en&&j[0].ar){N=j; if(i>=N.length)i=0; paint();}
     }).catch(function(){});
   }catch(e){}
-  paint(); list();
+  paint();
 })();
 </script>
+<script>
+(function(){
+  const sec=document.getElementById('quiz'); if(!sec) return;
+  let Q=[],cur=0,n=0,score=0,done=false;
+  const ar=()=>document.body.classList.contains('ar');
+  const L=o=>ar()?o.ar:o.en;
+  function render(){
+    const e=Q[cur], body=document.getElementById('qzBody'); body.innerHTML='';
+    document.getElementById('qzEp').textContent=(ar()?'الحلقة ':'Episode ')+e.ep+' · '+L(e);
+    document.getElementById('qzPdf').href=e.pdf; document.getElementById('qzVid').href=e.url;
+    if(n>=e.q.length){const d=document.createElement('p');d.className='qz-score';d.textContent=(ar()?'نتيجتك: ':'Your score: ')+score+' / '+e.q.length;body.appendChild(d);
+      const b=document.createElement('button');b.type='button';b.className='qz-btn';b.textContent=ar()?'أعد الاختبار':'Try again';b.onclick=()=>{n=0;score=0;render()};body.appendChild(b);return;}
+    const q=e.q[n]; done=false;
+    const h=document.createElement('p');h.className='case-q';h.textContent=(n+1)+'/'+e.q.length+' · '+L(q);body.appendChild(h);
+    const x=document.createElement('p');x.className='qz-x';x.hidden=true;
+    const ord=q.o.map((_,i)=>i);for(let i=ord.length-1;i>0;i--){const r=Math.floor(Math.random()*(i+1));[ord[i],ord[r]]=[ord[r],ord[i]];}
+    ord.forEach(k=>{const o=q.o[k];const b=document.createElement('button');b.dataset.k=k;b.type='button';b.className='qz-opt';b.textContent=L(o);
+      b.onclick=()=>{if(done)return;done=true;if(k===q.a)score++;
+        body.querySelectorAll('.qz-opt').forEach(z=>{const m=+z.dataset.k;z.disabled=true;if(m===q.a)z.classList.add('ok');else if(m===k)z.classList.add('bad');});
+        x.textContent=(k===q.a?(ar()?'صحيح. ':'Correct. '):(ar()?'ليس تماماً. ':'Not quite. '))+L(q.x);x.hidden=false;nx.hidden=false;};
+      body.appendChild(b);});
+    body.appendChild(x);
+    const nx=document.createElement('button');nx.type='button';nx.className='qz-btn';nx.hidden=true;
+    nx.textContent=n+1<e.q.length?(ar()?'التالي':'Next'):(ar()?'النتيجة':'See score');nx.onclick=()=>{n++;render()};body.appendChild(nx);
+  }
+  function tabs(){const t=document.getElementById('qzTabs');t.innerHTML='';
+    Q.forEach((e,i)=>{const b=document.createElement('button');b.type='button';b.setAttribute('role','tab');b.setAttribute('aria-selected',i===cur);
+      b.textContent=(ar()?'الحلقة ':'Ep ')+e.ep;b.onclick=()=>{cur=i;n=0;score=0;tabs();render()};t.appendChild(b);});}
+  fetch('data/quizzes.json').then(r=>r.ok?r.json():Promise.reject()).catch(()=>[]).then(d=>{Q=d||[];if(!Q.length)return;tabs();render();sec.hidden=false;});
+  new MutationObserver(()=>{if(Q.length){tabs();render();}}).observe(document.body,{attributes:true,attributeFilter:['class']});
+})();
+</script>
+<style>
+.qz-box{max-width:680px;margin-inline:auto}.qz-ep{font-weight:700;color:var(--accent);margin-bottom:6px}
+.qz-opt{display:block;width:100%;text-align:start;font:inherit;padding:10px 14px;margin:8px 0;border-radius:10px;border:1px solid rgba(143,216,232,.3);background:rgba(255,255,255,.05);color:inherit;cursor:pointer}
+.qz-opt:hover:not(:disabled){background:rgba(143,216,232,.12)}.qz-opt.ok{border-color:#6fd39a;background:rgba(111,211,154,.16)}.qz-opt.bad{border-color:#e58a8a;background:rgba(229,138,138,.14)}
+.qz-x{opacity:.9;line-height:1.7;margin:10px 0}.qz-btn{font:inherit;font-weight:600;padding:8px 18px;border-radius:999px;border:0;background:linear-gradient(135deg,#a6e3ef,#6fb8d6);color:#0b1220;cursor:pointer;margin-top:6px}
+.qz-score{font-size:22px;font-weight:700;margin:16px 0}.qz-links{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+</style>
 </body>
 </html>

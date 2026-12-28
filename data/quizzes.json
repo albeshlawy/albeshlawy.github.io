@@ -1,0 +1,236 @@
+[
+ {
+  "ep": 1,
+  "en": "Carpal Tunnel Syndrome — AAOS 2024",
+  "ar": "متلازمة النفق الرسغي — AAOS 2024",
+  "pdf": "pdf/guidelines-ep01-carpal-tunnel-aaos-2024.pdf",
+  "url": "https://youtu.be/m0VTT3JGz_k",
+  "q": [
+   {
+    "en": "According to the AAOS 2024 guideline, how can carpal tunnel syndrome be diagnosed without routine ultrasound or nerve conduction studies?",
+    "ar": "وفق إرشاد AAOS لعام 2024، كيف يُشخَّص النفق الرسغي دون الاعتماد الروتيني على الموجات فوق الصوتية أو دراسة التوصيل العصبي؟",
+    "o": [
+     {
+      "en": "With the CTS-6 tool",
+      "ar": "بأداة CTS-6"
+     },
+     {
+      "en": "With MRI of the wrist",
+      "ar": "برنين المعصم"
+     },
+     {
+      "en": "With neurodynamic testing",
+      "ar": "باختبار الديناميكية العصبية للطرف العلوي"
+     },
+     {
+      "en": "With a therapeutic trial of splinting",
+      "ar": "بتجربة علاجية بالجبيرة"
+     }
+    ],
+    "a": 0,
+    "x": {
+     "en": "CTS-6 is recommended in lieu of routine ultrasound or NCV/EMG (strong). MRI and neurodynamic testing should not be used for diagnosis (moderate).",
+     "ar": "يُوصى بـ CTS-6 بدل الموجات فوق الصوتية أو NCV/EMG الروتينية (قوية). أما الرنين واختبار الديناميكية العصبية فلا يُستخدمان للتشخيص (متوسطة)."
+    }
+   },
+   {
+    "en": "What does the guideline say about corticosteroid and PRP injections for carpal tunnel syndrome?",
+    "ar": "ماذا يقول الإرشاد عن حقن الكورتيزون وPRP في النفق الرسغي؟",
+    "o": [
+     {
+      "en": "Neither gives long-term improvement",
+      "ar": "كلاهما لا يعطي تحسناً طويل الأمد"
+     },
+     {
+      "en": "Both give lasting benefit",
+      "ar": "كلاهما يعطي فائدة دائمة"
+     },
+     {
+      "en": "Only PRP gives lasting benefit",
+      "ar": "PRP وحده يعطي فائدة دائمة"
+     },
+     {
+      "en": "Only steroid gives lasting benefit",
+      "ar": "الكورتيزون وحده يعطي فائدة دائمة"
+     }
+    ],
+    "a": 0,
+    "x": {
+     "en": "Both statements are strong: steroid injection and PRP (leukocyte-rich or -poor) do not provide long-term benefit.",
+     "ar": "كلتا التوصيتين قوية: الحقن بالكورتيزون وPRP (غني أو فقير بالكريات البيضاء) لا يحققان فائدة طويلة الأمد."
+    }
+   },
+   {
+    "en": "Mini-open versus endoscopic carpal tunnel release: what does the guideline conclude?",
+    "ar": "الاستئصال المصغّر المفتوح مقابل التنظيري للنفق الرسغي: ماذا يخلص الإرشاد؟",
+    "o": [
+     {
+      "en": "No difference in patient-reported outcomes",
+      "ar": "لا فرق في النتائج التي يبلغ عنها المرضى"
+     },
+     {
+      "en": "Endoscopic is clearly better",
+      "ar": "التنظيري أفضل بوضوح"
+     },
+     {
+      "en": "Mini-open is clearly better",
+      "ar": "المصغّر المفتوح أفضل بوضوح"
+     },
+     {
+      "en": "Endoscopic is better only under general anaesthesia",
+      "ar": "التنظيري أفضل تحت التخدير العام فقط"
+     }
+    ],
+    "a": 0,
+    "x": {
+     "en": "Strong evidence shows no difference in patient-reported outcomes; local anaesthesia alone can also be used (strong).",
+     "ar": "أدلة قوية على عدم وجود فرق في النتائج التي يبلغ عنها المرضى؛ ويمكن أيضاً استخدام التخدير الموضعي وحده (قوية)."
+    }
+   },
+   {
+    "en": "What does the guideline advise after carpal tunnel release?",
+    "ar": "ماذا يوصي الإرشاد بعد تحرير النفق الرسغي؟",
+    "o": [
+     {
+      "en": "NSAIDs or acetaminophen for pain; no routine therapy or splint",
+      "ar": "مسكنات NSAIDs أو الأسيتامينوفين للألم، دون علاج طبيعي روتيني ولا جبيرة"
+     },
+     {
+      "en": "Routine supervised therapy for all patients",
+      "ar": "علاج طبيعي مُشرَف عليه روتينياً للجميع"
+     },
+     {
+      "en": "A wrist splint for two weeks",
+      "ar": "جبيرة للمعصم لمدة أسبوعين"
+     },
+     {
+      "en": "Opioids as first-line pain relief",
+      "ar": "المسكنات الأفيونية كخط أول للألم"
+     }
+    ],
+    "a": 0,
+    "x": {
+     "en": "NSAIDs and/or acetaminophen are recommended (strong); routine supervised therapy and sling or orthosis are not (moderate).",
+     "ar": "يُوصى بـ NSAIDs و/أو الأسيتامينوفين (قوية)؛ ولا يُوصى بالعلاج الطبيعي الروتيني ولا بالحمالة أو الجبيرة (متوسطة)."
+    }
+   }
+  ]
+ },
+ {
+  "ep": 13,
+  "en": "Replantation and Revascularisation — BSSH and NHS Scotland",
+  "ar": "إعادة الزرع وإعادة التروية — BSSH وNHS Scotland",
+  "pdf": "pdf/guidelines-ep13-replantation-bssh-nhs.pdf",
+  "url": "https://youtu.be/Y4aDqXAdIcQ",
+  "q": [
+   {
+    "en": "How should an amputated part be prepared for transfer (NHS Scotland)?",
+    "ar": "كيف يُجهَّز الجزء المبتور للنقل (NHS Scotland)؟",
+    "o": [
+     {
+      "en": "Saline-soaked gauze, sealed in a bag, bag placed in ice and water",
+      "ar": "شاش مبلل بمحلول ملحي، يُغلق في كيس، ويوضع الكيس في ماء وثلج"
+     },
+     {
+      "en": "Placed directly on ice",
+      "ar": "يوضع مباشرة على الثلج"
+     },
+     {
+      "en": "Soaked in antiseptic solution",
+      "ar": "يُنقع في محلول مطهّر"
+     },
+     {
+      "en": "Kept dry at room temperature",
+      "ar": "يُحفظ جافاً بدرجة حرارة الغرفة"
+     }
+    ],
+    "a": 0,
+    "x": {
+     "en": "Never place the part directly on ice. Send every amputated part with the patient, X-ray hand and part, and note the time since injury.",
+     "ar": "لا يوضع الجزء مباشرة على الثلج أبداً. يُرسل كل جزء مبتور مع المريض، ويُصوَّر اليد والجزء بالأشعة، ويُسجَّل الوقت منذ الإصابة."
+    }
+   },
+   {
+    "en": "Which amputations does NHS Scotland list as those to replant?",
+    "ar": "ما حالات البتر التي تذكر NHS Scotland أنها تُعاد زراعتها؟",
+    "o": [
+     {
+      "en": "Thumb, multiple digits, the hand, any amputation in a child, and a single digit distal to the FDS insertion",
+      "ar": "الإبهام، وعدة أصابع، واليد، وأي بتر عند الطفل، وإصبع مفردة بعد مدخل FDS"
+     },
+     {
+      "en": "Any single finger at any level in any adult",
+      "ar": "أي إصبع مفردة عند أي مستوى لدى أي بالغ"
+     },
+     {
+      "en": "Only amputations distal to the nail fold",
+      "ar": "فقط البتر البعيد عن ثنية الظفر"
+     },
+     {
+      "en": "Only clean-cut injuries",
+      "ar": "فقط الإصابات القاطعة النظيفة"
+     }
+    ],
+    "a": 0,
+    "x": {
+     "en": "NHS Scotland also lists the wrist and proximal upper limb (not avulsion injuries). The BSSH standard itself does not list indications: decisions are individual and shared.",
+     "ar": "تذكر NHS Scotland أيضاً الرسغ والطرف العلوي القريب (دون إصابات الاقتلاع). أما معيار BSSH نفسه فلا يسرد مؤشرات: القرار فردي ومشترك."
+    }
+   },
+   {
+    "en": "What are the warm ischaemia limits given by NHS Scotland?",
+    "ar": "ما حدود زمن نقص التروية الدافئ التي ذكرتها NHS Scotland؟",
+    "o": [
+     {
+      "en": "6 hours proximal to the carpus, 12 hours for a digit",
+      "ar": "6 ساعات قرب الرسغ، و12 ساعة للإصبع"
+     },
+     {
+      "en": "2 hours proximal to the carpus, 6 hours for a digit",
+      "ar": "ساعتان قرب الرسغ، و6 ساعات للإصبع"
+     },
+     {
+      "en": "12 hours proximal to the carpus, 24 hours for a digit",
+      "ar": "12 ساعة قرب الرسغ، و24 ساعة للإصبع"
+     },
+     {
+      "en": "No time limit is given",
+      "ar": "لا يوجد حد زمني"
+     }
+    ],
+    "a": 0,
+    "x": {
+     "en": "A digit can be stored up to 24 hours if required. BSSH: surgery within 24 hours for a digit, within 4 hours for any part containing muscle.",
+     "ar": "يمكن حفظ الإصبع حتى 24 ساعة عند الحاجة. وفق BSSH: الجراحة خلال 24 ساعة للإصبع، وخلال 4 ساعات لأي جزء يحتوي عضلات."
+    }
+   },
+   {
+    "en": "What did the meta-analyses show about digit replantation survival?",
+    "ar": "ماذا أظهرت التحليلات التجميعية عن بقاء الإصبع المعاد زرعه؟",
+    "o": [
+     {
+      "en": "Ischaemia time was not significantly linked to survival; cold-stored digits did better",
+      "ar": "لم يرتبط زمن نقص التروية بالبقاء ارتباطاً ذا دلالة؛ وكانت الأصابع المحفوظة باردة أفضل"
+     },
+     {
+      "en": "Longer ischaemia time clearly lowered survival",
+      "ar": "زمن نقص التروية الأطول خفّض البقاء بوضوح"
+     },
+     {
+      "en": "Crush injuries survived better than clean cuts",
+      "ar": "إصابات السحق نجت أفضل من القطع النظيف"
+     },
+     {
+      "en": "Survival was higher in children",
+      "ar": "كان البقاء أعلى عند الأطفال"
+     }
+    ],
+    "a": 0,
+    "x": {
+     "en": "Survival was lower in children, crush or avulsion injuries and the little finger.",
+     "ar": "كان البقاء أقل عند الأطفال وفي إصابات السحق أو الاقتلاع وفي الخنصر."
+    }
+   }
+  ]
+ }
+]
