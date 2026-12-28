@@ -986,11 +986,13 @@ body.ar .gl-h{font-family:var(--ar)}
     shown.forEach(function(g){
       var c=document.createElement('a'); c.className='gl-card'; c.href=g.url; c.target='_blank'; c.rel='noopener';
       c.setAttribute('aria-label',(a?'الحلقة ':'Episode ')+g.ep+' · '+(a?g.ar:g.en));
+      var vm=/youtu\.be\/([\w-]{11})|v=([\w-]{11})/.exec(g.url||''), vid=vm&&(vm[1]||vm[2]);
+      if(vid){var im=document.createElement('img'); im.src='https://i.ytimg.com/vi/'+vid+'/mqdefault.jpg'; im.alt=''; im.loading='lazy'; c.appendChild(im)}
       var bd=document.createElement('div'); bd.className='gl-body';
       var e=document.createElement('span'); e.className='gl-ep'; e.textContent=pad(g.ep);
       var t=document.createElement('b'); t.textContent=a?g.ar:g.en;
       var s=document.createElement('span'); s.className='gl-src'; s.textContent=g.src;
-      bd.appendChild(e); bd.appendChild(t); bd.appendChild(s); c.appendChild(bd); grid.appendChild(c);
+      bd.appendChild(t); bd.appendChild(s); c.appendChild(e); c.appendChild(bd); grid.appendChild(c);
     });
     if(!shown.length){var m=document.createElement('p'); m.className='gl-empty'; m.textContent=a?'لا توجد نتائج مطابقة.':'No matching videos.'; grid.appendChild(m)}
     ['gl-count','gl-count-ar'].forEach(function(id){var x=document.getElementById(id); if(x)x.textContent=pub.length});
@@ -1139,6 +1141,14 @@ body.ar .gl-h{font-family:var(--ar)}
 .duo .case-box,.duo .qz-box{max-width:none}
 .duo .case-fig img{max-height:200px}
 @media(max-width:900px){.duo{grid-template-columns:1fr}}
+</style>
+<style>
+/* v10d: episode image back, small, profile-style */
+.gl-card{padding:10px 10px 12px!important;gap:8px!important}
+.gl-card img{display:block!important;width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:9px;background:rgba(10,17,28,.6);box-shadow:0 4px 10px rgba(0,0,0,.35)}
+.gl-card .gl-body{padding:0;display:flex;flex-direction:column;align-items:center;gap:4px;width:100%}
+.gl-card .gl-ep{order:0!important;position:absolute!important;top:16px!important;inset-inline-start:16px!important;transform:none!important;width:26px!important;height:26px!important;margin:0!important;border-radius:8px!important;font-size:12px!important;z-index:2}
+.gl-grid{grid-template-columns:repeat(auto-fill,minmax(150px,1fr))!important}
 </style>
 </body>
 </html>
