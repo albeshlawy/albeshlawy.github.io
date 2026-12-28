@@ -247,36 +247,6 @@ section h2{text-shadow:0 0 24px rgba(138,180,255,.25)}
 .pub-group{color:#D6E4FF}
 .tl-item{border-top-color:rgba(138,180,255,.22)}
 
-/* ===== v6: calm dark slate + glass (palette of his newtab page) ===== */
-:root{--accent:#8fd8e8;--brass:#8fd8e8}
-html{background:#070b12}
-body::before{background:radial-gradient(60vmax 45vmax at 10% 8%,rgba(70,130,170,.12),transparent 70%),radial-gradient(50vmax 40vmax at 94% 92%,rgba(60,110,160,.10),transparent 70%)!important}
-.hero.hero{background:linear-gradient(180deg,#070b12,#0a111c)!important}
-.hero::before{opacity:.6}
-section.alt{background:rgba(120,170,210,.04)!important}
-section:not(.alt):not(.hero){background:none!important}
-.stats{background:rgba(120,170,210,.03)}
-h2,.sec-head h2{color:#fff!important;text-shadow:none!important}
-.sec-head h2::after,#contact h2::after{background:linear-gradient(90deg,#8fd8e8,rgba(143,216,232,.15))!important;box-shadow:none!important;width:90px!important}
-.hero h1{text-shadow:none}
-.card,.pub,.prof,.stat,.fold,.mn{background:linear-gradient(160deg,rgba(70,110,170,.26),rgba(20,35,70,.38))!important;border:1px solid rgba(160,220,235,.42)!important;box-shadow:0 10px 28px rgba(0,0,0,.4),inset 0 1px 0 rgba(255,255,255,.10)!important;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
-.card:hover,.pub:hover,.prof:hover{border-color:rgba(190,235,245,.75)!important;box-shadow:0 14px 34px rgba(0,0,0,.5),0 0 18px rgba(143,216,232,.22)!important}
-.card::before,.pub::before,.prof::before,.stat::before{opacity:.45}
-.stat b,.pub-n{color:#cfeff6!important;text-shadow:none!important}
-.mn-k{color:#8fd8e8!important}
-.btn{border:1px solid rgba(160,220,235,.5);box-shadow:none!important;background:rgba(70,110,170,.18)}
-.btn.solid,.oba-cta .btn,.cta .btn.solid{background:linear-gradient(135deg,#a6e3ef,#6fb8d6)!important;border:1px solid #bfeaf4!important;color:#06121c!important;font-weight:700;box-shadow:none!important}
-.oba-cta .btn:not(.solid){background:rgba(70,110,170,.2)!important;color:#fff!important;border:1px solid rgba(160,220,235,.5)!important}
-.tag{background:rgba(143,216,232,.09)!important;border-color:rgba(160,220,235,.4)!important;color:#e4f6fa;box-shadow:none!important}
-.pearl{background:rgba(143,216,232,.10)!important;border-inline-start:3px solid #8fd8e8!important}
-a{color:#8fd8e8}
-.tl-item::before{background:linear-gradient(transparent,#8fd8e8,transparent)!important;box-shadow:none!important}
-.tl-item::after{box-shadow:0 0 0 2px #8fd8e8!important;background:#e6f7fb!important}
-header{background:linear-gradient(120deg,rgba(8,14,24,.9),rgba(30,52,86,.8),rgba(8,14,24,.9))!important;border-bottom-color:rgba(160,220,235,.3)!important}
-section::before,footer::before,header::after{background:linear-gradient(90deg,transparent 20%,#8fd8e8 42%,#e6f7fb 50%,#8fd8e8 58%,transparent 80%) 0 0/200% 100%!important;box-shadow:none!important}
-.hero::after{box-shadow:none!important}
-.hero .photo::before{background:conic-gradient(#8fd8e8,#3f6f95 30%,#e6f7fb 50%,#1b2f55 75%,#8fd8e8)!important;box-shadow:0 0 22px rgba(143,216,232,.25)!important}
-#profiles{background:#0a111c!important}
 </style>
 <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&display=swap" rel="stylesheet">
 <meta name="color-scheme" content="dark">
@@ -292,6 +262,7 @@ section::before,footer::before,header::after{background:linear-gradient(90deg,tr
       <a href="#about"><span class="t-en">About</span><span class="t-ar">نبذة</span></a>
       <a href="#publications"><span class="t-en">Publications</span><span class="t-ar">المنشورات</span></a>
       <a href="#channel"><span class="t-en">Channel</span><span class="t-ar">القناة</span></a>
+      <a href="#notes"><span class="t-en">Notes</span><span class="t-ar">هوامش</span></a>
       <a href="#experience"><span class="t-en">Experience</span><span class="t-ar">الخبرة</span></a>
       <a href="#memberships"><span class="t-en">Memberships</span><span class="t-ar">العضويات</span></a>
       <a href="#profiles"><span class="t-en">Profiles</span><span class="t-ar">الحسابات</span></a>
@@ -324,6 +295,7 @@ section::before,footer::before,header::after{background:linear-gradient(90deg,tr
             <div class="mn-t" id="mnT"></div><span class="mn-by" id="mnBy"></span>
           </div>
           <button class="mn-p" id="mnP" type="button" aria-label="Pause">❚❚</button>
+          <div class="mn-nav"><button class="mn-a" id="mnPrev" type="button" aria-label="Previous">‹</button><span class="mn-c" id="mnC"></span><button class="mn-a" id="mnNext" type="button" aria-label="Next">›</button></div>
         </div>
     </div>
   </div>
@@ -484,6 +456,12 @@ section::before,footer::before,header::after{background:linear-gradient(90deg,tr
     </div>
     </div>
     <a class="btn solid" href="https://www.youtube.com/@ahmedalbeshlawy" target="_blank" rel="noopener"><span class="t-en">Watch on YouTube</span><span class="t-ar">المشاهدة على يوتيوب</span></a>
+  </section>
+  <section id="notes" class="alt">
+    <div class="sec-head"><h2><span aria-hidden="true">📝 </span><span class="t-en">Margin Notes</span><span class="t-ar">هوامش جراحية</span></h2>
+      <p class="lead"><span class="t-en">Short maxims for surgeons — one idea per note, drawn from experience and checked against the literature where a claim is made. <b id="notes-count"></b> notes so far; more are added over time.</span><span class="t-ar">حِكَم قصيرة للجرّاحين — فكرة واحدة في كل هامش، من الخبرة وتُراجَع على المراجع حين تتضمن ادّعاءً. حتى الآن <b id="notes-count-ar"></b> هامشاً، وتُضاف المزيد مع الوقت.</span></p></div>
+    <div class="notes-grid" id="notes-grid"></div>
+    <p><a class="btn solid" href="https://www.youtube.com/playlist?list=PLbiAR9FJVsfM" target="_blank" rel="noopener"><span class="t-en">Margin Notes playlist</span><span class="t-ar">قائمة التشغيل على يوتيوب</span></a></p>
   </section>
 <section id="experience"><details class="fold"><summary><h2><span aria-hidden="true">🏥 </span><span class="t-en">Experience</span><span class="t-ar">الخبرة المهنية</span></h2></summary><div class="fold-body">
     <div class="tl">
@@ -809,63 +787,152 @@ body.ar .mn-by{font-family:var(--ar)}
 @media(max-width:800px){.mn{padding:14px 40px 14px 16px;gap:12px;min-height:84px}.mn-e{font-size:32px;width:40px}.mn-t{font-size:18px}body.ar .mn-t{font-size:17.5px}}
 @media(prefers-reduced-motion:reduce){.mn::before{animation:none}.mn-sw{transition:none}}
 </style>
+<style>
+/* ===== v7 final: calm slate + glass (palette of the newtab page); placed last so nothing overrides it ===== */
+:root{--accent:#8fd8e8;--brass:#8fd8e8;--deep:#0a111c;--deep2:#12202f;--ink:#eef4f8;--ink2:#c8d6e0;--muted:#9fb0bf;--line:rgba(160,220,235,.18);--mist:rgba(255,255,255,.06)}
+html{background:#070b12}
+body::before{background:radial-gradient(60vmax 45vmax at 10% 8%,rgba(70,130,170,.12),transparent 70%),radial-gradient(50vmax 40vmax at 94% 92%,rgba(60,110,160,.10),transparent 70%)!important}
+.hero.hero{background:linear-gradient(180deg,#070b12,#0a111c)!important}
+.hero::before{opacity:.6}
+section.alt,#contact,footer{background:rgba(120,170,210,.04)!important}
+section:not(.alt):not(.hero):not(#contact){background:none!important}
+.stats{background:rgba(120,170,210,.03)!important}
+h2,.sec-head h2,#profiles h2{color:#fff!important;text-shadow:none!important}
+.sec-head h2::after,#contact h2::after{background:linear-gradient(90deg,#8fd8e8,rgba(143,216,232,.15))!important;box-shadow:none!important;width:90px!important;animation:none!important}
+.hero h1,.hero .motto{text-shadow:none}
+@keyframes glowtext{50%{text-shadow:0 0 14px rgba(143,216,232,.35)}}
+@keyframes pulse{50%{box-shadow:0 0 0 2px #8fd8e8,0 0 12px 4px rgba(143,216,232,.35)}}
+/* glass cards */
+.card,.pub,.prof,.stat,.fold,.mn,.series a,.series a:hover,.series a:focus-visible,.case-box,#profiles-grid .prof,#profiles-grid .prof:hover,#profiles-grid .prof:focus-visible{background:linear-gradient(160deg,rgba(70,110,170,.26),rgba(20,35,70,.38))!important;border:1px solid rgba(160,220,235,.42)!important;box-shadow:0 10px 28px rgba(0,0,0,.4),inset 0 1px 0 rgba(255,255,255,.10)!important;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+.card:hover,.pub:hover,.prof:hover,.series a:hover,#profiles-grid .prof:hover{border-color:rgba(190,235,245,.75)!important;box-shadow:0 14px 34px rgba(0,0,0,.5),0 0 18px rgba(143,216,232,.22)!important}
+.pub::before,.card::before,.prof::before,.stat::before,.series a::before,#profiles-grid .prof::before,.mn::before{background:conic-gradient(from var(--a),rgba(160,220,235,.16) 0 55%,#8fd8e8 70%,#e6f7fb 75%,#8fd8e8 80%,rgba(160,220,235,.16) 95%)!important;opacity:.45}
+.mn::before{opacity:.35}
+.stat b,.pub-n{color:#cfeff6!important;text-shadow:none!important}
+.series span,#profiles-grid .prof span{color:#cfdde6}
+.mn-k{color:#8fd8e8!important}
+.mn-by{color:#a9c9d4}
+.badge{background:rgba(255,255,255,.08)}
+/* buttons */
+.btn{border:1px solid rgba(160,220,235,.5);box-shadow:none!important;background:rgba(70,110,170,.18)}
+.btn.solid,.oba-cta .btn,.cta .btn.solid{background:linear-gradient(135deg,#a6e3ef,#6fb8d6)!important;border:1px solid #bfeaf4!important;color:#06121c!important;font-weight:700;box-shadow:none!important}
+.oba-cta .btn:not(.solid){background:rgba(70,110,170,.2)!important;color:#fff!important;border:1px solid rgba(160,220,235,.5)!important}
+.tag{background:rgba(143,216,232,.09)!important;border-color:rgba(160,220,235,.4)!important;color:#e4f6fa;box-shadow:none!important}
+.pearl{background:rgba(143,216,232,.10)!important;border-inline-start:3px solid #8fd8e8!important}
+a{color:#8fd8e8}
+.oba-name{color:#8fd8e8}
+.tl-item{border-top-color:rgba(160,220,235,.2)}
+.tl-item::before{background:linear-gradient(transparent,#8fd8e8,transparent)!important;box-shadow:none!important}
+.tl-item::after{box-shadow:0 0 0 2px #8fd8e8!important;background:#e6f7fb!important}
+/* header capsule */
+header .nav{background:linear-gradient(rgba(10,17,28,.82),rgba(10,17,28,.82)) padding-box,conic-gradient(from var(--a),rgba(160,220,235,.22) 0 55%,#8fd8e8 70%,#e6f7fb 75%,#8fd8e8 80%,rgba(160,220,235,.22) 95%) border-box!important;box-shadow:0 8px 26px rgba(0,0,0,.4)!important}
+.brand{text-shadow:none!important}
+.lang,.menu,header .lang,header .menu{border-color:rgba(160,220,235,.4)!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.18)!important}
+.links a{color:#e6eef3}
+@media(max-width:900px){header .links{background:#0b1420!important;border-color:rgba(160,220,235,.35)!important}}
+section::before,footer::before,header::after{background:linear-gradient(90deg,transparent 20%,#8fd8e8 42%,#e6f7fb 50%,#8fd8e8 58%,transparent 80%) 0 0/200% 100%!important;box-shadow:none!important}
+/* hero */
+.hero::after{background-image:linear-gradient(90deg,transparent,#8fd8e8 20%,#e6f7fb 25%,#8fd8e8 30%,transparent 50%,#8fd8e8 70%,#e6f7fb 75%,#8fd8e8 80%,transparent)!important;box-shadow:none!important;opacity:.7}
+.hero .photo::before{background:conic-gradient(#8fd8e8,#3f6f95 30%,#e6f7fb 50%,#1b2f55 75%,#8fd8e8)!important;box-shadow:0 0 22px rgba(143,216,232,.25)!important}
+.hero .photo::after{background:
+ radial-gradient(circle,#fff 0 3px,#8fd8e8 4px,rgba(143,216,232,.3) 6px,transparent 9px) 50% 0/18px 18px no-repeat,
+ radial-gradient(circle,#fff 0 2px,#8fd8e8 3px,rgba(143,216,232,.25) 5px,transparent 8px) 50% 100%/18px 18px no-repeat,
+ radial-gradient(closest-side,transparent calc(100% - 10px),rgba(143,216,232,.4) calc(100% - 9px),transparent calc(100% - 8px))!important}
+.gpanel{background:rgba(120,170,210,.06)!important;border:1px solid rgba(160,220,235,.25)!important;box-shadow:0 12px 30px rgba(0,0,0,.3)}
+.gtitle{border-bottom-color:rgba(160,220,235,.22)!important}
+.series.groups a em,.series.groups a:not(.grp) b::after{color:#8fd8e8}
+body.ar .hero .motto{text-align:right}
+/* Margin Notes: controls + full list */
+.mn{min-height:104px;padding-bottom:30px}
+.mn-nav{position:absolute;bottom:6px;inset-inline-end:10px;display:flex;align-items:center;gap:6px;direction:ltr;font:500 12px/1 var(--sans);color:#a9c9d4}
+.mn-a{width:24px;height:24px;border:0;border-radius:50%;background:transparent;color:#fff;font-size:18px;line-height:1;cursor:pointer;opacity:.55}
+.mn-a:hover,.mn-a:focus-visible{opacity:1;background:rgba(255,255,255,.12)}
+.notes-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px;margin:26px 0}
+.note-card{position:relative;display:flex;flex-direction:column;gap:6px;padding:16px 18px;border-radius:12px;color:#fff;text-decoration:none;background:linear-gradient(160deg,rgba(70,110,170,.26),rgba(20,35,70,.38));border:1px solid rgba(160,220,235,.35);box-shadow:0 8px 22px rgba(0,0,0,.3)}
+a.note-card:hover{border-color:rgba(190,235,245,.75);box-shadow:0 12px 28px rgba(0,0,0,.45),0 0 16px rgba(143,216,232,.2)}
+.note-e{font-size:28px;line-height:1}
+.note-no{font:600 11px/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:#8fd8e8}
+body.ar .note-no{letter-spacing:0;font-family:var(--ar);font-size:12.5px}
+.note-card b{font-family:var(--serif);font-weight:600;font-size:17px;line-height:1.4}
+body.ar .note-card b{font-family:var(--ar);line-height:1.7;font-size:17px}
+.note-card i{font-style:normal;font-size:13px;color:#a9c9d4}
+.note-card u{text-decoration:none;margin-top:auto;font-size:13px;color:#8fd8e8}
+/* profiles band */
+#profiles{background:#0a111c!important}
+</style>
+
 
 <script>
-/* Margin Notes: one note at a time. Change the two numbers to change the timing. */
+/* The site works on any address (github.io, .com ...). These tags are rewritten from the address the page is really served from. */
+(function(){
+  try{
+    var o=location.origin; if(!/^https?:/.test(o)) return; var base=o+'/';
+    function set(sel,attr,val){var e=document.querySelector(sel); if(e) e.setAttribute(attr,val)}
+    set('link[rel="canonical"]','href',base);
+    set('meta[property="og:url"]','content',base);
+    set('meta[property="og:image"]','content',base+'share.jpg');
+    set('meta[name="twitter:image"]','content',base+'share.jpg');
+    var ld=document.querySelector('script[type="application/ld+json"]');
+    if(ld){var j=JSON.parse(ld.textContent); (function w(x){if(x&&typeof x==='object'){for(var k in x){if(typeof x[k]==='string'&&x[k].indexOf('https://albeshlawy.github.io/')===0)x[k]=x[k].replace('https://albeshlawy.github.io/',base);else w(x[k])}}})(j); ld.textContent=JSON.stringify(j)}
+  }catch(e){}
+})();
+</script>
+<script>
+/* ===== Margin Notes =====
+   Notes live in data/margin-notes.json (add a line there and they appear in the rotating card AND the full list).
+   FALLBACK below is only used if that file cannot be loaded (e.g. the page is opened from disk). */
 (function(){
   var MIN_MS=6000, MS_PER_WORD=450;
-  var N=[
-   {e:"⏳",en:"A good surgeon knows how to operate; a better one knows when.",ar:"الجرّاح الجيد يعرف كيف يُجري العملية، والأفضل منه يعرف متى."},
-   {e:"🦴",en:"Don't fix a fragment you could swallow.",ar:"لا تُثبّت شظية كان بإمكانك تجاهلها."},
-   {e:"🧵",en:"Respect the soft tissue.",ar:"احترم الأنسجة الرخوة."},
-   {e:"👁️",en:"Exposure before incision.",ar:"خطّط للتعرّض قبل أن تشقّ."},
-   {e:"🔩",en:"Stable fixation, early motion.",ar:"تثبيت ثابت وحركة مبكرة."},
-   {e:"🩻",en:"Treat the patient, not the X-ray.",ar:"عالج المريض لا الأشعة."},
-   {e:"🧬",en:"Biology beats hardware every time.",ar:"البيولوجيا تتفوّق على المعدن دائماً."},
-   {e:"✋",en:"Position is everything.",ar:"الوضعية هي كل شيء."},
-   {e:"🪡",en:"Close with care.",ar:"أغلق الجرح بعناية."},
-   {e:"📏",en:"Plan for extension.",ar:"خطّط لإمكانية توسيع الشق."},
-   {e:"🧽",en:"A dry field is a safe field.",ar:"الحقل الجاف حقل آمن."},
-   {e:"🫀",en:"Protect the blood supply.",ar:"احمِ التروية الدموية."},
-   {e:"🧩",en:"Leave no dead space.",ar:"لا تترك فراغاً ميتاً."},
-   {e:"🪢",en:"Close without tension.",ar:"أغلق دون شدّ."},
-   {e:"🧼",en:"Asepsis is never optional.",ar:"التعقيم ليس خياراً أبداً."},
-   {e:"💧",en:"An abscess needs drainage.",ar:"الخُرّاج يحتاج إلى تصريف."},
-   {e:"🔍",en:"Examine before you image.",ar:"افحص قبل أن تصوّر."},
-   {e:"🩹",en:"Check nerves and circulation before and after every splint.",ar:"افحص الأعصاب والدورة الدموية قبل كل جبيرة وبعدها."},
-   {e:"🤝",en:"Ask for help early, not late.",ar:"اطلب المساعدة مبكراً لا متأخراً."},
-   {e:"🧭",en:"A good plan beats a fast hand.",ar:"الخطة الجيدة تتفوّق على اليد السريعة."},
-   {e:"🚧",en:"Zone II is no man's land.",ar:"المنطقة الثانية «أرض حرام».",by:{en:"Bunnell's term for flexor tendon zone II",ar:"مصطلح بانيل لمنطقة الأوتار القابضة الثانية"}},
-   {e:"🌱",en:"The most important result of any surgical operation is a live patient.",ar:"أهم نتيجة لأي عملية جراحية هي مريض حيّ.",by:{en:"Attributed to Charles H. Mayo",ar:"تُنسب إلى تشارلز هـ. مايو"}},
-   {e:"🚨",en:"Respect surgical emergencies.",ar:"احترم الطوارئ الجراحية."},
-   {e:"🩺",en:"Pain out of proportion? Think compartment syndrome.",ar:"ألم يفوق المتوقع؟ فكّر في متلازمة الحجرة."},
-   {e:"🗓️",en:"Own the whole timeline.",ar:"تملّك المسار كاملاً."},
-   {e:"📖",en:"Know the anatomy before you make the cut.",ar:"اعرف التشريح قبل أن تشقّ."},
-   {e:"🧶",en:"Handle a nerve like silk thread.",ar:"تعامل مع العصب كخيط حرير."},
-   {e:"🖊️",en:"Mark the side before you drape.",ar:"علّم الجهة قبل التغطية."}
-  ];
+  var N=[{"no":1,"e":"⏳","en":"A good surgeon knows how to operate; a better one knows when.","ar":"الجرّاح الجيد يعرف كيف يُجري العملية، والأفضل منه يعرف متى.","url":"https://youtu.be/2BQIOj47C9s"},{"no":2,"e":"🦴","en":"Don't fix a fragment you could swallow.","ar":"لا تُثبّت شظية كان بإمكانك تجاهلها.","url":"https://youtu.be/S8GOElIcTwU"},{"no":3,"e":"🧵","en":"Respect the soft tissue.","ar":"احترم الأنسجة الرخوة.","url":"https://youtu.be/LFB5vDg0Aq0"},{"no":4,"e":"👁️","en":"Exposure before incision.","ar":"خطّط للتعرّض قبل أن تشقّ.","url":"https://youtu.be/CTbr7BaZwx0"},{"no":5,"e":"🔩","en":"Stable fixation, early motion.","ar":"تثبيت ثابت وحركة مبكرة.","url":"https://youtu.be/_slqHAO4AH8"},{"no":6,"e":"🩻","en":"Treat the patient, not the X-ray.","ar":"عالج المريض لا الأشعة.","url":"https://youtu.be/odOYLcRHv7k"},{"no":7,"e":"🧬","en":"Biology beats hardware every time.","ar":"البيولوجيا تتفوّق على المعدن دائماً.","url":"https://youtu.be/5tYMm1sBiLs"},{"no":8,"e":"✋","en":"Position is everything.","ar":"الوضعية هي كل شيء.","url":"https://youtu.be/dd6Cv_J0c5M"},{"no":9,"e":"🪡","en":"Close with care.","ar":"أغلق الجرح بعناية.","url":"https://youtu.be/6QdZ7ocLfNI"},{"no":10,"e":"📏","en":"Plan for extension.","ar":"خطّط لإمكانية توسيع الشق.","url":"https://youtu.be/dN4vuBNplY0"},{"no":11,"e":"🧽","en":"A dry field is a safe field.","ar":"الحقل الجاف حقل آمن."},{"no":11,"e":"🫀","en":"Protect the blood supply.","ar":"احمِ التروية الدموية."},{"no":12,"e":"🧩","en":"Leave no dead space.","ar":"لا تترك فراغاً ميتاً."},{"no":12,"e":"🪢","en":"Close without tension.","ar":"أغلق دون شدّ."},{"no":13,"e":"🧼","en":"Asepsis is never optional.","ar":"التعقيم ليس خياراً أبداً."},{"no":13,"e":"💧","en":"An abscess needs drainage.","ar":"الخُرّاج يحتاج إلى تصريف."},{"no":14,"e":"🔍","en":"Examine before you image.","ar":"افحص قبل أن تصوّر."},{"no":14,"e":"🩹","en":"Check nerves and circulation before and after every splint.","ar":"افحص الأعصاب والدورة الدموية قبل كل جبيرة وبعدها."},{"no":15,"e":"🤝","en":"Ask for help early, not late.","ar":"اطلب المساعدة مبكراً لا متأخراً."},{"no":15,"e":"🧭","en":"A good plan beats a fast hand.","ar":"الخطة الجيدة تتفوّق على اليد السريعة."},{"no":16,"e":"🚧","en":"Zone II is no man's land.","ar":"المنطقة الثانية «أرض حرام».","by":{"en":"Bunnell's term for flexor tendon zone II","ar":"مصطلح بانيل لمنطقة الأوتار القابضة الثانية"}},{"no":16,"e":"🌱","en":"The most important result of any surgical operation is a live patient.","ar":"أهم نتيجة لأي عملية جراحية هي مريض حيّ.","by":{"en":"Attributed to Charles H. Mayo","ar":"تُنسب إلى تشارلز هـ. مايو"}},{"no":17,"e":"🚨","en":"Respect surgical emergencies.","ar":"احترم الطوارئ الجراحية."},{"no":17,"e":"🩺","en":"Pain out of proportion? Think compartment syndrome.","ar":"ألم يفوق المتوقع؟ فكّر في متلازمة الحجرة."},{"no":18,"e":"🗓️","en":"Own the whole timeline.","ar":"تملّك المسار كاملاً."},{"no":18,"e":"📖","en":"Know the anatomy before you make the cut.","ar":"اعرف التشريح قبل أن تشقّ."},{"no":19,"e":"🧶","en":"Handle a nerve like silk thread.","ar":"تعامل مع العصب كخيط حرير."},{"no":19,"e":"🖊️","en":"Mark the side before you drape.","ar":"علّم الجهة قبل التغطية."}];
   var box=document.getElementById('mn'); if(!box) return;
-  var E=document.getElementById('mnE'),B=document.getElementById('mnB'),T=document.getElementById('mnT'),BY=document.getElementById('mnBy'),P=document.getElementById('mnP');
+  var E=document.getElementById('mnE'),B=document.getElementById('mnB'),T=document.getElementById('mnT'),BY=document.getElementById('mnBy'),P=document.getElementById('mnP'),C=document.getElementById('mnC'),PV=document.getElementById('mnPrev'),NX=document.getElementById('mnNext');
   var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var i=Math.floor(Math.random()*N.length),el=0,dur=MIN_MS,paused=reduce,hold=false,busy=false;
+  var i=Math.floor(Math.random()*N.length),el=0,dur=MIN_MS,paused=false,hold=false,busy=false;
   function ar(){return document.body.classList.contains('ar')}
+  function pad(n){return n<10?'0'+n:''+n}
   function paint(){
     var n=N[i],a=ar();
-    E.textContent=n.e; T.textContent=a?n.ar:n.en; BY.textContent=n.by?(a?n.by.ar:n.by.en):''; 
+    E.textContent=n.e; T.textContent=a?n.ar:n.en; BY.textContent=n.by?(a?n.by.ar:n.by.en):'';
+    C.textContent=(i+1)+' / '+N.length;
     dur=Math.max(MIN_MS,2500+n.en.split(/\s+/).length*MS_PER_WORD);
     P.textContent=paused?'\u25B6':'\u275A\u275A'; P.setAttribute('aria-label',paused?(a?'تشغيل':'Play'):(a?'إيقاف مؤقت':'Pause'));
+    PV.setAttribute('aria-label',a?'السابق':'Previous'); NX.setAttribute('aria-label',a?'التالي':'Next');
     box.setAttribute('aria-label',a?'هوامش جراحية':'Margin Notes');
   }
-  function next(){
-    if(busy)return; busy=true; el=0; E.classList.add('out'); B.classList.add('out');
-    setTimeout(function(){i=(i+1)%N.length;paint();E.classList.remove('out');B.classList.remove('out');busy=false},reduce?0:500);
+  function go(step){
+    if(busy)return; busy=true; el=0;
+    if(!reduce){E.classList.add('out'); B.classList.add('out');}
+    setTimeout(function(){i=(i+step+N.length)%N.length;paint();E.classList.remove('out');B.classList.remove('out');busy=false},reduce?0:400);
   }
-  setInterval(function(){ if(paused||hold||busy||document.hidden)return; el+=100; if(el>=dur)next(); },100);
+  setInterval(function(){ if(paused||hold||busy||document.hidden)return; el+=100; if(el>=dur)go(1); },100);
   P.addEventListener('click',function(){paused=!paused;paint()});
+  PV.addEventListener('click',function(){go(-1)}); NX.addEventListener('click',function(){go(1)});
   box.addEventListener('mouseenter',function(){hold=true}); box.addEventListener('mouseleave',function(){hold=false});
   box.addEventListener('focusin',function(){hold=true}); box.addEventListener('focusout',function(){hold=false});
-  new MutationObserver(paint).observe(document.body,{attributes:true,attributeFilter:['class']});
-  paint();
+  new MutationObserver(function(){paint();list()}).observe(document.body,{attributes:true,attributeFilter:['class']});
+
+  /* full list (section #notes) */
+  function list(){
+    var g=document.getElementById('notes-grid'); if(!g)return; var a=ar(); g.textContent='';
+    N.forEach(function(n,k){
+      var d=document.createElement(n.url?'a':'div'); d.className='note-card'; if(n.url){d.href=n.url;d.target='_blank';d.rel='noopener'}
+      var h=document.createElement('span'); h.className='note-no'; h.textContent=(a?'رقم ':'No. ')+pad(n.no); 
+      var em=document.createElement('span'); em.className='note-e'; em.textContent=n.e;
+      var t=document.createElement('b'); t.textContent=a?n.ar:n.en;
+      d.appendChild(em); d.appendChild(h); d.appendChild(t);
+      if(n.by){var y=document.createElement('i'); y.textContent=a?n.by.ar:n.by.en; d.appendChild(y)}
+      if(n.url){var v=document.createElement('u'); v.textContent=a?'▶ شاهد الفيديو':'▶ Watch the video'; d.appendChild(v)}
+      g.appendChild(d);
+    });
+    ['notes-count','notes-count-ar'].forEach(function(id){var c=document.getElementById(id);if(c)c.textContent=N.length});
+  }
+
+  /* load the live data file; keep the fallback if it fails */
+  try{
+    fetch('data/margin-notes.json',{cache:'no-cache'}).then(function(r){return r.ok?r.json():null}).then(function(j){
+      if(j&&j.length&&j[0].en&&j[0].ar){N=j; if(i>=N.length)i=0; paint(); list();}
+    }).catch(function(){});
+  }catch(e){}
+  paint(); list();
 })();
 </script>
 </body>
