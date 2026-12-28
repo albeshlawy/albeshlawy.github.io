@@ -460,8 +460,8 @@ section h2{text-shadow:0 0 24px rgba(138,180,255,.25)}
     </div>
     <div class="gl-grid" id="gl-grid"></div>
     <div id="gl-next-wrap" hidden>
-      <h3 class="gl-h"><span class="t-en">Coming next</span><span class="t-ar">قادم لاحقاً</span></h3>
-      <div class="gl-planned" id="gl-planned"></div>
+      <button type="button" class="gl-more gl-more2" id="gl-next-btn" aria-expanded="false" aria-controls="gl-planned"><span class="t-en">Coming next ▾</span><span class="t-ar">قادم لاحقاً ▾</span></button>
+      <div class="gl-planned" id="gl-planned" hidden></div>
     </div>
     <p class="gl-cta"><a class="btn solid" href="https://www.youtube.com/playlist?list=PLWNUp6x7MA1Y" target="_blank" rel="noopener"><span class="t-en">Open the playlist on YouTube</span><span class="t-ar">فتح القائمة على يوتيوب</span></a></p>
   </section>
@@ -980,9 +980,16 @@ body.ar .gl-h{font-family:var(--ar)}
     if(!text)return true;
     return (g.en+' '+g.ar+' '+g.src+' '+(g.orgs||[]).join(' ')).toLowerCase().indexOf(text)>=0;
   }
+  var expanded=false;
   function render(){
     var a=ar(); grid.textContent='';
-    var pub=G.filter(function(g){return !g.planned}), shown=pub.filter(match);
+    var pub=G.filter(function(g){return !g.planned}), matched=pub.filter(match);
+    var filtering=!!(text||org), LIM=6, shown=(filtering||expanded)?matched:matched.slice(0,LIM);
+    var mb=document.getElementById('gl-more');
+    if(!mb){mb=document.createElement('button'); mb.type='button'; mb.id='gl-more'; mb.className='gl-more'; grid.parentNode.insertBefore(mb,grid.nextSibling); mb.onclick=function(){expanded=!expanded; render()}}
+    mb.hidden=filtering||matched.length<=LIM;
+    mb.textContent=expanded?(a?'عرض أقل':'Show less'):(a?'عرض كل الحلقات ('+matched.length+')':'Show all '+matched.length+' episodes');
+    mb.setAttribute('aria-expanded',expanded?'true':'false');
     shown.forEach(function(g){
       var c=document.createElement('a'); c.className='gl-card'; c.href=g.url; c.target='_blank'; c.rel='noopener';
       c.setAttribute('aria-label',(a?'الحلقة ':'Episode ')+g.ep+' · '+(a?g.ar:g.en));
@@ -1160,6 +1167,26 @@ body.ar .gl-h{font-family:var(--ar)}
 .gl-card:nth-child(6n){transform:rotateY(-9deg)}
 @media(max-width:900px){.gl-grid{grid-template-columns:repeat(3,1fr)!important}.gl-card:nth-child(n){transform:none}.gl-card:nth-child(3n+1){transform:rotateY(7deg)}.gl-card:nth-child(3n){transform:rotateY(-7deg)}}
 @media(max-width:520px){.gl-grid{grid-template-columns:repeat(2,1fr)!important}.gl-card:nth-child(n){transform:none}}
+</style>
+<style>
+/* v10f: show-more + equal card size */
+.gl-more{display:block;margin:22px auto 0;padding:10px 26px;border-radius:999px;border:1px solid rgba(160,220,235,.5);background:linear-gradient(135deg,#a6e3ef,#6fb8d6);color:#0b1220;font:600 14px var(--sans);cursor:pointer;box-shadow:0 6px 14px rgba(0,0,0,.35)}
+body.ar .gl-more{font-family:var(--ar)}
+.gl-more:hover{filter:brightness(1.08)}.gl-more[hidden]{display:none}
+.gl-card{height:100%}
+.gl-card .gl-body{flex:1;justify-content:flex-start}
+.gl-card b{min-height:2.7em;display:flex;align-items:center;justify-content:center}
+.gl-src{min-height:2.4em}
+</style>
+<script>
+(function(){var b=document.getElementById('gl-next-btn'),p=document.getElementById('gl-planned');if(!b||!p)return;
+b.addEventListener('click',function(){var o=p.hidden;p.hidden=!o;b.setAttribute('aria-expanded',o?'true':'false');b.classList.toggle('open',o)})})();
+</script>
+<style>
+.gl-more2{margin-top:26px;background:transparent!important;color:#8fd8e8!important;border:1px solid rgba(160,220,235,.5)!important;box-shadow:none!important}
+.gl-more2.open{background:rgba(143,216,232,.12)!important}
+.gl-more2.open .t-en::after{content:""}
+#gl-planned{margin-top:16px}#gl-planned[hidden]{display:none}
 </style>
 </body>
 </html>
