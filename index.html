@@ -468,8 +468,8 @@ section h2{text-shadow:0 0 24px rgba(138,180,255,.25)}
   <div class="duo">
   <section id="case" hidden>
     <div class="sec-head"><h2>❓ <span class="t-en">Case &amp; Question</span><span class="t-ar">حالة وسؤال</span></h2></div>
-    <div class="case-tabs" id="caseTabs" role="tablist"></div>
     <div class="card case-box">
+      <div class="case-tabs" id="caseTabs" role="tablist"></div>
       <figure class="case-fig"><img id="caseImg" alt="" loading="lazy"><figcaption id="caseFig"></figcaption></figure>
       <p class="case-h" id="caseH"></p>
       <p class="case-q" id="caseQ"></p>
@@ -480,8 +480,8 @@ section h2{text-shadow:0 0 24px rgba(138,180,255,.25)}
   </section>
   <section id="quiz" hidden>
     <div class="sec-head"><h2>🧠 <span class="t-en">Quick quiz</span><span class="t-ar">اختبار قصير</span></h2></div>
-    <div class="case-tabs" id="qzTabs" role="tablist"></div>
     <div class="card qz-box">
+      <div class="case-tabs" id="qzTabs" role="tablist"></div>
       <p class="qz-ep" id="qzEp"></p>
       <div id="qzBody"></div>
       <div class="qz-links"><a class="btn solid" id="qzPdf" target="_blank" rel="noopener"><span class="t-en">One-page summary (PDF)</span><span class="t-ar">الملخص في صفحة (PDF)</span></a><a class="btn" id="qzVid" target="_blank" rel="noopener"><span class="t-en">Watch the episode</span><span class="t-ar">شاهد الحلقة</span></a></div>
@@ -1187,6 +1187,36 @@ b.addEventListener('click',function(){var o=p.hidden;p.hidden=!o;b.setAttribute(
 .gl-more2.open{background:rgba(143,216,232,.12)!important}
 .gl-more2.open .t-en::after{content:""}
 #gl-planned{margin-top:16px}#gl-planned[hidden]{display:none}
+</style>
+<style>
+/* ===== v11: unified with the new-tab page palette ===== */
+:root{--accent:#6fd3e3;--brass:#6fd3e3;--deep:#0a1220;--deep2:#13283e;--ink:#eef4f8;--ink2:#c8d6e0;--muted:#9fb6c6;--line:rgba(111,211,227,.24);--mist:rgba(111,211,227,.06)}
+html{background:#070d18}
+.hero.hero{background:linear-gradient(180deg,#070d18,#0a1220)!important}
+body::before{background:radial-gradient(60vmax 45vmax at 10% 8%,rgba(40,110,170,.16),transparent 70%),radial-gradient(50vmax 40vmax at 94% 92%,rgba(23,195,214,.08),transparent 70%)!important}
+section.alt,#contact,footer{background:rgba(111,211,227,.035)!important}
+.stats{background:rgba(111,211,227,.03)!important}
+.card,.pub,.prof,.stat,.fold,.mn,.series a,.series a:hover,.series a:focus-visible,.case-box,.qz-box,.gl-card,#profiles-grid .prof,#profiles-grid .prof:hover,#profiles-grid .prof:focus-visible{background:linear-gradient(135deg,rgba(24,52,84,.72),rgba(12,26,46,.74))!important;border:1px solid rgba(111,211,227,.3)!important}
+.card:not(.t3d-on),.pub:not(.t3d-on),.prof:not(.t3d-on),.stat:not(.t3d-on),.fold:not(.t3d-on),.series a:not(.t3d-on),.case-box:not(.t3d-on),.qz-box:not(.t3d-on),.gl-card:not(.t3d-on){box-shadow:0 14px 34px -16px rgba(0,0,0,.7),0 0 14px rgba(111,211,227,.12),inset 0 1px 0 rgba(255,255,255,.1)!important}
+.pub:hover,.series a:hover,.gl-card:hover,.prof:hover{border-color:rgba(111,211,227,.7)!important}
+.sec-head h2::after,#contact h2::after{background:linear-gradient(90deg,#6fd3e3,rgba(111,211,227,.15))!important}
+body.ar .sec-head h2::after{background:linear-gradient(270deg,#6fd3e3,rgba(111,211,227,.15))!important}
+.btn.solid,.gl-more,.case-tabs button[aria-selected="true"],.gl-chip[aria-pressed="true"]{background:linear-gradient(135deg,#6fd3e3,#17c3d6)!important;color:#06121c!important;border-color:transparent!important}
+.gl-more2{background:transparent!important;color:#6fd3e3!important;border:1px solid rgba(111,211,227,.5)!important}
+.case-tabs button{border-color:rgba(111,211,227,.35)!important}
+.gl-card .gl-src,.qz-ep,.case-box summary{color:#6fd3e3}
+/* nav like the new-tab top bar */
+nav,.nav,header nav{border-color:rgba(111,211,227,.3)!important}
+/* Case & Quiz: symmetric twins */
+.duo{align-items:stretch!important}
+.duo>section{display:flex;flex-direction:column}
+.duo>section>.sec-head{min-height:64px}
+.duo .case-box,.duo .qz-box{flex:1;display:flex;flex-direction:column;max-width:none!important;padding:18px!important}
+.duo .case-box .case-tabs:empty{display:none}.duo .qz-box .case-tabs,.duo .case-box .case-tabs{justify-content:flex-start;margin:0 0 12px}
+.duo .case-box .case-src,.duo .qz-links{margin-top:auto;padding-top:12px}
+.duo .case-fig{margin:0 0 10px}
+.duo .case-fig img{height:200px;width:100%;object-fit:contain;background:#000}
+.duo .qz-links{display:flex;gap:10px;flex-wrap:wrap}
 </style>
 </body>
 </html>
