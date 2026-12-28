@@ -411,18 +411,7 @@ section h2{text-shadow:0 0 24px rgba(138,180,255,.25)}
     <p class="oba-note"><span class="t-en">Proposed in an acute Achilles tendon repair with three-year follow-up. A single case report: prospective validation is needed before routine use.</span><span class="t-ar">اقتُرح المفهوم في إصلاح حاد لوتر أكيلس بمتابعة ثلاث سنوات. وهو تقرير حالة واحدة، ويحتاج إلى تحقق مستقبلي قبل اعتماده روتينياً.</span></p>
     <div class="oba-cta"><a class="btn solid" href="https://doi.org/10.13107/jocr.2026.v16.i09.8096" target="_blank" rel="noopener"><span class="t-en">Read the article</span><span class="t-ar">اقرأ المقال</span></a><a class="btn solid" href="https://youtu.be/-SmhlF0J8eg" target="_blank" rel="noopener"><span class="t-en">Watch the case</span><span class="t-ar">شاهد الحالة</span></a></div>
   </section>
-<section id="case" hidden>
-    <div class="sec-head"><h2>❓ <span class="t-en">Case &amp; Question</span><span class="t-ar">حالة وسؤال</span></h2></div>
-    <div class="case-tabs" id="caseTabs" role="tablist"></div>
-    <div class="card case-box">
-      <figure class="case-fig"><img id="caseImg" alt="" loading="lazy"><figcaption id="caseFig"></figcaption></figure>
-      <p class="case-h" id="caseH"></p>
-      <p class="case-q" id="caseQ"></p>
-      <details id="caseD"><summary><span class="t-en">Show answer</span><span class="t-ar">أظهر الإجابة</span></summary>
-        <p id="caseA"></p></details>
-      <p class="case-src"><span class="t-en">From the published article: </span><span class="t-ar">من المقال المنشور: </span><a id="caseL" target="_blank" rel="noopener"></a> · CC BY 4.0</p>
-    </div>
-  </section>
+
   <section id="channel">
     <div class="sec-head"><h2><span aria-hidden="true">🎬 </span><span class="t-en">Educational YouTube channel</span><span class="t-ar">القناة التعليمية على يوتيوب</span></h2></div>
     <div class="gpanel" id="grp-cases">
@@ -476,8 +465,21 @@ section h2{text-shadow:0 0 24px rgba(138,180,255,.25)}
     </div>
     <p class="gl-cta"><a class="btn solid" href="https://www.youtube.com/playlist?list=PLWNUp6x7MA1Y" target="_blank" rel="noopener"><span class="t-en">Open the playlist on YouTube</span><span class="t-ar">فتح القائمة على يوتيوب</span></a></p>
   </section>
+  <div class="duo">
+  <section id="case" hidden>
+    <div class="sec-head"><h2>❓ <span class="t-en">Case &amp; Question</span><span class="t-ar">حالة وسؤال</span></h2></div>
+    <div class="case-tabs" id="caseTabs" role="tablist"></div>
+    <div class="card case-box">
+      <figure class="case-fig"><img id="caseImg" alt="" loading="lazy"><figcaption id="caseFig"></figcaption></figure>
+      <p class="case-h" id="caseH"></p>
+      <p class="case-q" id="caseQ"></p>
+      <details id="caseD"><summary><span class="t-en">Show answer</span><span class="t-ar">أظهر الإجابة</span></summary>
+        <p id="caseA"></p></details>
+      <p class="case-src"><span class="t-en">From the published article: </span><span class="t-ar">من المقال المنشور: </span><a id="caseL" target="_blank" rel="noopener"></a> · CC BY 4.0</p>
+    </div>
+  </section>
   <section id="quiz" hidden>
-    <div class="sec-head"><h2>🧠 <span class="t-en">Quick quiz &amp; one-page summary</span><span class="t-ar">اختبار قصير وملخص من صفحة</span></h2></div>
+    <div class="sec-head"><h2>🧠 <span class="t-en">Quick quiz</span><span class="t-ar">اختبار قصير</span></h2></div>
     <div class="case-tabs" id="qzTabs" role="tablist"></div>
     <div class="card qz-box">
       <p class="qz-ep" id="qzEp"></p>
@@ -485,6 +487,7 @@ section h2{text-shadow:0 0 24px rgba(138,180,255,.25)}
       <div class="qz-links"><a class="btn solid" id="qzPdf" target="_blank" rel="noopener"><span class="t-en">One-page summary (PDF)</span><span class="t-ar">الملخص في صفحة (PDF)</span></a><a class="btn" id="qzVid" target="_blank" rel="noopener"><span class="t-en">Watch the episode</span><span class="t-ar">شاهد الحلقة</span></a></div>
     </div>
   </section>
+  </div>
 <section id="experience"><details class="fold"><summary><h2><span aria-hidden="true">🏥 </span><span class="t-en">Experience</span><span class="t-ar">الخبرة المهنية</span></h2></summary><div class="fold-body">
     <div class="tl">
       <div class="tl-item">
@@ -982,9 +985,9 @@ body.ar .gl-h{font-family:var(--ar)}
     var pub=G.filter(function(g){return !g.planned}), shown=pub.filter(match);
     shown.forEach(function(g){
       var c=document.createElement('a'); c.className='gl-card'; c.href=g.url; c.target='_blank'; c.rel='noopener';
-      var id=vid(g.url); if(id){var im=document.createElement('img'); im.loading='lazy'; im.alt=''; im.src='https://i.ytimg.com/vi/'+id+'/mqdefault.jpg'; c.appendChild(im)}
+      c.setAttribute('aria-label',(a?'الحلقة ':'Episode ')+g.ep+' · '+(a?g.ar:g.en));
       var bd=document.createElement('div'); bd.className='gl-body';
-      var e=document.createElement('span'); e.className='gl-ep'; e.textContent=(a?'الحلقة ':'Ep. ')+pad(g.ep);
+      var e=document.createElement('span'); e.className='gl-ep'; e.textContent=pad(g.ep);
       var t=document.createElement('b'); t.textContent=a?g.ar:g.en;
       var s=document.createElement('span'); s.className='gl-src'; s.textContent=g.src;
       bd.appendChild(e); bd.appendChild(t); bd.appendChild(s); c.appendChild(bd); grid.appendChild(c);
@@ -1122,5 +1125,20 @@ body.ar .gl-h{font-family:var(--ar)}
   document.addEventListener('mouseleave',()=>document.querySelectorAll('.t3d-on').forEach(x=>{x.classList.remove('t3d-on');x.style.transform=''}));
 })();
 </script>
+<style>
+/* v10c: compact profile-style guideline cards + case/quiz side by side */
+.gl-grid{grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:14px;max-width:1000px;margin-inline:auto}
+.gl-card{align-items:center;text-align:center;padding:18px 10px 14px;gap:10px;border-radius:12px;background:linear-gradient(160deg,rgba(70,110,170,.26),rgba(20,35,70,.38))}
+.gl-card img{display:none}
+.gl-body{align-items:center;padding:0;gap:5px;transform:translateZ(8px)}
+.gl-card .gl-ep{order:-1;display:flex;align-items:center;justify-content:center;width:54px;height:54px;margin:0 auto 8px;border-radius:14px;background:linear-gradient(135deg,#a6e3ef,#6fb8d6);color:#0b1220;font:700 20px/1 var(--serif);letter-spacing:0;transform:translateZ(16px);box-shadow:0 6px 12px rgba(0,0,0,.4),inset 0 1px 0 rgba(255,255,255,.6)}
+.gl-card b{font-size:14px;line-height:1.35}.gl-src{font-size:11.5px}
+.gl-planned{grid-template-columns:repeat(auto-fill,minmax(150px,1fr));max-width:1000px;margin-inline:auto}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:start;max-width:1100px;margin-inline:auto}
+.duo>section{min-width:0}
+.duo .case-box,.duo .qz-box{max-width:none}
+.duo .case-fig img{max-height:200px}
+@media(max-width:900px){.duo{grid-template-columns:1fr}}
+</style>
 </body>
 </html>
