@@ -1247,6 +1247,13 @@ body .hero.hero .photo::after{content:none!important}
 body .hero.hero .photo img{position:absolute;inset:0!important;width:100%!important;height:100%!important;border:0!important;border-radius:0!important;object-fit:contain!important;object-position:50% 100%!important}
 @media(min-width:901px){body .hero.hero{grid-template-columns:minmax(0,1fr) 390px!important}body .hero.hero .photo{width:390px!important;height:425px!important}}
 </style>
+<style>
+/* narrow screens: keep the Menu and language buttons inside the top bar */
+@media(max-width:480px){header .nav{gap:6px!important;padding-inline:12px!important;flex-wrap:nowrap!important}
+header .brand,body.ar header .brand{font-size:clamp(12px,4vw,17px)!important;min-width:0!important;flex:1 1 auto!important;white-space:nowrap;margin:0!important;padding-inline-end:0!important;border:0!important}
+header .menu,header .lang{flex:0 0 auto!important;margin:0!important;padding:6px 10px!important;font-size:12px!important}}
+</style>
+
 
 <script>
 (function(){var b=document.getElementById('moreBtn'),m=document.getElementById('moreBox');if(!b||!m)return;
