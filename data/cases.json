@@ -13,6 +13,31 @@
   "cite": "Albeshlawy AA. Cureus 2026;18(7):e113055",
   "doi": "https://doi.org/10.7759/cureus.113055",
   "imgNoteEn": "Figure 1 of the article",
-  "imgNoteAr": "الشكل 1 من المقال"
+  "imgNoteAr": "الشكل 1 من المقال",
+  "lic": "CC BY 4.0"
+ },
+ {
+  "id": "glomus",
+  "lic": "CC BY 4.0",
+  "histEn": "A 39-year-old right-handed man has had severe intermittent pain under the nail of the right ring finger for 10 years, worse with cold and light contact. Previous diagnoses were paronychia, nail dystrophy and neuropathy. There is faint bluish discoloration under the nail, and radiographs are normal.",
+  "histAr": "رجل عمره 39 سنة، أيمن اليد، يشكو منذ 10 سنوات من ألم شديد متقطع تحت ظفر البنصر الأيمن يزداد بالبرد واللمس الخفيف. شُخّص سابقاً بالتهاب ما حول الظفر وحثل الظفر والاعتلال العصبي. يوجد تلوّن مزرق خفيف تحت الظفر، والأشعة طبيعية.",
+  "qEn": "What is the likely diagnosis, and what is your next step?",
+  "qAr": "ما التشخيص الأرجح؟ وما خطوتك التالية؟",
+  "aEn": "Subungual glomus tumour. Next step: the Love and Hildreth tests (both positive here), then MRI (a 9 mm T2-hyperintense subungual lesion). The tumour was excised through a transungual approach preserving the nail apparatus; histology confirmed a glomangioma. At six months he was pain-free with no recurrence.",
+  "aAr": "ورم كبّي (Glomus) تحت الظفر. الخطوة التالية: اختبارا Love و Hildreth (وكلاهما إيجابي هنا)، ثم رنين مغناطيسي (آفة 9 مم عالية الإشارة في T2). استُؤصل الورم عبر الظفر مع الحفاظ على جهاز الظفر، وأكد الفحص النسيجي أنه glomangioma. وبعد 6 أشهر زال الألم دون رجوع.",
+  "cite": "Albeshlawy AA, Osman HA. Cureus 2026;18(5):e109718",
+  "doi": "https://doi.org/10.7759/cureus.109718"
+ },
+ {
+  "id": "oba",
+  "lic": "CC BY-NC 4.0",
+  "histEn": "A 43-year-old man ruptured his right Achilles tendon playing football. During open repair six days later, both ends are frayed (mop-end). After a Krackow repair, you find a viable soft-tissue layer lying between the repaired tendon and the posterior tibia.",
+  "histAr": "رجل عمره 43 سنة أصيب بقطع في وتر أكيلس الأيمن أثناء كرة القدم. أثناء الإصلاح المفتوح بعد ستة أيام كان طرفا الوتر مهترئين. وبعد الإصلاح بغرز Krackow وجدت طبقة من نسيج رخو حيّ بين الوتر المصلَح والسطح الخلفي للظنبوب.",
+  "qEn": "What would you do next with this tissue?",
+  "qAr": "ما خطوتك التالية بهذا النسيج؟",
+  "aEn": "It was preserved and sutured over the repair as an onlay: opportunistic biological augmentation (OBA). At three years the ATRS was 100/100, with ultrasound continuity and a full return to football. The tissue was not examined histologically, and one case cannot separate its effect from that of the repair.",
+  "aAr": "حُفظ النسيج وخِيط فوق موضع الإصلاح كرقعة علوية: التعزيز الحيوي الانتهازي (OBA). بعد ثلاث سنوات كانت درجة ATRS تساوي 100/100، مع استمرارية الوتر بالموجات الصوتية وعودة كاملة لكرة القدم. لم يُفحص النسيج نسيجياً، وحالة واحدة لا تفصل أثره عن أثر الإصلاح.",
+  "cite": "Albeshlawy AA. J Orthop Case Rep 2026;16(9):367-373",
+  "doi": "https://doi.org/10.13107/jocr.2026.v16.i09.8096"
  }
 ]

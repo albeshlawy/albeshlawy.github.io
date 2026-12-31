@@ -113,35 +113,125 @@
      "en": "NSAIDs and/or acetaminophen are recommended (strong); routine supervised therapy and sling or orthosis are not (moderate).",
      "ar": "يُوصى بـ NSAIDs و/أو الأسيتامينوفين (قوية)؛ ولا يُوصى بالعلاج الطبيعي الروتيني ولا بالحمالة أو الجبيرة (متوسطة)."
     }
-   },
+   }
+  ]
+ },
+ {
+  "ep": 2,
+  "en": "Distal Radius Fractures — AAOS/ASSH 2020",
+  "ar": "كسور الكعبرة البعيدة — AAOS/ASSH 2020",
+  "url": "https://youtu.be/GRrvh3qGVlY",
+  "q": [
    {
-    "en": "A patient has symptoms of carpal tunnel syndrome and a CTS-6 score of 14. What is your next step?",
-    "ar": "مريض لديه أعراض النفق الرسغي ودرجة CTS-6 تساوي 14. ما خطوتك التالية؟",
+    "en": "In a non-geriatric patient, which post-reduction findings support operative treatment?",
+    "ar": "في المريض غير المسن، أي قياسات بعد الرد تدعم العلاج الجراحي؟",
     "o": [
      {
-      "en": "Diagnose CTS and discuss treatment, without routine ultrasound or nerve studies",
-      "ar": "تشخيص النفق الرسغي ومناقشة العلاج، دون موجات صوتية أو دراسة أعصاب روتينية"
+      "en": "Radial shortening >3 mm, dorsal tilt >10° or intra-articular step-off >2 mm",
+      "ar": "قصر الكعبرة أكثر من 3 مم أو ميل ظهري أكثر من 10° أو درجة مفصلية أكثر من 2 مم"
      },
      {
-      "en": "Request MRI of the wrist to confirm the diagnosis",
-      "ar": "طلب رنين للمعصم لتأكيد التشخيص"
+      "en": "Radial shortening >1 mm or any dorsal tilt",
+      "ar": "قصر أكثر من 1 مم أو أي ميل ظهري"
      },
      {
-      "en": "Confirm with neurodynamic testing before any decision",
-      "ar": "التأكيد باختبار الديناميكا العصبية قبل أي قرار"
+      "en": "Radial shortening >6 mm and dorsal tilt >25° together",
+      "ar": "قصر أكثر من 6 مم مع ميل ظهري أكثر من 25°"
      },
      {
-      "en": "Defer the diagnosis until nerve conduction studies are done",
-      "ar": "تأجيل التشخيص حتى إجراء دراسة التوصيل العصبي"
+      "en": "An associated ulnar styloid fracture alone",
+      "ar": "وجود كسر الناتئ الإبري للزند وحده"
      }
     ],
     "a": 0,
     "x": {
-     "en": "CTS-6 can be used instead of routine ultrasound or NCV/EMG (strong). A score of 12 or more is read as positive (the Fowler 2014 cut-off).",
-     "ar": "يمكن استخدام CTS-6 بدلاً من الموجات الصوتية أو دراسة الأعصاب الروتينية (قوية). وتُعد الدرجة 12 فأكثر إيجابية (حد Fowler 2014)."
+     "en": "Moderate evidence: in non-geriatric patients these thresholds favour surgery for better radiographic and patient-reported outcomes.",
+     "ar": "دليل متوسط: في غير المسنين ترجّح هذه الحدود الجراحة لنتائج شعاعية ووظيفية أفضل."
+    }
+   },
+   {
+    "en": "What does the guideline conclude about surgery in geriatric patients (65 and over)?",
+    "ar": "ماذا يخلص الإرشاد بشأن الجراحة لدى المسنين (65 سنة فأكثر)؟",
+    "o": [
+     {
+      "en": "It does not improve long-term patient-reported outcomes over non-operative care",
+      "ar": "لا تحسّن النتائج طويلة المدى التي يبلغ عنها المريض مقارنة بالعلاج التحفظي"
+     },
+     {
+      "en": "It is clearly superior for all displaced fractures",
+      "ar": "أفضل بوضوح لكل الكسور المتزحزحة"
+     },
+     {
+      "en": "It should never be offered",
+      "ar": "لا ينبغي عرضها أبداً"
+     },
+     {
+      "en": "It improves long-term outcomes only with external fixation",
+      "ar": "تحسّن النتائج طويلة المدى بالمثبت الخارجي فقط"
+     }
+    ],
+    "a": 0,
+    "x": {
+     "en": "Strong evidence: operative treatment in geriatric patients does not lead to better long-term patient-reported outcomes.",
+     "ar": "دليل قوي: العلاج الجراحي لدى المسنين لا يؤدي إلى نتائج أفضل على المدى الطويل."
+    }
+   },
+   {
+    "en": "For complete articular or unstable fractures, how do fixation techniques compare?",
+    "ar": "في الكسور المفصلية الكاملة أو غير المستقرة، كيف تقارن طرق التثبيت؟",
+    "o": [
+     {
+      "en": "No significant difference overall; volar locking plates give earlier recovery at 3 months",
+      "ar": "لا فرق مهم إجمالاً؛ والصفيحة الراحية المقفلة تعطي تعافياً أبكر عند 3 أشهر"
+     },
+     {
+      "en": "Volar locking plates are superior at every time point",
+      "ar": "الصفيحة الراحية المقفلة أفضل في كل الأوقات"
+     },
+     {
+      "en": "K-wires give the best long-term outcomes",
+      "ar": "أسلاك كيرشنر تعطي أفضل النتائج طويلة المدى"
+     },
+     {
+      "en": "External fixation is the preferred standard",
+      "ar": "المثبت الخارجي هو المعيار المفضل"
+     }
+    ],
+    "a": 0,
+    "x": {
+     "en": "Strong evidence: no significant radiographic or patient-reported difference; volar locking plates recover function earlier in the short term.",
+     "ar": "دليل قوي: لا فرق مهم شعاعياً أو وظيفياً؛ مع تعافٍ أبكر للوظيفة على المدى القصير بالصفيحة الراحية."
+    }
+   },
+   {
+    "en": "What does the guideline say about arthroscopic assistance?",
+    "ar": "ماذا يقول الإرشاد عن المساعدة بالمنظار؟",
+    "o": [
+     {
+      "en": "It makes no difference to outcomes",
+      "ar": "لا تُحدث فرقاً في النتائج"
+     },
+     {
+      "en": "It should be routine for every intra-articular fracture",
+      "ar": "ينبغي أن تكون روتينية في كل كسر داخل المفصل"
+     },
+     {
+      "en": "It halves the complication rate",
+      "ar": "تقلل المضاعفات إلى النصف"
+     },
+     {
+      "en": "It is required before volar plating",
+      "ar": "مطلوبة قبل التثبيت بالصفيحة الراحية"
+     }
+    ],
+    "a": 0,
+    "x": {
+     "en": "Moderate strength: the evidence shows no difference in outcomes with or without arthroscopic assistance.",
+     "ar": "قوة متوسطة: لا يظهر الدليل فرقاً في النتائج مع المنظار أو دونه."
     }
    }
-  ]
+  ],
+  "pdf": "pdf/guidelines-ep02-distal-radius-aaos-assh-2020.pdf"
  },
  {
   "ep": 13,
@@ -256,33 +346,6 @@
     "x": {
      "en": "Survival was lower in children, crush or avulsion injuries and the little finger.",
      "ar": "كان البقاء أقل عند الأطفال وفي إصابات السحق أو الاقتلاع وفي الخنصر."
-    }
-   },
-   {
-    "en": "An adult arrives at a hospital without a replantation service with a cleanly amputated thumb. After initial assessment, what is your next step?",
-    "ar": "بالغ يصل إلى مستشفى بلا خدمة إعادة زرع ببتر نظيف للإبهام. بعد التقييم الأولي، ما خطوتك التالية؟",
-    "o": [
-     {
-      "en": "Discuss urgently with the replant service and send the part, cooled, with the patient",
-      "ar": "التواصل العاجل مع خدمة إعادة الزرع وإرسال الجزء المبتور مبرَّداً مع المريض"
-     },
-     {
-      "en": "Close the stump and arrange an outpatient hand clinic review",
-      "ar": "إغلاق الجذمور وترتيب مراجعة في عيادة اليد"
-     },
-     {
-      "en": "Place the part directly on ice and observe overnight",
-      "ar": "وضع الجزء على الثلج مباشرة والملاحظة حتى الصباح"
-     },
-     {
-      "en": "Wait for the full warm ischaemia time before referring",
-      "ar": "الانتظار حتى انتهاء مدة الإقفار الدافئ قبل التحويل"
-     }
-    ],
-    "a": 0,
-    "x": {
-     "en": "Refer as red (urgent). The thumb is on the NHS Scotland list to replant; wrap the part in saline gauze, bag it and place the bag in ice and water, X-ray hand and part, and note the time.",
-     "ar": "التحويل بالفئة الحمراء (عاجل). الإبهام ضمن قائمة NHS Scotland لإعادة الزرع؛ يُلف الجزء بشاش مبلل بمحلول ملحي داخل كيس يوضع في ماء وثلج، مع تصوير اليد والجزء وتسجيل الوقت."
     }
    }
   ]
