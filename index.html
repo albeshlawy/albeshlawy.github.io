@@ -1342,5 +1342,31 @@ window.copyLink=function(btn,key,val){
   if(navigator.clipboard)navigator.clipboard.writeText(u).then(done,()=>prompt(ar?'انسخ الرابط:':'Copy the link:',u));else prompt(ar?'انسخ الرابط:':'Copy the link:',u);
 };
 </script>
+<style>
+@media(max-width:560px){
+body:not(.ar) .hero.hero h1{font-size:min(44px,11cqi)!important;line-height:1.2;white-space:normal}
+.hero h1 .t-en .nb{display:inline-block;white-space:nowrap}
+}
+</style>
+<script>
+/* keep the name whole on narrow phones, including when the browser enlarges text */
+(function(){
+  const h=document.querySelector('.hero h1 .t-en'); if(h) h.innerHTML='<span class="nb">Dr. Ahmed A.</span> <span class="nb">Albeshlawy</span>';
+  function fit(el,box,min){
+    if(!el||!box) return; el.style.removeProperty('font-size'); el.style.removeProperty('white-space');
+    let z=parseFloat(getComputedStyle(el).fontSize);
+    while(box.scrollWidth>box.clientWidth+1&&z>min){z-=.5;el.style.setProperty('font-size',z+'px','important')}
+    if(box.scrollWidth>box.clientWidth+1) el.style.setProperty('white-space','normal','important');
+  }
+  function run(){
+    const b=document.querySelector('header .brand'); fit(b,b,9);
+    const t=document.querySelector('.hero h1');
+    if(t&&innerWidth<=560) fit(t,t,22); else if(t) t.style.removeProperty('font-size');
+  }
+  run(); addEventListener('load',run); addEventListener('resize',run);
+  if(document.fonts) document.fonts.ready.then(run);
+  new MutationObserver(run).observe(document.body,{attributes:true,attributeFilter:['class']});
+})();
+</script>
 </body>
 </html>
