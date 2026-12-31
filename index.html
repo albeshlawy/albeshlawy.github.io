@@ -479,7 +479,7 @@ section h2{text-shadow:0 0 24px rgba(138,180,255,.25)}
       <p class="case-q" id="caseQ"></p>
       <details id="caseD"><summary><span class="t-en">Show answer</span><span class="t-ar">أظهر الإجابة</span></summary>
         <p id="caseA"></p></details>
-      <p class="case-src"><span class="t-en">From the published article: </span><span class="t-ar">من المقال المنشور: </span><a id="caseL" target="_blank" rel="noopener"></a> · CC BY 4.0</p>
+      <p class="case-src"><span class="t-en">From the published article: </span><span class="t-ar">من المقال المنشور: </span><a id="caseL" target="_blank" rel="noopener"></a> · <span id="caseLic"></span></p>
     </div>
   </section>
   <section id="quiz" hidden>
@@ -767,8 +767,9 @@ const CASE_FALLBACK=[];
   const ar=()=>document.body.classList.contains('ar');
   function show(i){
     cur=i; const c=C[i], A=ar();
-    const img=document.getElementById('caseImg'); img.src=c.image; img.alt=A?c.altAr:c.altEn;
-    document.getElementById('caseFig').textContent=A?c.imgNoteAr:c.imgNoteEn;
+    const img=document.getElementById('caseImg'); img.closest('figure').hidden=!c.image; if(c.image){img.src=c.image; img.alt=A?c.altAr:c.altEn;} else img.removeAttribute('src');
+    document.getElementById('caseLic').textContent=c.lic||'';
+    document.getElementById('caseFig').textContent=(A?c.imgNoteAr:c.imgNoteEn)||'';
     document.getElementById('caseH').textContent=A?c.histAr:c.histEn;
     document.getElementById('caseQ').textContent=A?c.qAr:c.qEn;
     document.getElementById('caseA').textContent=A?c.aAr:c.aEn;
@@ -1072,7 +1073,7 @@ body.ar .gl-h{font-family:var(--ar)}
   function render(){
     const e=Q[cur], body=document.getElementById('qzBody'); body.innerHTML='';
     document.getElementById('qzEp').textContent=(ar()?'الحلقة ':'Episode ')+e.ep+' · '+L(e);
-    document.getElementById('qzPdf').href=e.pdf; document.getElementById('qzVid').href=e.url;
+    const pd=document.getElementById('qzPdf'); pd.hidden=!e.pdf; pd.style.display=e.pdf?'':'none'; if(e.pdf)pd.href=e.pdf; document.getElementById('qzVid').href=e.url;
     if(n>=e.q.length){const d=document.createElement('p');d.className='qz-score';d.textContent=(ar()?'نتيجتك: ':'Your score: ')+score+' / '+e.q.length;body.appendChild(d);
       const b=document.createElement('button');b.type='button';b.className='qz-btn';b.textContent=ar()?'أعد الاختبار':'Try again';b.onclick=()=>{n=0;score=0;render()};body.appendChild(b);return;}
     const q=e.q[n]; done=false;
