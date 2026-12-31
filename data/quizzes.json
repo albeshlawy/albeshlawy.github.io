@@ -234,6 +234,357 @@
   "pdf": "pdf/guidelines-ep02-distal-radius-aaos-assh-2020.pdf"
  },
  {
+  "ep": 3,
+  "en": "Wrist Fractures in the ED (NICE NG38)",
+  "ar": "كسور الرسغ في الطوارئ (NICE NG38)",
+  "url": "https://youtu.be/BysVulxLkz4",
+  "q": [
+   {
+    "en": "According to NICE NG38, what should be considered as first-line imaging for a suspected scaphoid fracture, after a thorough clinical examination?",
+    "ar": "وفق NICE NG38، ما الذي يُنظر في استخدامه تصويراً أولياً عند الاشتباه بكسر الزورقي بعد فحص سريري شامل؟",
+    "o": [
+     {
+      "en": "MRI",
+      "ar": "الرنين المغناطيسي"
+     },
+     {
+      "en": "CT",
+      "ar": "الأشعة المقطعية"
+     },
+     {
+      "en": "Ultrasound",
+      "ar": "الموجات فوق الصوتية"
+     },
+     {
+      "en": "Bone scan",
+      "ar": "المسح العظمي"
+     }
+    ],
+    "a": 0,
+    "x": {
+     "en": "NICE: consider MRI for first-line imaging.",
+     "ar": "توصي NICE بالنظر في الرنين المغناطيسي تصويراً أولياً."
+    }
+   },
+   {
+    "en": "When reducing a dorsally displaced distal radius fracture, what does NICE say NOT to use on its own?",
+    "ar": "عند رد كسر أسفل الكعبرة المنزاح ظهرياً، ما الذي تنصح NICE بعدم استخدامه منفرداً؟",
+    "o": [
+     {
+      "en": "Intravenous regional anaesthesia (Bier's block)",
+      "ar": "التخدير الوريدي الموضعي (Bier)"
+     },
+     {
+      "en": "Gas and air (nitrous oxide and oxygen)",
+      "ar": "غاز الضحك مع الأكسجين"
+     },
+     {
+      "en": "Plaster cast after reduction",
+      "ar": "الجبس بعد الرد"
+     },
+     {
+      "en": "Fluoroscopy",
+      "ar": "التنظير الفلوري"
+     }
+    ],
+    "a": 1,
+    "x": {
+     "en": "Do not use gas and air alone; consider a Bier's block in adults.",
+     "ar": "لا يُستخدم الغاز وحده، ويُنظر في تخدير Bier للبالغين."
+    }
+   },
+   {
+    "en": "If surgery is needed for an intra-articular distal radius fracture, within what time should it be done?",
+    "ar": "إذا احتاج كسر أسفل الكعبرة داخل المفصل إلى جراحة، فخلال أي مدة تُجرى؟",
+    "o": [
+     {
+      "en": "24 hours",
+      "ar": "24 ساعة"
+     },
+     {
+      "en": "72 hours",
+      "ar": "72 ساعة"
+     },
+     {
+      "en": "7 days",
+      "ar": "7 أيام"
+     },
+     {
+      "en": "14 days",
+      "ar": "14 يوماً"
+     }
+    ],
+    "a": 1,
+    "x": {
+     "en": "Within 72 hours of injury; extra-articular fractures within 7 days.",
+     "ar": "خلال 72 ساعة من الإصابة، وخارج المفصل خلال 7 أيام."
+    }
+   },
+   {
+    "en": "What does NICE advise for a torus fracture of the distal radius in a child?",
+    "ar": "ماذا توصي NICE في كسر torus أسفل الكعبرة عند الطفل؟",
+    "o": [
+     {
+      "en": "A rigid cast and review at 1 week",
+      "ar": "جبس صلب ومراجعة بعد أسبوع"
+     },
+     {
+      "en": "K-wire fixation",
+      "ar": "تثبيت بأسلاك كيرشنر"
+     },
+     {
+      "en": "No rigid cast; discharge after the first assessment",
+      "ar": "لا جبس صلباً، والخروج بعد التقييم الأول"
+     },
+     {
+      "en": "Closed reduction under sedation",
+      "ar": "رد مغلق تحت التسكين"
+     }
+    ],
+    "a": 2,
+    "x": {
+     "en": "Do not use a rigid cast; further review is usually not needed.",
+     "ar": "لا يُستخدم جبس صلب، ولا حاجة عادةً إلى مراجعة أخرى."
+    }
+   }
+  ],
+  "pdf": "pdf/guidelines-ep03-wrist-fractures-nice-ng38.pdf"
+ },
+ {
+  "ep": 4,
+  "en": "Scaphoid Fractures (BSSH, NICE and ACR)",
+  "ar": "كسور العظم الزورقي (BSSH وNICE وACR)",
+  "url": "https://youtu.be/CdP3X6TZRhk",
+  "q": [
+   {
+    "en": "According to BSSH, how many radiograph views at least are requested for a suspected scaphoid fracture?",
+    "ar": "وفق BSSH، ما أقل عدد لمساقط الأشعة المطلوبة عند الاشتباه بكسر الزورقي؟",
+    "o": [
+     {
+      "en": "Two",
+      "ar": "مسقطان"
+     },
+     {
+      "en": "Three",
+      "ar": "ثلاثة"
+     },
+     {
+      "en": "Four",
+      "ar": "أربعة"
+     },
+     {
+      "en": "Six",
+      "ar": "ستة"
+     }
+    ],
+    "a": 2,
+    "x": {
+     "en": "At least four: PA, lateral, semi-prone and elongated scaphoid view.",
+     "ar": "أربعة على الأقل: أمامي خلفي، وجانبي، ونصف كبّ، ومسقط الزورقي المستطيل."
+    }
+   },
+   {
+    "en": "Radiographs are normal but a scaphoid fracture is still suspected. Within what time should a definitive management plan be in place (BSSH)?",
+    "ar": "الأشعة طبيعية والاشتباه قائم. خلال أي مدة يجب أن تكون خطة العلاج النهائية جاهزة (BSSH)؟",
+    "o": [
+     {
+      "en": "48 hours",
+      "ar": "48 ساعة"
+     },
+     {
+      "en": "2 weeks",
+      "ar": "أسبوعين"
+     },
+     {
+      "en": "6 weeks",
+      "ar": "6 أسابيع"
+     },
+     {
+      "en": "12 weeks",
+      "ar": "12 أسبوعاً"
+     }
+    ],
+    "a": 1,
+    "x": {
+     "en": "A definitive plan within 2 weeks of presentation; MRI is the recommended imaging.",
+     "ar": "خطة نهائية خلال أسبوعين من الحضور، والرنين هو التصوير الموصى به."
+    }
+   },
+   {
+    "en": "Which of these is an indication for acute surgical fixation (BSSH)?",
+    "ar": "أي مما يلي داعٍ للتثبيت الجراحي الحاد (BSSH)؟",
+    "o": [
+     {
+      "en": "Undisplaced waist fracture",
+      "ar": "كسر خصر غير منزاح"
+     },
+     {
+      "en": "Distal pole fracture",
+      "ar": "كسر القطب البعيد"
+     },
+     {
+      "en": "Tuberosity avulsion",
+      "ar": "انقلاع الحدبة"
+     },
+     {
+      "en": "Proximal pole fracture with any displacement",
+      "ar": "كسر القطب القريب مع أي انزياح"
+     }
+    ],
+    "a": 3,
+    "x": {
+     "en": "Also: waist displacement over 2 mm, or an unstable carpal injury or displaced distal radius fracture.",
+     "ar": "ومنها أيضاً: انزياح الخصر أكثر من 2 مم، أو إصابة رسغية غير مستقرة، أو كسر كعبرة منزاح."
+    }
+   },
+   {
+    "en": "A patient treated in a cast has evidence of non-union at 12 weeks. What does the BSSH standard say?",
+    "ar": "مريض عولج بالجبس وظهر عدم التحام عند 12 أسبوعاً. ماذا يقول معيار BSSH؟",
+    "o": [
+     {
+      "en": "Discharge with advice",
+      "ar": "الخروج مع التعليمات"
+     },
+     {
+      "en": "Offer surgery",
+      "ar": "عرض الجراحة"
+     },
+     {
+      "en": "Repeat radiographs at 6 months only",
+      "ar": "إعادة الأشعة عند 6 أشهر فقط"
+     },
+     {
+      "en": "Start wrist mobilisation",
+      "ar": "بدء تحريك الرسغ"
+     }
+    ],
+    "a": 1,
+    "x": {
+     "en": "Non-union at 12 weeks: offer surgery. Discharge only once union is confirmed.",
+     "ar": "عدم الالتحام عند 12 أسبوعاً: تُعرض الجراحة، ولا يخرج المريض إلا بعد ثبوت الالتحام."
+    }
+   }
+  ],
+  "pdf": "pdf/guidelines-ep04-scaphoid-fractures-bssh-nice-acr.pdf"
+ },
+ {
+  "ep": 5,
+  "en": "Mallet Injuries (BSSH and Cochrane)",
+  "ar": "إصابة إصبع المطرقة (BSSH وCochrane)",
+  "url": "https://youtu.be/qp6Px_qfNxg",
+  "q": [
+   {
+    "en": "How should a mallet injury be splinted as first aid?",
+    "ar": "كيف تُجبَّر إصابة المطرقة إسعافياً؟",
+    "o": [
+     {
+      "en": "DIP and PIP both in extension",
+      "ar": "المفصلان البعيد والقريب في البسط"
+     },
+     {
+      "en": "DIP in extension, PIP free",
+      "ar": "البعيد في البسط والقريب حر"
+     },
+     {
+      "en": "DIP in slight flexion",
+      "ar": "البعيد في انثناء خفيف"
+     },
+     {
+      "en": "Buddy strapping",
+      "ar": "ربط بالإصبع المجاور"
+     }
+    ],
+    "a": 1,
+    "x": {
+     "en": "Splint the DIP joint in extension and leave the PIP free; radiograph every mallet injury.",
+     "ar": "يُجبَّر المفصل البعيد في البسط ويُترك القريب حراً، وتُصوَّر كل إصابة."
+    }
+   },
+   {
+    "en": "For a soft-tissue mallet injury, how long is the splint worn full time?",
+    "ar": "في إصابة المطرقة الوترية (دون كسر)، كم مدة لبس الجبيرة دون نزع؟",
+    "o": [
+     {
+      "en": "4 weeks",
+      "ar": "4 أسابيع"
+     },
+     {
+      "en": "6 weeks",
+      "ar": "6 أسابيع"
+     },
+     {
+      "en": "8 weeks",
+      "ar": "8 أسابيع"
+     },
+     {
+      "en": "12 weeks",
+      "ar": "12 أسبوعاً"
+     }
+    ],
+    "a": 2,
+    "x": {
+     "en": "8 weeks for soft-tissue and 6 weeks for bony injuries, then 2 more weeks in high-risk activity.",
+     "ar": "8 أسابيع للوترية و6 للعظمية، ثم أسبوعان إضافيان أثناء الأنشطة عالية الخطورة."
+    }
+   },
+   {
+    "en": "A large bony fragment (over 1/3 of the joint surface) without subluxation is splinted. What is the next step?",
+    "ar": "شظية كبيرة (أكثر من ثلث السطح المفصلي) دون خلع جزئي، ووُضعت الجبيرة. ما الخطوة التالية؟",
+    "o": [
+     {
+      "en": "Lateral radiograph in the splint",
+      "ar": "أشعة جانبية والجبيرة في مكانها"
+     },
+     {
+      "en": "Immediate K-wire in all cases",
+      "ar": "سلك كيرشنر فوراً في كل الحالات"
+     },
+     {
+      "en": "MRI",
+      "ar": "رنين مغناطيسي"
+     },
+     {
+      "en": "Remove the splint after 2 weeks",
+      "ar": "نزع الجبيرة بعد أسبوعين"
+     }
+    ],
+    "a": 0,
+    "x": {
+     "en": "Check the joint for subluxation; if it is congruent, continue with the splint.",
+     "ar": "للتأكد من عدم وجود خلع جزئي، فإن كان المفصل متطابقاً يستمر التجبير."
+    }
+   },
+   {
+    "en": "A child has a mallet injury with a physeal fracture. What must be suspected?",
+    "ar": "طفل لديه إصبع مطرقة مع كسر في صفيحة النمو. بماذا يجب الاشتباه؟",
+    "o": [
+     {
+      "en": "Swan-neck deformity",
+      "ar": "تشوه عنق البجعة"
+     },
+     {
+      "en": "Jersey finger",
+      "ar": "انقلاع القابضة العميقة"
+     },
+     {
+      "en": "Open (Seymour) fracture with nail-bed injury",
+      "ar": "كسر مفتوح (Seymour) مع إصابة سرير الظفر"
+     },
+     {
+      "en": "Glomus tumour",
+      "ar": "ورم كبّي"
+     }
+    ],
+    "a": 2,
+    "x": {
+     "en": "Suspect an open (Seymour) fracture with a nail-bed injury and reduce it surgically.",
+     "ar": "يُشتبه بكسر Seymour المفتوح مع إصابة سرير الظفر، ويُرد جراحياً."
+    }
+   }
+  ],
+  "pdf": "pdf/guidelines-ep05-mallet-injuries-bssh-cochrane.pdf"
+ },
+ {
   "ep": 13,
   "en": "Replantation and Revascularisation — BSSH and NHS Scotland",
   "ar": "إعادة الزرع وإعادة التروية — BSSH وNHS Scotland",
