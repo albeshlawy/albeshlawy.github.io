@@ -478,7 +478,7 @@ section h2{text-shadow:0 0 24px rgba(138,180,255,.25)}
       <p class="case-h" id="caseH"></p>
       <p class="case-q" id="caseQ"></p>
       <details id="caseD"><summary><span class="t-en">Show answer</span><span class="t-ar">أظهر الإجابة</span></summary>
-        <p id="caseA"></p></details>
+        <p id="caseA"></p><figure class="case-fig"><img id="caseAImg" alt="" loading="lazy"><figcaption id="caseAFig"></figcaption></figure></details>
       <p class="case-src"><span class="t-en">From the published article: </span><span class="t-ar">من المقال المنشور: </span><a id="caseL" target="_blank" rel="noopener"></a> · <span id="caseLic"></span></p>
     </div>
   </section>
@@ -768,6 +768,8 @@ const CASE_FALLBACK=[];
   function show(i){
     cur=i; const c=C[i], A=ar();
     const img=document.getElementById('caseImg'); img.closest('figure').hidden=!c.image; if(c.image){img.src=c.image; img.alt=A?c.altAr:c.altEn;} else img.removeAttribute('src');
+    const ai=document.getElementById('caseAImg'); ai.closest('figure').hidden=!c.aImage; if(c.aImage){ai.src=c.aImage; ai.alt=(A?c.aAltAr:c.aAltEn)||'';} else ai.removeAttribute('src');
+    document.getElementById('caseAFig').textContent=(A?c.aNoteAr:c.aNoteEn)||'';
     document.getElementById('caseLic').textContent=c.lic||'';
     document.getElementById('caseFig').textContent=(A?c.imgNoteAr:c.imgNoteEn)||'';
     document.getElementById('caseH').textContent=A?c.histAr:c.histEn;
