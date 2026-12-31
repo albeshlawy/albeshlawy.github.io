@@ -26,7 +26,17 @@
   "aEn": "Subungual glomus tumour. Next step: the Love and Hildreth tests (both positive here), then MRI (a 9 mm T2-hyperintense subungual lesion). The tumour was excised through a transungual approach preserving the nail apparatus; histology confirmed a glomangioma. At six months he was pain-free with no recurrence.",
   "aAr": "ورم كبّي (Glomus) تحت الظفر. الخطوة التالية: اختبارا Love و Hildreth (وكلاهما إيجابي هنا)، ثم رنين مغناطيسي (آفة 9 مم عالية الإشارة في T2). استُؤصل الورم عبر الظفر مع الحفاظ على جهاز الظفر، وأكد الفحص النسيجي أنه glomangioma. وبعد 6 أشهر زال الألم دون رجوع.",
   "cite": "Albeshlawy AA, Osman HA. Cureus 2026;18(5):e109718",
-  "doi": "https://doi.org/10.7759/cureus.109718"
+  "doi": "https://doi.org/10.7759/cureus.109718",
+  "image": "img/case-glomus-q.jpg",
+  "altEn": "Lateral radiograph of the right ring finger",
+  "altAr": "أشعة جانبية للبنصر الأيمن",
+  "imgNoteEn": "Figure 1A of the article (cropped)",
+  "imgNoteAr": "الشكل 1A من المقال (مقتطع)",
+  "aImage": "img/case-glomus-a.jpg",
+  "aAltEn": "Operative photographs: exposed tumour, repaired nail and excised specimen",
+  "aAltAr": "صور العملية: الورم المكشوف، الظفر بعد الإصلاح، والعينة المستأصلة",
+  "aNoteEn": "Figure 2 of the article",
+  "aNoteAr": "الشكل 2 من المقال"
  },
  {
   "id": "oba",
@@ -38,6 +48,16 @@
   "aEn": "It was preserved and sutured over the repair as an onlay: opportunistic biological augmentation (OBA). At three years the ATRS was 100/100, with ultrasound continuity and a full return to football. The tissue was not examined histologically, and one case cannot separate its effect from that of the repair.",
   "aAr": "حُفظ النسيج وخِيط فوق موضع الإصلاح كرقعة علوية: التعزيز الحيوي الانتهازي (OBA). بعد ثلاث سنوات كانت درجة ATRS تساوي 100/100، مع استمرارية الوتر بالموجات الصوتية وعودة كاملة لكرة القدم. لم يُفحص النسيج نسيجياً، وحالة واحدة لا تفصل أثره عن أثر الإصلاح.",
   "cite": "Albeshlawy AA. J Orthop Case Rep 2026;16(9):367-373",
-  "doi": "https://doi.org/10.13107/jocr.2026.v16.i09.8096"
+  "doi": "https://doi.org/10.13107/jocr.2026.v16.i09.8096",
+  "image": "img/case-oba-q.jpg",
+  "altEn": "Operative photograph of the Achilles tendon and the soft-tissue layer",
+  "altAr": "صورة أثناء العملية لوتر أكيلس وطبقة النسيج الرخو",
+  "imgNoteEn": "Figure 2D of the article",
+  "imgNoteAr": "الشكل 2D من المقال",
+  "aImage": "img/case-oba-a.jpg",
+  "aAltEn": "Operative photograph of the repair after augmentation",
+  "aAltAr": "صورة الإصلاح بعد التعزيز",
+  "aNoteEn": "Figure 2G of the article",
+  "aNoteAr": "الشكل 2G من المقال"
  }
 ]
