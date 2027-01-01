@@ -585,6 +585,825 @@
   "pdf": "pdf/guidelines-ep05-mallet-injuries-bssh-cochrane.pdf"
  },
  {
+  "ep": 6,
+  "en": "Closed Hand Fractures — BSSH · ACR",
+  "ar": "كسور اليد المغلقة — BSSH · ACR",
+  "pdf": "pdf/guidelines-ep06-closed-hand-fractures-bssh-acr.pdf",
+  "url": "https://youtu.be/ddB0xWiH710",
+  "q": [
+   {
+    "en": "A fracture is still suspected but the first radiographs are negative. Which is usually appropriate (ACR)?",
+    "ar": "الاشتباه في الكسر قائم والأشعة الأولى سلبية. ما المناسب عادةً (ACR)؟",
+    "o": [
+     {
+      "en": "Repeat radiographs in 10–14 days, or MRI or CT without contrast",
+      "ar": "إعادة الأشعة بعد 10–14 يوماً، أو رنين أو مقطعية دون صبغة"
+     },
+     {
+      "en": "Discharge with no follow-up",
+      "ar": "الخروج دون متابعة"
+     },
+     {
+      "en": "Bone scan the same day",
+      "ar": "مسح ذري في اليوم نفسه"
+     },
+     {
+      "en": "MRI with contrast",
+      "ar": "رنين بالصبغة"
+     }
+    ],
+    "a": 0,
+    "x": {
+     "en": "ACR: radiographs first; if negative or equivocal, repeat films in 10–14 days, or MRI/CT without contrast.",
+     "ar": "ACR: الأشعة العادية أولاً، وإن كانت سلبية أو ملتبسة تُعاد بعد 10–14 يوماً أو رنين/مقطعية دون صبغة."
+    }
+   },
+   {
+    "en": "Fixation is the first choice for a closed hand fracture. Within what time should it be done (BSSH)?",
+    "ar": "التثبيت هو الخيار الأول لكسر مغلق باليد. خلال كم يُجرى (BSSH)؟",
+    "o": [
+     {
+      "en": "Within 7 days of injury",
+      "ar": "خلال 7 أيام من الإصابة"
+     },
+     {
+      "en": "Within 24 hours of injury",
+      "ar": "خلال 24 ساعة من الإصابة"
+     },
+     {
+      "en": "Within 3 weeks of injury",
+      "ar": "خلال 3 أسابيع من الإصابة"
+     },
+     {
+      "en": "Within 6 weeks of injury",
+      "ar": "خلال 6 أسابيع من الإصابة"
+     }
+    ],
+    "a": 0,
+    "x": {
+     "en": "Within 7 days if fixation is first choice; within 72 hours of the decision if non-operative care has failed.",
+     "ar": "خلال 7 أيام إذا كان التثبيت الخيار الأول، وخلال 72 ساعة من القرار إذا فشل العلاج التحفظي."
+    }
+   },
+   {
+    "en": "When should surgery be chosen for a closed hand fracture?",
+    "ar": "متى تُختار الجراحة لكسر مغلق في اليد؟",
+    "o": [
+     {
+      "en": "Only when it is expected to do better than non-operative care",
+      "ar": "فقط عندما يُتوقع أن تكون نتيجتها أفضل من العلاج التحفظي"
+     },
+     {
+      "en": "For every displaced fracture",
+      "ar": "لكل كسر متزحزح"
+     },
+     {
+      "en": "Whenever the patient is an adult",
+      "ar": "كلما كان المريض بالغاً"
+     },
+     {
+      "en": "For every fracture involving a phalanx",
+      "ar": "لكل كسر في السلاميات"
+     }
+    ],
+    "a": 0,
+    "x": {
+     "en": "Most closed hand fractures are treated without surgery, with early therapy.",
+     "ar": "معظم كسور اليد المغلقة تُعالج دون جراحة مع علاج طبيعي مبكر."
+    }
+   },
+   {
+    "en": "When is the first therapy visit after fixation?",
+    "ar": "متى تكون أول زيارة للعلاج الطبيعي بعد التثبيت؟",
+    "o": [
+     {
+      "en": "5–7 days after surgery, unless the surgeon advises otherwise",
+      "ar": "بعد 5–7 أيام، ما لم يوصِ الجرّاح بغير ذلك"
+     },
+     {
+      "en": "After 3 weeks",
+      "ar": "بعد 3 أسابيع"
+     },
+     {
+      "en": "After 6 weeks",
+      "ar": "بعد 6 أسابيع"
+     },
+     {
+      "en": "After radiological union",
+      "ar": "بعد الالتئام الإشعاعي"
+     }
+    ],
+    "a": 0,
+    "x": {
+     "en": "Early mobilisation is the default, with instructions given before surgery.",
+     "ar": "التحريك المبكر هو الأصل، وتُعطى التعليمات قبل الجراحة."
+    }
+   }
+  ]
+ },
+ {
+  "ep": 7,
+  "en": "Fifth Metacarpal Neck Fractures — BSSH · Cochrane",
+  "ar": "كسور عنق مشط اليد الخامس — BSSH · Cochrane",
+  "pdf": "pdf/guidelines-ep07-fifth-metacarpal-neck-bssh-cochrane.pdf",
+  "url": "https://youtu.be/pWamRl5LWMM",
+  "q": [
+   {
+    "en": "What is the usual treatment of a impacted fifth metacarpal neck fracture?",
+    "ar": "ما العلاج المعتاد لكسر عنق المشط الخامس المنحشر؟",
+    "o": [
+     {
+      "en": "Buddy taping and early finger movement",
+      "ar": "ربط الإصبع بجاره وتحريك مبكر"
+     },
+     {
+      "en": "Closed manipulation and a cast for 6 weeks",
+      "ar": "رد مغلق وجبس 6 أسابيع"
+     },
+     {
+      "en": "Transverse K-wiring",
+      "ar": "أسلاك كيرشنر عرضية"
+     },
+     {
+      "en": "Plate fixation",
+      "ar": "تثبيت بشريحة ومسامير"
+     }
+    ],
+    "a": 0,
+    "x": {
+     "en": "Treatment can often be completed in a single appointment.",
+     "ar": "يمكن غالباً إتمام العلاج في زيارة واحدة."
+    }
+   },
+   {
+    "en": "What does BSSH say about manipulating this fracture?",
+    "ar": "ماذا يقول BSSH عن رد هذا الكسر؟",
+    "o": [
+     {
+      "en": "It does not improve outcome, except as part of an operation",
+      "ar": "لا يحسّن النتيجة إلا ضمن عملية"
+     },
+     {
+      "en": "It is needed for any volar angulation",
+      "ar": "ضروري لأي زاوية راحية"
+     },
+     {
+      "en": "It should always precede splinting",
+      "ar": "يسبق الجبيرة دائماً"
+     },
+     {
+      "en": "It restores grip strength",
+      "ar": "يستعيد قوة القبضة"
+     }
+    ],
+    "a": 0,
+    "x": {
+     "en": "Impacted, volarly angulated fractures heal without significant loss of grip strength.",
+     "ar": "الكسور المنحشرة ذات الزاوية الراحية تلتئم دون فقد مهم في قوة القبضة."
+    }
+   },
+   {
+    "en": "Which finding is an indication to consider surgery?",
+    "ar": "أي مما يلي يدعو للتفكير في الجراحة؟",
+    "o": [
+     {
+      "en": "Rotational deformity",
+      "ar": "تشوه دوراني"
+     },
+     {
+      "en": "Mild swelling",
+      "ar": "تورم خفيف"
+     },
+     {
+      "en": "Volar angulation with impaction",
+      "ar": "زاوية راحية مع انحشار"
+     },
+     {
+      "en": "Pain on gripping in the first week",
+      "ar": "ألم عند القبض في الأسبوع الأول"
+     }
+    ],
+    "a": 0,
+    "x": {
+     "en": "Also: complex or unusual patterns (e.g. oblique), and some jobs where a prominent metacarpal head matters.",
+     "ar": "وكذلك الأنماط المعقدة أو غير المعتادة (مثل المائلة)، وبعض المهن التي يؤثر فيها بروز رأس المشط."
+    }
+   },
+   {
+    "en": "When should an ulnar gutter splint and therapy referral be added?",
+    "ar": "متى تُضاف جبيرة الميزاب الزندي مع الإحالة للعلاج الطبيعي؟",
+    "o": [
+     {
+      "en": "Severe pain or swelling, or MCP extension lag over 45°",
+      "ar": "ألم أو تورم شديد، أو قصور بسط المفصل المشطي السلامي أكثر من 45°"
+     },
+     {
+      "en": "In every patient",
+      "ar": "لكل مريض"
+     },
+     {
+      "en": "Only after surgery",
+      "ar": "بعد الجراحة فقط"
+     },
+     {
+      "en": "Angulation over 10°",
+      "ar": "زاوية أكثر من 10°"
+     }
+    ],
+    "a": 0,
+    "x": {
+     "en": "The splint is applied in the position of safe immobilisation.",
+     "ar": "توضع الجبيرة في وضع التثبيت الآمن."
+    }
+   }
+  ]
+ },
+ {
+  "ep": 8,
+  "en": "Open Hand Fractures — BSSH · BOAST",
+  "ar": "كسور اليد المفتوحة — BSSH · BOAST",
+  "pdf": "pdf/guidelines-ep08-open-hand-fractures-bssh-boast.pdf",
+  "url": "https://youtu.be/07-m8ml5g0U",
+  "q": [
+   {
+    "en": "How soon should intravenous antibiotics be given for an open fracture (BOAST)?",
+    "ar": "متى يُعطى المضاد الوريدي في الكسر المفتوح (BOAST)؟",
+    "o": [
+     {
+      "en": "As soon as possible, ideally within 1 hour of injury",
+      "ar": "في أسرع وقت، ويُفضَّل خلال ساعة من الإصابة"
+     },
+     {
+      "en": "Within 6 hours",
+      "ar": "خلال 6 ساعات"
+     },
+     {
+      "en": "At induction of anaesthesia only",
+      "ar": "عند بدء التخدير فقط"
+     },
+     {
+      "en": "After wound culture results",
+      "ar": "بعد نتيجة مزرعة الجرح"
+     }
+    ],
+    "a": 0,
+    "x": {
+     "en": "BOAST excludes the hand but notes it may be managed following similar principles.",
+     "ar": "BOAST يستثني اليد لكنه يذكر أنه يمكن علاجها بمبادئ مشابهة."
+    }
+   },
+   {
+    "en": "What is the BSSH aim for definitive surgery?",
+    "ar": "ما هدف BSSH لتوقيت الجراحة النهائية؟",
+    "o": [
+     {
+      "en": "One definitive operation within 24 hours",
+      "ar": "عملية نهائية واحدة خلال 24 ساعة"
+     },
+     {
+      "en": "Operation within 7 days",
+      "ar": "العملية خلال 7 أيام"
+     },
+     {
+      "en": "Delayed fixation after 2 weeks in all",
+      "ar": "تأجيل التثبيت أسبوعين للجميع"
+     },
+     {
+      "en": "Operation within 4 days",
+      "ar": "العملية خلال 4 أيام"
+     }
+    ],
+    "a": 0,
+    "x": {
+     "en": "If not possible: washout and closure within 24 hours, fixation later.",
+     "ar": "وإن تعذر: غسل وإغلاق خلال 24 ساعة والتثبيت لاحقاً."
+    }
+   },
+   {
+    "en": "When are antibiotics stopped?",
+    "ar": "متى يُوقف المضاد الحيوي؟",
+    "o": [
+     {
+      "en": "At 72 hours or at definitive closure, whichever is sooner",
+      "ar": "عند 72 ساعة أو عند الإغلاق النهائي، أيهما أقرب"
+     },
+     {
+      "en": "After 2 weeks",
+      "ar": "بعد أسبوعين"
+     },
+     {
+      "en": "At suture removal",
+      "ar": "عند فك الغرز"
+     },
+     {
+      "en": "At 5 days in every case",
+      "ar": "بعد 5 أيام في كل حالة"
+     }
+    ],
+    "a": 0,
+    "x": {
+     "en": "Subject to clinical judgement.",
+     "ar": "مع مراعاة التقدير السريري."
+    }
+   },
+   {
+    "en": "Where should open hand fractures be operated on?",
+    "ar": "أين تُجرى جراحة كسور اليد المفتوحة؟",
+    "o": [
+     {
+      "en": "Simple washout and closure in a procedure room; fixation in a designated theatre",
+      "ar": "الغسل والإغلاق البسيط في غرفة إجراءات، والتثبيت في غرفة عمليات مخصصة"
+     },
+     {
+      "en": "Everything in the emergency bay",
+      "ar": "كل شيء في قسم الطوارئ"
+     },
+     {
+      "en": "Fixation in a procedure room",
+      "ar": "التثبيت في غرفة الإجراءات"
+     },
+     {
+      "en": "All cases only in a major trauma centre",
+      "ar": "كل الحالات في مركز إصابات رئيسي فقط"
+     }
+    ],
+    "a": 0,
+    "x": {
+     "en": "A surgeon competent in hand fracture fixation and a mini C-arm are needed.",
+     "ar": "يلزم جرّاح متمكن من تثبيت كسور اليد وجهاز C-arm مصغر."
+    }
+   }
+  ]
+ },
+ {
+  "ep": 9,
+  "en": "Scapholunate Instability — Imaging consensus 2021 · ACR",
+  "ar": "عدم استقرار الزورقي الهلالي — Imaging consensus 2021 · ACR",
+  "pdf": "pdf/guidelines-ep09-scapholunate-instability-consensus-acr.pdf",
+  "url": "https://youtu.be/Mj1gnCqkDf8",
+  "q": [
+   {
+    "en": "What is the routine first imaging for suspected scapholunate instability?",
+    "ar": "ما التصوير الروتيني الأول عند الاشتباه بعدم استقرار الزورقي الهلالي؟",
+    "o": [
+     {
+      "en": "Dorsopalmar and lateral radiographs",
+      "ar": "أشعة أمامية خلفية وجانبية"
+     },
+     {
+      "en": "MRI",
+      "ar": "رنين مغناطيسي"
+     },
+     {
+      "en": "Ultrasound",
+      "ar": "موجات فوق صوتية"
+     },
+     {
+      "en": "Kinematic CT",
+      "ar": "مقطعية حركية"
+     }
+    ],
+    "a": 0,
+    "x": {
+     "en": "Stress views and dynamic fluoroscopy show dynamic instability.",
+     "ar": "أوضاع الإجهاد والتنظير الديناميكي تُظهر عدم الاستقرار الحركي."
+    }
+   },
+   {
+    "en": "For scapholunate ligament tears, which statement is in the consensus?",
+    "ar": "في تمزق الرباط الزورقي الهلالي، أي عبارة وردت في الإجماع؟",
+    "o": [
+     {
+      "en": "MR arthrography is more accurate than MRI",
+      "ar": "تصوير المفصل بالرنين مع الصبغة أدق من الرنين العادي"
+     },
+     {
+      "en": "Plain MRI is more accurate than MR arthrography",
+      "ar": "الرنين العادي أدق من الرنين مع حقن المفصل"
+     },
+     {
+      "en": "CT arthrography is not useful",
+      "ar": "المقطعية مع حقن المفصل غير مفيدة"
+     },
+     {
+      "en": "Ultrasound is the reference test",
+      "ar": "الموجات فوق الصوتية هي المرجع"
+     }
+    ],
+    "a": 0,
+    "x": {
+     "en": "CT arthrography is also very accurate for these tears.",
+     "ar": "المقطعية مع حقن المفصل دقيقة جداً أيضاً."
+    }
+   },
+   {
+    "en": "What is said about ultrasound for scapholunate instability?",
+    "ar": "ماذا قيل عن الموجات فوق الصوتية في هذه الحالة؟",
+    "o": [
+     {
+      "en": "Not part of the standard work-up: limited data and reportedly low sensitivity",
+      "ar": "ليست ضمن الفحص المعتمد: بيانات محدودة وحساسية منخفضة"
+     },
+     {
+      "en": "The first-line test",
+      "ar": "الفحص الأول"
+     },
+     {
+      "en": "Better than fluoroscopy for dynamic instability",
+      "ar": "أفضل من التنظير لعدم الاستقرار الحركي"
+     },
+     {
+      "en": "Enough to grade the Garcia-Elias stage",
+      "ar": "تكفي لتحديد مرحلة Garcia-Elias"
+     }
+    ],
+    "a": 0,
+    "x": {
+     "en": "Agreement on this statement was 100%.",
+     "ar": "بلغ الاتفاق على هذه العبارة 100%."
+    }
+   },
+   {
+    "en": "Garcia-Elias stage 4: which imaging answers whether the malalignment is reducible?",
+    "ar": "المرحلة 4 (Garcia-Elias): أي تصوير يجيب هل سوء الاصطفاف قابل للرد؟",
+    "o": [
+     {
+      "en": "Stress radiographs or dynamic fluoroscopy",
+      "ar": "أشعة الإجهاد أو التنظير الديناميكي"
+     },
+     {
+      "en": "MR arthrography",
+      "ar": "رنين مع حقن المفصل"
+     },
+     {
+      "en": "Ultrasound",
+      "ar": "موجات فوق صوتية"
+     },
+     {
+      "en": "Bone scan",
+      "ar": "مسح ذري"
+     }
+    ],
+    "a": 0,
+    "x": {
+     "en": "Stages 1 and 5: MR or CT arthrography; stages 3 and 6: radiographs.",
+     "ar": "المرحلتان 1 و5: رنين أو مقطعية مع حقن المفصل؛ 3 و6: الأشعة العادية."
+    }
+   }
+  ]
+ },
+ {
+  "ep": 10,
+  "en": "Flexor Tendon Injuries — BSSH",
+  "ar": "إصابات الأوتار القابضة — BSSH",
+  "pdf": "pdf/guidelines-ep10-flexor-tendon-injuries-bssh.pdf",
+  "url": "https://youtu.be/wr78sOzTV7o",
+  "q": [
+   {
+    "en": "Within what time should a flexor tendon laceration be operated on (BSSH)?",
+    "ar": "خلال كم تُجرى جراحة قطع الوتر القابض (BSSH)؟",
+    "o": [
+     {
+      "en": "Within 4 days",
+      "ar": "خلال 4 أيام"
+     },
+     {
+      "en": "Within 6 hours",
+      "ar": "خلال 6 ساعات"
+     },
+     {
+      "en": "Within 14 days",
+      "ar": "خلال 14 يوماً"
+     },
+     {
+      "en": "Within 3 weeks",
+      "ar": "خلال 3 أسابيع"
+     }
+    ],
+    "a": 0,
+    "x": {
+     "en": "Seen in the next soft-tissue hand clinic, ideally within 24 hours.",
+     "ar": "يُرى في أقرب عيادة يد للأنسجة الرخوة، ويُفضَّل خلال 24 ساعة."
+    }
+   },
+   {
+    "en": "Minimum core repair for an adult zone 2 flexor tendon?",
+    "ar": "ما الحد الأدنى للخياطة المحورية في المنطقة 2 للبالغ؟",
+    "o": [
+     {
+      "en": "4-strand locking core suture, at least 3-0",
+      "ar": "4 خيوط بعقد قافلة، 3-0 على الأقل"
+     },
+     {
+      "en": "2-strand core suture, 4-0",
+      "ar": "خيطان، 4-0"
+     },
+     {
+      "en": "Epitendinous suture only",
+      "ar": "خياطة محيطية فقط"
+     },
+     {
+      "en": "2-strand non-locking, 3-0",
+      "ar": "خيطان غير قافلين، 3-0"
+     }
+    ],
+    "a": 0,
+    "x": {
+     "en": "The operation note records technique, level and pulleys damaged or released.",
+     "ar": "يسجل تقرير العملية الطريقة والمستوى والبكرات المصابة أو المحررة."
+    }
+   },
+   {
+    "en": "Which rehabilitation does the standard state?",
+    "ar": "أي تأهيل ينص عليه المعيار؟",
+    "o": [
+     {
+      "en": "Controlled active motion with a competent hand therapist",
+      "ar": "حركة نشطة مضبوطة مع معالج يد متمكن"
+     },
+     {
+      "en": "Immobilisation for 6 weeks",
+      "ar": "تثبيت كامل 6 أسابيع"
+     },
+     {
+      "en": "Unrestricted early gripping",
+      "ar": "قبض مبكر دون قيود"
+     },
+     {
+      "en": "Home exercises without supervision",
+      "ar": "تمارين منزلية دون إشراف"
+     }
+    ],
+    "a": 0,
+    "x": {
+     "en": "First visit 3–5 days after surgery, then weekly for at least 6 weeks.",
+     "ar": "أول زيارة بعد 3–5 أيام ثم أسبوعياً 6 أسابيع على الأقل."
+    }
+   },
+   {
+    "en": "Minimum follow-up after flexor tendon repair?",
+    "ar": "ما أقل مدة متابعة بعد إصلاح الوتر القابض؟",
+    "o": [
+     {
+      "en": "12 weeks",
+      "ar": "12 أسبوعاً"
+     },
+     {
+      "en": "3 weeks",
+      "ar": "3 أسابيع"
+     },
+     {
+      "en": "6 weeks",
+      "ar": "6 أسابيع"
+     },
+     {
+      "en": "52 weeks",
+      "ar": "52 أسبوعاً"
+     }
+    ],
+    "a": 0,
+    "x": {
+     "en": "Expected without rupture or infection: functional active motion at 3 months.",
+     "ar": "المتوقع دون تمزق أو عدوى: مدى حركة نشط وظيفي عند 3 أشهر."
+    }
+   }
+  ]
+ },
+ {
+  "ep": 11,
+  "en": "Extensor Tendon Injuries — BSSH",
+  "ar": "إصابات الأوتار الباسطة — BSSH",
+  "pdf": "pdf/guidelines-ep11-extensor-tendon-injuries-bssh.pdf",
+  "url": "https://youtu.be/s1HcqJe0trY",
+  "q": [
+   {
+    "en": "Open extensor tendon wounds should be operated on within:",
+    "ar": "جروح الوتر الباسط المفتوحة تُجرى جراحتها خلال:",
+    "o": [
+     {
+      "en": "4 days",
+      "ar": "4 أيام"
+     },
+     {
+      "en": "6 hours",
+      "ar": "6 ساعات"
+     },
+     {
+      "en": "10 days",
+      "ar": "10 أيام"
+     },
+     {
+      "en": "3 weeks",
+      "ar": "3 أسابيع"
+     }
+    ],
+    "a": 0,
+    "x": {
+     "en": "Ideally seen in clinic within 24 hours.",
+     "ar": "ويُفضَّل أن تُرى في العيادة خلال 24 ساعة."
+    }
+   },
+   {
+    "en": "For minor extensor tendon repairs, what does the standard ask for?",
+    "ar": "في الإصلاحات البسيطة للوتر الباسط، ماذا يطلب المعيار؟",
+    "o": [
+     {
+      "en": "An assistant (ODP or scrub nurse) to keep the field sterile",
+      "ar": "مساعد (ممرض عمليات أو فني) للحفاظ على تعقيم المجال"
+     },
+     {
+      "en": "Surgeon alone in the emergency bay",
+      "ar": "الجرّاح وحده في الطوارئ"
+     },
+     {
+      "en": "General anaesthesia always",
+      "ar": "تخدير عام دائماً"
+     },
+     {
+      "en": "An operating microscope",
+      "ar": "مجهر جراحي"
+     }
+    ],
+    "a": 0,
+    "x": {
+     "en": "At minimum a procedure room for minor repairs.",
+     "ar": "والحد الأدنى للإصلاحات البسيطة غرفة إجراءات."
+    }
+   },
+   {
+    "en": "Which example of shared decision-making is given?",
+    "ar": "ما المثال المذكور للقرار المشترك؟",
+    "o": [
+     {
+      "en": "Whether to repair EDM when the junctura to the little finger is intact and working",
+      "ar": "إصلاح EDM من عدمه عندما تكون الوصلة الوترية للخنصر سليمة وعاملة"
+     },
+     {
+      "en": "Whether to repair EPL at all",
+      "ar": "إصلاح EPL من عدمه"
+     },
+     {
+      "en": "Whether to amputate a crushed digit",
+      "ar": "بتر إصبع مهروس"
+     },
+     {
+      "en": "Whether to repair a digital nerve",
+      "ar": "إصلاح عصب إصبعي"
+     }
+    ],
+    "a": 0,
+    "x": {
+     "en": "If managed without surgery, hand therapy provides splinting, monitoring and rehabilitation.",
+     "ar": "وإن عولج دون جراحة يتولى العلاج الطبيعي الجبيرة والمراقبة والتأهيل."
+    }
+   },
+   {
+    "en": "What kind of rehabilitation should the hand therapist be familiar with?",
+    "ar": "أي تأهيل يجب أن يكون معالج اليد ملماً به؟",
+    "o": [
+     {
+      "en": "Zone-specific rehabilitation",
+      "ar": "تأهيل خاص بكل منطقة"
+     },
+     {
+      "en": "One protocol for all zones",
+      "ar": "بروتوكول واحد لكل المناطق"
+     },
+     {
+      "en": "Immobilisation only",
+      "ar": "التثبيت فقط"
+     },
+     {
+      "en": "Strengthening from day one",
+      "ar": "تقوية من اليوم الأول"
+     }
+    ],
+    "a": 0,
+    "x": {
+     "en": "Audit includes rupture, tenolysis and 3-month motion or extension lag.",
+     "ar": "ويشمل التدقيق التمزق وتحرير الوتر والحركة أو قصور البسط عند 3 أشهر."
+    }
+   }
+  ]
+ },
+ {
+  "ep": 12,
+  "en": "Nerve Injuries in the Hand — BSSH",
+  "ar": "إصابات أعصاب اليد — BSSH",
+  "pdf": "pdf/guidelines-ep12-nerve-injuries-hand-bssh.pdf",
+  "url": "https://youtu.be/nvJiCRf4Oak",
+  "q": [
+   {
+    "en": "Within what time should a nerve laceration in the hand be operated on?",
+    "ar": "خلال كم تُجرى جراحة قطع العصب في اليد؟",
+    "o": [
+     {
+      "en": "Within 4 days",
+      "ar": "خلال 4 أيام"
+     },
+     {
+      "en": "Within 24 hours in all cases",
+      "ar": "خلال 24 ساعة في كل الحالات"
+     },
+     {
+      "en": "After 3 weeks",
+      "ar": "بعد 3 أسابيع"
+     },
+     {
+      "en": "After nerve conduction studies at 6 weeks",
+      "ar": "بعد تخطيط الأعصاب عند 6 أسابيع"
+     }
+    ],
+    "a": 0,
+    "x": {
+     "en": "By a surgeon competent in microsurgical nerve repair, in a designated theatre.",
+     "ar": "على يد جرّاح متمكن من الإصلاح المجهري في غرفة عمليات مخصصة."
+    }
+   },
+   {
+    "en": "What does the standard say about magnification?",
+    "ar": "ماذا يقول المعيار عن التكبير؟",
+    "o": [
+     {
+      "en": "A microscope is available; loupes may be used for digital nerves",
+      "ar": "المجهر متاح، ويجوز استخدام العدسات المكبرة للأعصاب الإصبعية"
+     },
+     {
+      "en": "Loupes are never acceptable",
+      "ar": "العدسات المكبرة غير مقبولة أبداً"
+     },
+     {
+      "en": "Magnification is optional",
+      "ar": "التكبير اختياري"
+     },
+     {
+      "en": "A microscope is needed only for the median nerve",
+      "ar": "المجهر للعصب المتوسط فقط"
+     }
+    ],
+    "a": 0,
+    "x": {
+     "en": "Loupes for digital nerves are at the surgeon's choice.",
+     "ar": "العدسات للأعصاب الإصبعية حسب اختيار الجرّاح."
+    }
+   },
+   {
+    "en": "Which is part of longer-term therapy after nerve repair?",
+    "ar": "ما الذي يدخل في العلاج طويل المدى بعد إصلاح العصب؟",
+    "o": [
+     {
+      "en": "Desensitisation and sensory re-education",
+      "ar": "إزالة فرط الحساسية وإعادة تأهيل الإحساس"
+     },
+     {
+      "en": "Rigid immobilisation for 3 months",
+      "ar": "تثبيت صلب 3 أشهر"
+     },
+     {
+      "en": "Routine repeat surgery",
+      "ar": "عملية ثانية روتينية"
+     },
+     {
+      "en": "No therapy is needed",
+      "ar": "لا حاجة لعلاج طبيعي"
+     }
+    ],
+    "a": 0,
+    "x": {
+     "en": "Passive motion is added when motor nerves are involved; first visit 5–7 days.",
+     "ar": "تضاف الحركة السلبية عند إصابة الأعصاب الحركية؛ أول زيارة بعد 5–7 أيام."
+    }
+   },
+   {
+    "en": "Why does the standard not set one expected outcome?",
+    "ar": "لماذا لا يحدد المعيار نتيجة متوقعة واحدة؟",
+    "o": [
+     {
+      "en": "The range of nerve injuries is too broad",
+      "ar": "لأن طيف إصابات الأعصاب واسع جداً"
+     },
+     {
+      "en": "Nerves never recover",
+      "ar": "لأن الأعصاب لا تتعافى"
+     },
+     {
+      "en": "Outcomes are identical in all patients",
+      "ar": "لأن النتائج متطابقة عند الجميع"
+     },
+     {
+      "en": "Audit is not required",
+      "ar": "لأن التدقيق غير مطلوب"
+     }
+    ],
+    "a": 0,
+    "x": {
+     "en": "Audit still records neuroma, neuralgia or CRPS at 6 months, function and return to work.",
+     "ar": "ومع ذلك يُسجَّل في التدقيق الورم العصبي والألم العصبي أو CRPS عند 6 أشهر والوظيفة والعودة للعمل."
+    }
+   }
+  ]
+ },
+ {
   "ep": 13,
   "en": "Replantation and Revascularisation — BSSH and NHS Scotland",
   "ar": "إعادة الزرع وإعادة التروية — BSSH وNHS Scotland",
@@ -697,6 +1516,357 @@
     "x": {
      "en": "Survival was lower in children, crush or avulsion injuries and the little finger.",
      "ar": "كان البقاء أقل عند الأطفال وفي إصابات السحق أو الاقتلاع وفي الخنصر."
+    }
+   }
+  ]
+ },
+ {
+  "ep": 14,
+  "en": "Flexor Sheath Infection — BSSH",
+  "ar": "التهاب غمد الوتر القابض — BSSH",
+  "pdf": "pdf/guidelines-ep14-flexor-sheath-infection-bssh.pdf",
+  "url": "https://youtu.be/hEH2_syXpMo",
+  "q": [
+   {
+    "en": "Which is one of the Kanavel signs?",
+    "ar": "أي مما يلي من علامات Kanavel؟",
+    "o": [
+     {
+      "en": "Pain on passive extension of the finger",
+      "ar": "ألم عند البسط السلبي للإصبع"
+     },
+     {
+      "en": "Finger held in full extension",
+      "ar": "الإصبع مبسوط تماماً"
+     },
+     {
+      "en": "Swelling limited to the fingertip",
+      "ar": "تورم محصور في طرف الإصبع"
+     },
+     {
+      "en": "Tenderness over the anatomical snuffbox",
+      "ar": "إيلام في النشوق التشريحي"
+     }
+    ],
+    "a": 0,
+    "x": {
+     "en": "The others: slight flexion, fusiform swelling and tenderness along the flexor sheath.",
+     "ar": "الباقية: انثناء خفيف، وتورم مغزلي، وإيلام على امتداد الغمد."
+    }
+   },
+   {
+    "en": "A very early, mild flexor sheath infection may have:",
+    "ar": "العدوى المبكرة جداً والخفيفة يمكن أن تُعطى:",
+    "o": [
+     {
+      "en": "A 24-hour trial of IV antibiotics",
+      "ar": "تجربة مضاد وريدي 24 ساعة"
+     },
+     {
+      "en": "A week of oral antibiotics at home",
+      "ar": "أسبوع مضاد فموي بالمنزل"
+     },
+     {
+      "en": "Observation without antibiotics",
+      "ar": "مراقبة دون مضاد"
+     },
+     {
+      "en": "Steroid injection into the sheath",
+      "ar": "حقن كورتيزون في الغمد"
+     }
+    ],
+    "a": 0,
+    "x": {
+     "en": "Most patients need urgent washout; review within 24 hours and operate if worse.",
+     "ar": "معظم المرضى يحتاجون غسلاً عاجلاً؛ يُراجع خلال 24 ساعة ويُجرى الغسل إن ساءت."
+    }
+   },
+   {
+    "en": "How is the sheath washed out?",
+    "ar": "كيف يُغسل غمد الوتر؟",
+    "o": [
+     {
+      "en": "Proximal to distal with saline until clear, through limited incisions",
+      "ar": "من القريب إلى البعيد بمحلول ملحي حتى يصفو، عبر شقوق محدودة"
+     },
+     {
+      "en": "Distal to proximal with antiseptic",
+      "ar": "من البعيد إلى القريب بمطهر"
+     },
+     {
+      "en": "Through a single needle aspiration",
+      "ar": "بشفط بإبرة واحدة"
+     },
+     {
+      "en": "With wounds always closed tightly",
+      "ar": "مع إغلاق الجروح بإحكام دائماً"
+     }
+    ],
+    "a": 0,
+    "x": {
+     "en": "Usually at the A1 pulley and DIP level; incisions left open or loosely closed.",
+     "ar": "عادةً عند البكرة A1 ومستوى المفصل البعيد؛ تُترك الشقوق مفتوحة أو تُغلق برخاوة."
+    }
+   },
+   {
+    "en": "For purulent infection, what should be planned?",
+    "ar": "في العدوى الصديدية، ما الذي يُخطَّط له؟",
+    "o": [
+     {
+      "en": "A repeat washout at 48 hours",
+      "ar": "إعادة الغسل بعد 48 ساعة"
+     },
+     {
+      "en": "No further review",
+      "ar": "لا مراجعة إضافية"
+     },
+     {
+      "en": "Immobilisation for 6 weeks",
+      "ar": "تثبيت 6 أسابيع"
+     },
+     {
+      "en": "Early tendon excision",
+      "ar": "استئصال مبكر للوتر"
+     }
+    ],
+    "a": 0,
+    "x": {
+     "en": "Hand therapy starts the day after surgery with early active movement.",
+     "ar": "يبدأ العلاج الطبيعي من اليوم التالي بحركة نشطة مبكرة."
+    }
+   }
+  ]
+ },
+ {
+  "ep": 15,
+  "en": "Bites to the Hand — BSSH · NICE NG184 · IDSA 2014",
+  "ar": "عضّات اليد — BSSH · NICE NG184 · IDSA 2014",
+  "pdf": "pdf/guidelines-ep15-hand-bites-bssh-nice-idsa.pdf",
+  "url": "https://youtu.be/elmY6Y_ZYzU",
+  "q": [
+   {
+    "en": "A wound over the knuckles after punching someone in the mouth. What does BSSH advise?",
+    "ar": "جرح فوق مفاصل الأصابع بعد لكمة على الفم. بماذا يوصي BSSH؟",
+    "o": [
+     {
+      "en": "Urgent surgical exploration",
+      "ar": "استكشاف جراحي عاجل"
+     },
+     {
+      "en": "Suture and discharge",
+      "ar": "خياطة وخروج"
+     },
+     {
+      "en": "Oral antibiotics and review in a week",
+      "ar": "مضاد فموي ومراجعة بعد أسبوع"
+     },
+     {
+      "en": "Simple dressing only",
+      "ar": "ضماد بسيط فقط"
+     }
+    ],
+    "a": 0,
+    "x": {
+     "en": "A 'fight bite' carries a high risk of joint sepsis.",
+     "ar": "عضة القتال عالية الخطورة لالتهاب المفصل."
+    }
+   },
+   {
+    "en": "First-choice antibiotic and length of prophylaxis (NICE)?",
+    "ar": "المضاد الأول ومدة الوقاية (NICE)؟",
+    "o": [
+     {
+      "en": "Co-amoxiclav for 3 days",
+      "ar": "co-amoxiclav لمدة 3 أيام"
+     },
+     {
+      "en": "Flucloxacillin for 10 days",
+      "ar": "flucloxacillin لمدة 10 أيام"
+     },
+     {
+      "en": "Metronidazole alone for 5 days",
+      "ar": "metronidazole وحده 5 أيام"
+     },
+     {
+      "en": "Doxycycline alone for 7 days",
+      "ar": "doxycycline وحده 7 أيام"
+     }
+    ],
+    "a": 0,
+    "x": {
+     "en": "Treatment of infection: 5 days (up to 7 with review).",
+     "ar": "علاج العدوى: 5 أيام (حتى 7 مع المراجعة)."
+    }
+   },
+   {
+    "en": "Which bite needs no antibiotic prophylaxis (NICE)?",
+    "ar": "أي عضة لا تحتاج مضاداً وقائياً (NICE)؟",
+    "o": [
+     {
+      "en": "A dog bite that broke the skin but has not bled",
+      "ar": "عضة كلب خرقت الجلد ولم تنزف"
+     },
+     {
+      "en": "A human bite that broke the skin and bled",
+      "ar": "عضة إنسان خرقت الجلد ونزفت"
+     },
+     {
+      "en": "A cat bite that broke the skin and bled",
+      "ar": "عضة قط خرقت الجلد ونزفت"
+     },
+     {
+      "en": "A deep dog puncture that bled",
+      "ar": "عضة كلب عميقة نازفة"
+     }
+    ],
+    "a": 0,
+    "x": {
+     "en": "No prophylaxis either when the skin is intact.",
+     "ar": "ولا وقاية كذلك إذا كان الجلد سليماً."
+    }
+   },
+   {
+    "en": "What is advised about closure and repair?",
+    "ar": "بماذا يُنصح بشأن الإغلاق والإصلاح؟",
+    "o": [
+     {
+      "en": "Delay tendon repair and fixation until the wound is clean",
+      "ar": "يُؤجَّل إصلاح الأوتار وتثبيت الكسور حتى ينظف الجرح"
+     },
+     {
+      "en": "Close all hand bites primarily",
+      "ar": "تُغلق كل عضات اليد أولياً"
+     },
+     {
+      "en": "Repair tendons before debridement",
+      "ar": "تُصلح الأوتار قبل التنضير"
+     },
+     {
+      "en": "Never take cultures",
+      "ar": "لا تؤخذ مزارع أبداً"
+     }
+    ],
+    "a": 0,
+    "x": {
+     "en": "IDSA: primary closure is not recommended, except on the face.",
+     "ar": "IDSA: الإغلاق الأولي غير موصى به إلا في الوجه."
+    }
+   }
+  ]
+ },
+ {
+  "ep": 16,
+  "en": "Hand Osteoarthritis — ACR 2026 · EULAR 2018 · NICE NG226",
+  "ar": "خشونة مفاصل اليد — ACR 2026 · EULAR 2018 · NICE NG226",
+  "pdf": "pdf/guidelines-ep16-hand-osteoarthritis-acr-eular-nice.pdf",
+  "url": "https://youtu.be/5KyTY7mEzuU",
+  "q": [
+   {
+    "en": "Which is the first-line medicine for hand OA in EULAR 2018?",
+    "ar": "ما دواء الخط الأول لخشونة اليد في EULAR 2018؟",
+    "o": [
+     {
+      "en": "Topical NSAIDs",
+      "ar": "مضادات الالتهاب الموضعية"
+     },
+     {
+      "en": "Opioids",
+      "ar": "الأفيونات"
+     },
+     {
+      "en": "Oral glucocorticoids",
+      "ar": "الكورتيزون الفموي"
+     },
+     {
+      "en": "Hydroxychloroquine",
+      "ar": "هيدروكسي كلوروكين"
+     }
+    ],
+    "a": 0,
+    "x": {
+     "en": "Oral NSAIDs for a limited duration.",
+     "ar": "والفموية لمدة محدودة."
+    }
+   },
+   {
+    "en": "What does NICE say about routine imaging to diagnose OA?",
+    "ar": "ماذا يقول NICE عن التصوير الروتيني لتشخيص الخشونة؟",
+    "o": [
+     {
+      "en": "Not routinely; only if features are atypical or suggest another diagnosis",
+      "ar": "ليس روتينياً؛ فقط إذا كانت الصورة غير نمطية أو توحي بتشخيص آخر"
+     },
+     {
+      "en": "Radiographs for every patient",
+      "ar": "أشعة لكل مريض"
+     },
+     {
+      "en": "MRI before treatment",
+      "ar": "رنين قبل العلاج"
+     },
+     {
+      "en": "Ultrasound at each visit",
+      "ar": "موجات صوتية في كل زيارة"
+     }
+    ],
+    "a": 0,
+    "x": {
+     "en": "Clinical: age 45+, activity-related pain, morning stiffness absent or 30 minutes or less.",
+     "ar": "سريرياً: 45 عاماً فأكثر، ألم مع النشاط، دون تيبس صباحي أو 30 دقيقة فأقل."
+    }
+   },
+   {
+    "en": "On chondroitin, how do EULAR 2018 and ACR 2026 compare?",
+    "ar": "كيف يختلف EULAR 2018 وACR 2026 في الكوندرويتين؟",
+    "o": [
+     {
+      "en": "EULAR: for symptom relief; ACR: strongly against",
+      "ar": "EULAR: لتخفيف الأعراض؛ ACR: ضده بقوة"
+     },
+     {
+      "en": "Both strongly recommend it",
+      "ar": "كلاهما يوصي به بقوة"
+     },
+     {
+      "en": "Both are strongly against it",
+      "ar": "كلاهما ضده بقوة"
+     },
+     {
+      "en": "EULAR: against; ACR: strongly for",
+      "ar": "EULAR: ضده؛ ACR: معه بقوة"
+     }
+    ],
+    "a": 0,
+    "x": {
+     "en": "Same topic, different advice — know which guideline you follow.",
+     "ar": "الموضوع واحد والنصيحة مختلفة، فاعرف أي دليل تتبع."
+    }
+   },
+   {
+    "en": "Which operation does EULAR list for painful thumb-base OA?",
+    "ar": "أي عملية يذكرها EULAR لخشونة قاعدة الإبهام المؤلمة؟",
+    "o": [
+     {
+      "en": "Trapeziectomy",
+      "ar": "استئصال العظم المربعي المنحرف (trapeziectomy)"
+     },
+     {
+      "en": "Wrist fusion",
+      "ar": "دمج الرسغ"
+     },
+     {
+      "en": "Proximal row carpectomy",
+      "ar": "استئصال الصف القريب"
+     },
+     {
+      "en": "Ulnar head excision",
+      "ar": "استئصال رأس الزند"
+     }
+    ],
+    "a": 0,
+    "x": {
+     "en": "PIP joints: arthroplasty (PIP-2 arthrodesis may be considered); DIP: arthrodesis.",
+     "ar": "مفاصل PIP: استبدال (ويمكن دمج PIP-2)؛ DIP: دمج."
     }
    }
   ]
