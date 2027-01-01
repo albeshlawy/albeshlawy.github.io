@@ -261,9 +261,9 @@ section h2{text-shadow:0 0 24px rgba(138,180,255,.25)}
     <nav class="links">
       <a href="#about"><span class="t-en">About</span><span class="t-ar">نبذة</span></a>
       <a href="#quiz"><span class="t-en">Quiz &amp; Case</span><span class="t-ar">اختبار وحالة</span></a>
+      <a href="#guidelines"><span class="t-en">Guidelines</span><span class="t-ar">الأدلة</span></a>
       <a href="#publications"><span class="t-en">Publications</span><span class="t-ar">المنشورات</span></a>
       <a href="#channel"><span class="t-en">Channel</span><span class="t-ar">القناة</span></a>
-      <a href="#guidelines"><span class="t-en">Guidelines</span><span class="t-ar">الأدلة</span></a>
       <div class="more" id="moreBox">
         <button type="button" class="more-btn" id="moreBtn" aria-haspopup="true" aria-expanded="false"><span class="t-en">More</span><span class="t-ar">المزيد</span> <i aria-hidden="true">▾</i></button>
         <div class="more-menu" id="moreMenu">
@@ -360,7 +360,7 @@ section h2{text-shadow:0 0 24px rgba(138,180,255,.25)}
   <section id="quiz" hidden>
     <div class="sec-head"><h2>🧠 <span class="t-en">Quick quiz</span><span class="t-ar">اختبار قصير</span></h2></div>
     <div class="card qz-box">
-      <div class="case-tabs" id="qzTabs" role="tablist"></div>
+      <div class="qz-strip"><button type="button" class="qz-arr" data-d="-1" aria-label="Scroll left">‹</button><div class="case-tabs" id="qzTabs" role="tablist"></div><button type="button" class="qz-arr" data-d="1" aria-label="Scroll right">›</button></div>
       <p class="qz-ep" id="qzEp"></p>
       <div id="qzBody"></div>
       <div class="qz-links"><button type="button" class="share-btn" id="qzShare">🔗 <span class="t-en">Copy link</span><span class="t-ar">انسخ الرابط</span></button><a class="btn solid" id="qzPdf" target="_blank" rel="noopener"><span class="t-en">One-page summary (PDF)</span><span class="t-ar">الملخص في صفحة (PDF)</span></a><a class="btn" id="qzVid" target="_blank" rel="noopener"><span class="t-en">Watch the episode</span><span class="t-ar">شاهد الحلقة</span></a></div>
@@ -368,6 +368,20 @@ section h2{text-shadow:0 0 24px rgba(138,180,255,.25)}
   </section>
   </div>
 
+  <section id="guidelines">
+    <div class="sec-head"><h2><span aria-hidden="true">📘 </span><span class="t-en">Hand Surgery Guidelines library</span><span class="t-ar">مكتبة أدلة جراحة اليد الإرشادية</span></h2>
+      <p class="lead"><span class="t-en">Short video summaries of official hand-surgery guidelines, one topic per video, each naming its sources. <b id="gl-count"></b> published so far. Educational summaries — they do not replace the original guideline.</span><span class="t-ar">ملخصات مرئية قصيرة لأدلة جراحة اليد الرسمية، موضوع واحد في كل فيديو، مع ذكر مصادره. نُشر حتى الآن <b id="gl-count-ar"></b> فيديو. ملخصات تعليمية لا تغني عن الدليل الأصلي.</span></p></div>
+    <div class="gl-tools">
+      <input id="gl-q" type="search" autocomplete="off" aria-label="Search">
+      <div class="gl-chips" id="gl-chips" role="group"></div>
+    </div>
+    <div class="gl-grid" id="gl-grid"></div>
+    <div id="gl-next-wrap" hidden>
+      <button type="button" class="gl-more gl-more2" id="gl-next-btn" aria-expanded="false" aria-controls="gl-planned"><span class="t-en">Coming next ▾</span><span class="t-ar">قادم لاحقاً ▾</span></button>
+      <div class="gl-planned" id="gl-planned" hidden></div>
+    </div>
+    <p class="gl-cta"><a class="btn solid" href="https://www.youtube.com/playlist?list=PLWNUp6x7MA1Y" target="_blank" rel="noopener"><span class="t-en">Open the playlist on YouTube</span><span class="t-ar">فتح القائمة على يوتيوب</span></a></p>
+  </section>
   <section id="publications" class="alt">
     <div class="sec-head"><h2><span aria-hidden="true">📚 </span><span class="t-en">Publications</span><span class="t-ar">المنشورات العلمية</span></h2></div>
 
@@ -484,20 +498,6 @@ section h2{text-shadow:0 0 24px rgba(138,180,255,.25)}
     </div>
     </div>
     <a class="btn solid" href="https://www.youtube.com/@ahmedalbeshlawy" target="_blank" rel="noopener"><span class="t-en">Watch on YouTube</span><span class="t-ar">المشاهدة على يوتيوب</span></a>
-  </section>
-  <section id="guidelines" class="alt">
-    <div class="sec-head"><h2><span aria-hidden="true">📘 </span><span class="t-en">Hand Surgery Guidelines library</span><span class="t-ar">مكتبة أدلة جراحة اليد الإرشادية</span></h2>
-      <p class="lead"><span class="t-en">Short video summaries of official hand-surgery guidelines, one topic per video, each naming its sources. <b id="gl-count"></b> published so far. Educational summaries — they do not replace the original guideline.</span><span class="t-ar">ملخصات مرئية قصيرة لأدلة جراحة اليد الرسمية، موضوع واحد في كل فيديو، مع ذكر مصادره. نُشر حتى الآن <b id="gl-count-ar"></b> فيديو. ملخصات تعليمية لا تغني عن الدليل الأصلي.</span></p></div>
-    <div class="gl-tools">
-      <input id="gl-q" type="search" autocomplete="off" aria-label="Search">
-      <div class="gl-chips" id="gl-chips" role="group"></div>
-    </div>
-    <div class="gl-grid" id="gl-grid"></div>
-    <div id="gl-next-wrap" hidden>
-      <button type="button" class="gl-more gl-more2" id="gl-next-btn" aria-expanded="false" aria-controls="gl-planned"><span class="t-en">Coming next ▾</span><span class="t-ar">قادم لاحقاً ▾</span></button>
-      <div class="gl-planned" id="gl-planned" hidden></div>
-    </div>
-    <p class="gl-cta"><a class="btn solid" href="https://www.youtube.com/playlist?list=PLWNUp6x7MA1Y" target="_blank" rel="noopener"><span class="t-en">Open the playlist on YouTube</span><span class="t-ar">فتح القائمة على يوتيوب</span></a></p>
   </section>
 <section id="experience"><details class="fold"><summary><h2><span aria-hidden="true">🏥 </span><span class="t-en">Experience</span><span class="t-ar">الخبرة المهنية</span></h2></summary><div class="fold-body">
     <div class="tl">
@@ -1108,8 +1108,10 @@ body.ar .gl-h{font-family:var(--ar)}
   }
   function tabs(){const t=document.getElementById('qzTabs');t.innerHTML='';
     Q.forEach((e,i)=>{const b=document.createElement('button');b.type='button';b.setAttribute('role','tab');b.setAttribute('aria-selected',i===cur);
-      b.textContent=(ar()?'الحلقة ':'Ep ')+e.ep;b.onclick=()=>{cur=i;n=0;score=0;tabs();render()};t.appendChild(b);});}
-  fetch('data/quizzes.json').then(r=>r.ok?r.json():Promise.reject()).catch(()=>[]).then(d=>{Q=d||[];if(!Q.length)return;tabs();render();sec.hidden=false;
+      b.textContent=e.ep;b.setAttribute('aria-label',(ar()?'الحلقة ':'Episode ')+e.ep);b.onclick=()=>{cur=i;n=0;score=0;tabs();render()};t.appendChild(b);});center()}
+  function center(){const t=document.getElementById('qzTabs'),b=t.querySelector('[aria-selected="true"]');if(!b||!t.clientWidth)return;const r=t.getBoundingClientRect(),q=b.getBoundingClientRect();t.scrollLeft+=q.left+q.width/2-(r.left+r.width/2);}
+  document.querySelectorAll('.qz-arr').forEach(a=>a.onclick=()=>{const t=document.getElementById('qzTabs');t.scrollBy({left:a.dataset.d*t.clientWidth*.75,behavior:'smooth'})});
+  fetch('data/quizzes.json').then(r=>r.ok?r.json():Promise.reject()).catch(()=>[]).then(d=>{Q=d||[];if(!Q.length)return;tabs();render();sec.hidden=false;center();
     window.quizEps=Q.map(e=>e.ep);
     window.openQuiz=ep=>{const i=Q.findIndex(e=>e.ep===ep);if(i<0)return;cur=i;n=0;score=0;tabs();render();sec.scrollIntoView({behavior:'smooth'});};
     document.getElementById('qzShare').onclick=ev=>window.copyLink(ev.currentTarget,'quiz',Q[cur].ep);
@@ -1245,6 +1247,18 @@ nav,.nav,header nav{border-color:rgba(111,211,227,.3)!important}
 .duo .case-fig{margin:0 0 10px}
 .duo .case-fig img{height:200px;width:100%;object-fit:contain;background:#000}
 .duo .qz-links{display:flex;gap:10px;flex-wrap:wrap}
+/* phone cards and folded headings */
+@media(max-width:760px){.series.sub:not(.mini),.gpanel#grp-cases .series.sub{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.fold summary{padding:14px 20px}
+.fold .fold-body{padding:16px 20px 20px}
+/* episode strip */
+#quiz .qz-box{width:100%}
+.qz-strip{display:flex;align-items:center;gap:6px;direction:ltr;margin:0 0 12px}
+#quiz .qz-box #qzTabs{flex:1;min-width:0;flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;margin:0;padding:3px 2px;scrollbar-width:none}
+#qzTabs::-webkit-scrollbar{display:none}
+#qzTabs button{flex:0 0 38px;width:38px;height:38px;padding:0}
+.qz-arr{flex:0 0 28px;height:38px;border:0;background:none;color:inherit;font-size:26px;line-height:1;cursor:pointer;opacity:.75}
+.qz-arr:hover{opacity:1}
 </style>
 <style>
 /* v11b: calmer top bar, name stands out */
