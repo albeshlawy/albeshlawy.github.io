@@ -3,10 +3,10 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Dr. Ahmed A. Albeshlawy — Orthopaedic Surgeon, Hand & Upper Limb Surgery</title>
-<meta name="description" content="Dr. Ahmed A. Albeshlawy — Consultant orthopaedic surgeon with a special interest in hand and upper limb surgery. Publications, experience, memberships and academic profiles.">
+<title>Dr. Ahmed A. Albeshlawy | د. أحمد البشلاوي — Orthopaedic Surgeon, Hand & Upper Limb Surgery</title>
+<meta name="description" content="Dr. Ahmed A. Albeshlawy (د. أحمد البشلاوي) — Orthopaedic surgeon (Consultant Grade A, Egyptian Medical Syndicate) with a special interest in hand and upper limb surgery. Publications, experience, memberships and academic profiles.">
 <meta name="author" content="Ahmed A. Albeshlawy">
-<meta property="og:title" content="Dr. Ahmed A. Albeshlawy — Orthopaedic Surgeon">
+<meta property="og:title" content="Dr. Ahmed A. Albeshlawy | د. أحمد البشلاوي — Orthopaedic Surgeon">
 <meta property="og:description" content="Hand and upper limb surgery · Orthopaedic trauma · Publications and academic profiles">
 <meta property="og:type" content="profile">
 <meta property="og:url" content="https://albeshlawy.com/">
@@ -25,7 +25,7 @@
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Ahmed A. Albeshlawy",
-  "alternateName": ["Ahmed Alsaedawy Ahmed Mostafa Albeshlawy", "أحمد البشلاوي"],
+  "alternateName": ["Ahmed Alsaedawy Ahmed Mostafa Albeshlawy", "أحمد البشلاوي", "د. أحمد البشلاوي", "دكتور أحمد البشلاوي"],
   "honorificPrefix": "Dr.",
   "jobTitle": "Orthopaedic Surgeon — Hand and Upper Limb Surgery",
   "alumniOf": [{"@type": "CollegeOrUniversity", "name": "Tanta University"}, {"@type": "CollegeOrUniversity", "name": "Benha University"}],
@@ -287,7 +287,7 @@ section h2{text-shadow:0 0 24px rgba(138,180,255,.25)}
     <div>
       <h1><span class="t-en">Dr. Ahmed A. Albeshlawy</span><span class="t-ar">د. أحمد البشلاوي</span></h1>
       <div class="role"><span class="t-en">Orthopaedic Surgeon — Hand &amp; Upper Limb Surgery</span><span class="t-ar">جرّاح عظام — جراحة اليد والطرف العلوي</span></div>
-      <div class="place"><span class="t-en">Consultant (Grade A) in Orthopaedic Surgery · 25+ years of clinical experience</span><span class="t-ar">استشاري (أ) جراحة العظام · خبرة سريرية تتجاوز 25 عاماً</span></div>
+      <div class="place"><span class="t-en">Consultant (Grade A) in Orthopaedic Surgery — Egyptian Medical Syndicate · 25+ years of clinical experience</span><span class="t-ar">استشاري (أ) جراحة العظام — نقابة أطباء مصر · خبرة سريرية تتجاوز 25 عاماً</span></div>
       <div class="motto">Treat · Document · Teach</div>
       <div class="cta">
         <a class="btn solid" href="#publications"><span class="t-en">View publications</span><span class="t-ar">المنشورات العلمية</span></a>
@@ -599,7 +599,7 @@ section h2{text-shadow:0 0 24px rgba(138,180,255,.25)}
 </main>
 
 <footer>
-  <span>© <span id="yr"></span> Ahmed A. Albeshlawy</span>
+  <span>© <span id="yr"></span> Ahmed A. Albeshlawy · <a href="ar/" lang="ar">د. أحمد البشلاوي</a></span>
   <span><span class="t-en">ORCID</span><span class="t-ar">ORCID</span> · <a href="https://orcid.org/0009-0006-5923-3783" target="_blank" rel="noopener">0009-0006-5923-3783</a></span>
 </footer>
 
@@ -633,8 +633,8 @@ section h2{text-shadow:0 0 24px rgba(138,180,255,.25)}
   function setLang(l){
     document.body.classList.toggle('ar', l==='ar');
     document.documentElement.lang=l; document.documentElement.dir = l==='ar'?'rtl':'ltr';
-    document.title = l==='ar' ? 'د. أحمد البشلاوي — استشاري جراحة العظام، جراحة اليد والطرف العلوي'
-                              : 'Dr. Ahmed A. Albeshlawy — Orthopaedic Surgeon, Hand & Upper Limb Surgery';
+    document.title = l==='ar' ? 'د. أحمد البشلاوي | جرّاح عظام — جراحة اليد والطرف العلوي'
+                              : 'Dr. Ahmed A. Albeshlawy | د. أحمد البشلاوي — Orthopaedic Surgeon, Hand & Upper Limb Surgery';
     try{ localStorage.setItem('lang',l); }catch(e){}
   }
   let saved=null; try{ saved=localStorage.getItem('lang'); }catch(e){}
@@ -911,6 +911,7 @@ section::before,footer::before,header::after{background:linear-gradient(90deg,tr
 .gtitle{border-bottom-color:rgba(160,220,235,.22)!important}
 .series.groups a em,.series.groups a:not(.grp) b::after{color:#8fd8e8}
 body.ar .hero .motto{text-align:right}
+@media(max-width:900px){body.ar .hero .motto{text-align:center;margin-inline:auto}}
 /* Margin Notes: controls + full list */
 .mn{min-height:104px;padding-bottom:30px}
 .mn-nav{position:absolute;bottom:6px;inset-inline-end:10px;display:flex;align-items:center;gap:6px;direction:ltr;font:500 12px/1 var(--sans);color:#a9c9d4}
