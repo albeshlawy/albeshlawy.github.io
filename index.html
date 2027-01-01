@@ -503,6 +503,47 @@ section h2{text-shadow:0 0 24px rgba(138,180,255,.25)}
     </div>
     <a class="btn solid" href="https://www.youtube.com/@ahmedalbeshlawy" target="_blank" rel="noopener"><span class="t-en">Watch on YouTube</span><span class="t-ar">المشاهدة على يوتيوب</span></a>
   </section>
+<!-- EGYPT -->
+<section id="egypt">
+  <div class="sec-head"><h2><span aria-hidden="true">🇪🇬 </span><span class="t-en">From Egypt</span><span class="t-ar">من مصر</span></h2></div>
+  <figure class="eg">
+    <div class="eg-ph"></div>
+    <figcaption class="eg-cap" dir="auto"><b><span class="t-en"></span><span class="t-ar"></span></b><a dir="ltr" target="_blank" rel="noopener"></a></figcaption>
+    <div class="eg-dots"></div>
+  </figure>
+<style>.eg{max-width:760px;margin:0 auto;border:1px solid rgba(143,216,232,.25);border-radius:18px;overflow:hidden;background:rgba(255,255,255,.04)}
+.eg-ph{position:relative;aspect-ratio:3/2;background:#0a1020}
+.eg-ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity 1.2s}
+.eg-ph img.on{opacity:1}
+.eg-cap{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;padding:12px 18px 4px}
+.eg-cap a{font-size:13px;opacity:.65;color:inherit}
+.eg-dots{display:flex;flex-wrap:wrap;justify-content:center;padding:4px 10px 12px}
+.eg-dots button{width:20px;height:22px;border:0;background:none;cursor:pointer;display:grid;place-items:center}
+.eg-dots button::before{content:"";width:8px;height:8px;border-radius:50%;background:rgba(160,180,210,.45)}
+.eg-dots button.on::before{background:#6fd3e3}</style>
+<script>(function(){
+var S=[{"ar": "الأهرامات الثلاثة، الجيزة", "en": "The Pyramids of Giza", "f": "The_Giza_Pyramids.jpg", "by": "Morhaf Kamal Aljanee", "lic": "CC BY-SA 3.0"}, {"ar": "الهرم الأكبر، الجيزة", "en": "Great Pyramid of Giza", "f": "Great_Pyramid_of_Giza%2C_Giza%2C_Egypt8.jpg", "by": "Diego Delso, delso.photo", "lic": "CC BY-SA 3.0"}, {"ar": "أبو الهول، الجيزة", "en": "The Great Sphinx", "f": "Great_Sphinx_of_Giza_%28%D8%A3%D8%A8%D9%88_%D8%A7%D9%84%D9%87%D9%88%D9%84%29.jpg", "by": "Petar Milošević", "lic": "CC BY-SA 4.0"}, {"ar": "قلعة صلاح الدين، القاهرة", "en": "Citadel of Saladin, Cairo", "f": "Muhammad_Ali_Mosque_1.jpg", "by": "kallerna", "lic": "CC BY-SA 3.0"}, {"ar": "الجامع الأزهر، القاهرة", "en": "Al-Azhar Mosque, Cairo", "f": "Courtyard_of_Al-Azhar_Mosque_Cairo_Egypt_2019_%284%29.jpg", "by": "Radosław Botev", "lic": "CC BY 3.0 PL"}, {"ar": "شارع المعز، القاهرة", "en": "Al-Muizz Street, Cairo", "f": "Al-Muizz_Street%2C_Old_Cairo%2C_al-Q%C4%81hirah%2C_CG%2C_EGY_%2847859477762%29.jpg", "by": "Warren LeMay", "lic": "CC0"}, {"ar": "برج القاهرة", "en": "Cairo Tower", "f": "Cairo_Tower_by_day.jpg", "by": "Arria Belli", "lic": "CC BY-SA 2.0"}, {"ar": "جامعة القاهرة", "en": "Cairo University", "f": "Cairo_University-3.JPG", "by": "Faris knight", "lic": "CC BY-SA 3.0"}, {"ar": "قلعة قايتباي، الإسكندرية", "en": "Citadel of Qaitbay, Alexandria", "f": "%D8%A7%D9%84%D9%82%D9%84%D8%B9%D8%A9_%D8%A7%D8%B3%D9%83%D9%86%D8%AF%D8%B1%D9%8A%D8%A9.jpg", "by": "Summering2018", "lic": "CC BY-SA 4.0"}, {"ar": "مكتبة الإسكندرية", "en": "Bibliotheca Alexandrina", "f": "Bibliotheca_Alexandrina_GLAM_EGY_05.jpg", "by": "Hassan Hamdy wahidy", "lic": "Public domain"}, {"ar": "واحة سيوة", "en": "Siwa Oasis", "f": "Old_Siwa_Village.jpg", "by": "Eman abdelkader12", "lic": "CC BY-SA 4.0"}, {"ar": "بحيرة قارون، الفيوم", "en": "Lake Qarun, Fayoum", "f": "Qarun_Lake_-_El_Fayoum.jpg", "by": "Aya Gallab", "lic": "CC BY-SA 4.0"}, {"ar": "معبد الكرنك، الأقصر", "en": "Karnak Temple, Luxor", "f": "Templo_de_Karnak%2C_Luxor%2C_Egipto%2C_2022-04-03%2C_DD_146.jpg", "by": "Diego Delso", "lic": "CC BY-SA 4.0"}, {"ar": "معبد أبو سمبل", "en": "Abu Simbel", "f": "The_Great_Temple_of_Ramses_II%2C_Abu_Simbel%2C_AG%2C_EGY_%2848017075887%29.jpg", "by": "Warren LeMay", "lic": "CC0"}, {"ar": "النيل في أسوان", "en": "The Nile at Aswan", "f": "Nile_River%2C_Feluccas%2C_Aswan%2C_Egypt.jpg", "by": "Vyacheslav Argenberg", "lic": "CC BY 4.0"}];
+var box=document.querySelector('#egypt .eg'),ph=box.querySelector('.eg-ph'),dots=box.querySelector('.eg-dots'),
+en=box.querySelector('b .t-en'),ar=box.querySelector('b .t-ar'),cr=box.querySelector('.eg-cap a'),
+base='https://commons.wikimedia.org/wiki/',img=[],i=0,tm=null,seen=false,hold=false,
+still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+function load(k){if(img[k].src)return;img[k].src=base+'Special:FilePath/'+S[k].f+'?width=960'}
+function show(k){i=k;var s=S[k];if(seen){load(k);load((k+1)%S.length)}
+img.forEach(function(e,n){e.classList.toggle('on',n===k)});
+[].forEach.call(dots.children,function(b,n){b.classList.toggle('on',n===k)});
+en.textContent=s.en;ar.textContent=s.ar;cr.textContent='\u00a9 '+s.by+' \u00b7 '+s.lic;cr.href=base+'File:'+s.f}
+function run(){clearInterval(tm);if(seen&&!hold&&!still)tm=setInterval(function(){show((i+1)%S.length)},5000)}
+S.forEach(function(s,k){var e=new Image();e.alt=s.en;e.decoding='async';
+if(s.en==='Cairo Tower')e.style.objectFit='contain';if(s.en.indexOf('Al-Azhar')===0)e.style.objectPosition='top';
+ph.appendChild(e);img.push(e);var b=document.createElement('button');b.type='button';b.setAttribute('aria-label',s.en);
+b.onclick=function(){seen=true;show(k);run()};dots.appendChild(b)});
+box.onmouseenter=function(){hold=true;run()};box.onmouseleave=function(){hold=false;run()};
+show(0);
+if('IntersectionObserver' in window)new IntersectionObserver(function(x){seen=x[0].isIntersecting;if(seen)show(i);run()},{rootMargin:'200px'}).observe(box);
+else{seen=true;show(0);run()}
+})();</script>
+</section>
+
 <section id="experience"><details class="fold"><summary><h2><span aria-hidden="true">🏥 </span><span class="t-en">Experience</span><span class="t-ar">الخبرة المهنية</span></h2></summary><div class="fold-body">
     <div class="tl">
       <div class="tl-item">
